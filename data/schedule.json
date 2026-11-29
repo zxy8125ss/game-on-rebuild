@@ -1,20 +1,7 @@
 {
- "updatedAt": "2026-11-28T21:47:50.095Z",
+ "updatedAt": "2026-11-29T03:48:19.442Z",
  "note": "自动更新 45/54 项成功",
  "matches": [
-  {
-   "id": "tn-wta-186810",
-   "sport": "tennis",
-   "sub": "LP Open by IND · 女单",
-   "title": "Rebeka Masarova vs Guiomar Maristany Zuleta De Reales",
-   "teams": [
-    "Rebeka Masarova",
-    "Guiomar Maristany Zuleta De Reales"
-   ],
-   "bj": "2026-11-22 07:05",
-   "dur": 150,
-   "result": "(6) Rebeka Masarova 6-2 6-4"
-  },
   {
    "id": "f1-2026-21-r",
    "sport": "f1",
@@ -2727,6 +2714,7 @@
    ],
    "bj": "2026-11-29 03:45",
    "dur": 115,
+   "result": "Le Havre AC 1:3 斯特拉斯堡",
    "note": "Stade Océane"
   },
   {
@@ -2782,6 +2770,7 @@
    ],
    "bj": "2026-11-29 04:00",
    "dur": 115,
+   "result": "皇家马德里 1:2 Alavés",
    "note": "Santiago Bernabéu"
   },
   {
@@ -2795,6 +2784,7 @@
    ],
    "bj": "2026-11-29 04:00",
    "dur": 115,
+   "result": "SC Cambuur 2:2 鹿特丹斯巴达",
    "note": "Kooi Stadium"
   },
   {
@@ -2808,6 +2798,7 @@
    ],
    "bj": "2026-11-29 04:30",
    "dur": 115,
+   "result": "Vitória de Guimaraes 1:1 Estrela",
    "note": "Estádio D. Afonso Henriques"
   },
   {
@@ -2821,6 +2812,7 @@
    ],
    "bj": "2026-11-29 05:30",
    "dur": 115,
+   "result": "费城联合 1:0 新英格兰革命",
    "note": "Subaru Park"
   },
   {
@@ -2834,6 +2826,7 @@
    ],
    "bj": "2026-11-29 07:30",
    "dur": 115,
+   "result": "辛辛那提 1:0 纳什维尔",
    "note": "TQL Stadium"
   },
   {
@@ -2847,6 +2840,7 @@
    ],
    "bj": "2026-11-29 08:00",
    "dur": 115,
+   "result": "博塔弗戈 1:2 巴伊亚",
    "note": "Joao Havelange Stadium"
   },
   {
@@ -2860,6 +2854,7 @@
    ],
    "bj": "2026-11-29 09:00",
    "dur": 115,
+   "result": "Atlas 2:2 托卢卡",
    "note": "Estadio Jalisco"
   },
   {
@@ -2873,6 +2868,7 @@
    ],
    "bj": "2026-11-29 09:30",
    "dur": 115,
+   "result": "洛杉矶FC 4:1 St. Louis CITY SC",
    "note": "BMO Stadium"
   },
   {
