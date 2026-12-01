@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T04:46:46.725Z",
+ "updatedAt": "2026-12-01T11:55:56.551Z",
  "note": "自动更新 45/54 项成功",
  "matches": [
   {
@@ -3115,7 +3115,8 @@
     "Samira De Stefano"
    ],
    "bj": "2026-12-01 17:00",
-   "dur": 150
+   "dur": 150,
+   "result": "Mina Hodzic 6-3 6-2"
   },
   {
    "id": "tn-wta-186864",
@@ -3126,7 +3127,7 @@
     "Weronika Falkowska",
     "Rositsa Dencheva"
    ],
-   "bj": "2026-12-01 18:30",
+   "bj": "2026-12-01 18:40",
    "dur": 150
   },
   {
@@ -3354,6 +3355,17 @@
    "teams": [
     "Zhang Shuai",
     "Sarah Iliev"
+   ],
+   "bj": "2026-12-02 13:00",
+   "dur": 150
+  },
+  {
+   "id": "tn-wta-186874",
+   "sport": "tennis",
+   "sub": "Open Angers Loire Trélazé · 女单",
+   "title": "Mina Hodzic vs TBD",
+   "teams": [
+    "Mina Hodzic"
    ],
    "bj": "2026-12-02 13:00",
    "dur": 150
@@ -4655,6 +4667,18 @@
    "note": "Estádio Municipal de Braga"
   },
   {
+   "id": "fb-usa.1-401937601",
+   "sport": "football",
+   "sub": "美职联 · 2026",
+   "title": "TBD Home vs 哥伦布机员",
+   "teams": [
+    "TBD Home",
+    "哥伦布机员"
+   ],
+   "bj": "2026-12-06 08:30",
+   "dur": 115
+  },
+  {
    "id": "fb-aus.1-401892131",
    "sport": "football",
    "sub": "澳超 · 2026",
@@ -5042,6 +5066,19 @@
    "note": "Allianz Stadium"
   },
   {
+   "id": "fb-usa.1-401937455",
+   "sport": "football",
+   "sub": "美职联 · 2026",
+   "title": "夏洛特FC vs 辛辛那提",
+   "teams": [
+    "夏洛特FC",
+    "辛辛那提"
+   ],
+   "bj": "2026-12-07 01:00",
+   "dur": 115,
+   "note": "Bank of America Stadium"
+  },
+  {
    "id": "fb-esp.1-401882782",
    "sport": "football",
    "sub": "西甲 · 2026",
@@ -5118,6 +5155,32 @@
    "bj": "2026-12-07 04:30",
    "dur": 115,
    "note": "Estádio Municipal 22 de Junho"
+  },
+  {
+   "id": "fb-usa.1-401937600",
+   "sport": "football",
+   "sub": "美职联 · 2026",
+   "title": "FC Dallas vs TBD Away",
+   "teams": [
+    "FC Dallas",
+    "TBD Away"
+   ],
+   "bj": "2026-12-07 04:30",
+   "dur": 115,
+   "note": "Toyota Stadium"
+  },
+  {
+   "id": "fb-usa.1-401937447",
+   "sport": "football",
+   "sub": "美职联 · 2026",
+   "title": "温哥华白帽 vs TBD Away",
+   "teams": [
+    "温哥华白帽",
+    "TBD Away"
+   ],
+   "bj": "2026-12-07 07:30",
+   "dur": 115,
+   "note": "BC Place"
   },
   {
    "id": "fb-mex.1-401931987",
@@ -9148,6 +9211,19 @@
    "bj": "2026-12-31 04:15",
    "dur": 115,
    "note": "Estádio António Coimbra da Mota"
+  },
+  {
+   "id": "fb-aus.1-401892110",
+   "sport": "football",
+   "sub": "澳超 · 2026",
+   "title": "中央海岸水手 vs Melbourne City FC",
+   "teams": [
+    "中央海岸水手",
+    "Melbourne City FC"
+   ],
+   "bj": "2026-12-31 16:00",
+   "dur": 115,
+   "note": "Central Coast Stadium"
   }
  ],
  "sources": [
@@ -9163,7 +9239,7 @@
   "足球 葡超: 43 场",
   "足球 土超: 36 场",
   "足球 苏超: 42 场",
-  "足球 美职联: 17 场",
+  "足球 美职联: 21 场",
   "足球 墨超: 12 场",
   "足球 巴甲: 21 场",
   "足球 J联赛: 49 场",
@@ -9171,7 +9247,7 @@
   "足球 中超: 0 场",
   "足球 世预赛欧洲区: 0 场",
   "网球 ATP: 0 场",
-  "网球 WTA: 79 场",
+  "网球 WTA: 80 场",
   "F1: 52 场",
   "电竞 LPL/2026 Season/Split 1: 55 场",
   "电竞 LPL/2026 Season/Split 1 Playoffs: 20 场",
