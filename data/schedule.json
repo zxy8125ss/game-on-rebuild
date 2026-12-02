@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T22:48:34.554Z",
+ "updatedAt": "2026-12-02T06:14:06.202Z",
  "note": "自动更新 45/54 项成功",
  "matches": [
   {
@@ -3037,7 +3037,8 @@
     "Vivian Wolff"
    ],
    "bj": "2026-12-02 03:20",
-   "dur": 150
+   "dur": 150,
+   "result": "Valeriya Strakhova 7-5 3-6 6-4"
   },
   {
    "id": "tn-wta-186872",
@@ -3062,7 +3063,8 @@
     "Mell Reasco Gonzalez"
    ],
    "bj": "2026-12-02 03:55",
-   "dur": 150
+   "dur": 150,
+   "result": "Mell Reasco Gonzalez 4-6 6-3 6-3"
   },
   {
    "id": "fb-eng.1-401879221",
@@ -3719,6 +3721,18 @@
    "teams": [
     "Diletta Cherubini",
     "Abigail Rencheli"
+   ],
+   "bj": "2026-12-03 13:00",
+   "dur": 150
+  },
+  {
+   "id": "tn-wta-186908",
+   "sport": "tennis",
+   "sub": "Quito Open · 女单",
+   "title": "Mell Reasco Gonzalez vs Valeriya Strakhova",
+   "teams": [
+    "Mell Reasco Gonzalez",
+    "Valeriya Strakhova"
    ],
    "bj": "2026-12-03 13:00",
    "dur": 150
@@ -9031,6 +9045,19 @@
    "bj": "2026-12-31 16:00",
    "dur": 115,
    "note": "Central Coast Stadium"
+  },
+  {
+   "id": "fb-aus.1-401892109",
+   "sport": "football",
+   "sub": "澳超 · 2026",
+   "title": "奥克兰FC vs Adelaide United FC",
+   "teams": [
+    "奥克兰FC",
+    "Adelaide United FC"
+   ],
+   "bj": "2027-01-01 12:00",
+   "dur": 115,
+   "note": "Go Media Stadium"
   }
  ],
  "sources": [
@@ -9054,7 +9081,7 @@
   "足球 中超: 0 场",
   "足球 世预赛欧洲区: 0 场",
   "网球 ATP: 0 场",
-  "网球 WTA: 86 场",
+  "网球 WTA: 87 场",
   "F1: 52 场",
   "电竞 LPL/2026 Season/Split 1: 55 场",
   "电竞 LPL/2026 Season/Split 1 Playoffs: 20 场",

@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T22:48:34.554Z",
+ "updatedAt": "2026-12-02T06:14:06.202Z",
  "matches": [
   {
    "id": "fb-jpn.1-401877527",
@@ -3036,7 +3036,8 @@
     "Vivian Wolff"
    ],
    "bj": "2026-12-02 03:20",
-   "dur": 150
+   "dur": 150,
+   "result": "Valeriya Strakhova 7-5 3-6 6-4"
   },
   {
    "id": "tn-wta-186872",
@@ -3061,7 +3062,8 @@
     "Mell Reasco Gonzalez"
    ],
    "bj": "2026-12-02 03:55",
-   "dur": 150
+   "dur": 150,
+   "result": "Mell Reasco Gonzalez 4-6 6-3 6-3"
   },
   {
    "id": "fb-eng.1-401879221",
@@ -3718,6 +3720,18 @@
    "teams": [
     "Diletta Cherubini",
     "Abigail Rencheli"
+   ],
+   "bj": "2026-12-03 13:00",
+   "dur": 150
+  },
+  {
+   "id": "tn-wta-186908",
+   "sport": "tennis",
+   "sub": "Quito Open · 女单",
+   "title": "Mell Reasco Gonzalez vs Valeriya Strakhova",
+   "teams": [
+    "Mell Reasco Gonzalez",
+    "Valeriya Strakhova"
    ],
    "bj": "2026-12-03 13:00",
    "dur": 150
