@@ -1,105 +1,7 @@
 {
- "updatedAt": "2026-12-02T06:14:06.202Z",
+ "updatedAt": "2026-12-02T12:32:20.545Z",
  "note": "自动更新 45/54 项成功",
  "matches": [
-  {
-   "id": "fb-jpn.1-401877527",
-   "sport": "football",
-   "sub": "J联赛 · 2026",
-   "title": "福冈黄蜂 vs 横滨水手",
-   "teams": [
-    "福冈黄蜂",
-    "横滨水手"
-   ],
-   "bj": "2026-11-25 18:00",
-   "dur": 115,
-   "result": "福冈黄蜂 1:2 横滨水手",
-   "note": "Best Denki Stadium"
-  },
-  {
-   "id": "fb-jpn.1-401877528",
-   "sport": "football",
-   "sub": "J联赛 · 2026",
-   "title": "Fagiano Okayama vs Shimizu S-Pulse",
-   "teams": [
-    "Fagiano Okayama",
-    "Shimizu S-Pulse"
-   ],
-   "bj": "2026-11-25 18:00",
-   "dur": 115,
-   "result": "Fagiano Okayama 2:0 Shimizu S-Pulse",
-   "note": "City Light Stadium"
-  },
-  {
-   "id": "fb-jpn.1-401877546",
-   "sport": "football",
-   "sub": "J联赛 · 2026",
-   "title": "东京FC vs 广岛三箭",
-   "teams": [
-    "东京FC",
-    "广岛三箭"
-   ],
-   "bj": "2026-11-25 18:00",
-   "dur": 115,
-   "result": "东京FC 2:2 广岛三箭",
-   "note": "Tokyo Stadium"
-  },
-  {
-   "id": "fb-jpn.1-401877529",
-   "sport": "football",
-   "sub": "J联赛 · 2026",
-   "title": "千叶市原 vs Nagoya Grampus",
-   "teams": [
-    "千叶市原",
-    "Nagoya Grampus"
-   ],
-   "bj": "2026-11-25 18:00",
-   "dur": 115,
-   "result": "千叶市原 1:2 Nagoya Grampus",
-   "note": "Fukuda Denshi Arena"
-  },
-  {
-   "id": "fb-jpn.1-401877530",
-   "sport": "football",
-   "sub": "J联赛 · 2026",
-   "title": "Mito Hollyhock vs 东京绿茵",
-   "teams": [
-    "Mito Hollyhock",
-    "东京绿茵"
-   ],
-   "bj": "2026-11-25 18:00",
-   "dur": 115,
-   "result": "Mito Hollyhock 1:0 东京绿茵",
-   "note": "Kasamatsu Stadium"
-  },
-  {
-   "id": "fb-jpn.1-401877545",
-   "sport": "football",
-   "sub": "J联赛 · 2026",
-   "title": "长崎成功丸 vs 川崎前锋",
-   "teams": [
-    "长崎成功丸",
-    "川崎前锋"
-   ],
-   "bj": "2026-11-25 18:00",
-   "dur": 115,
-   "result": "长崎成功丸 1:2 川崎前锋",
-   "note": "PEACE STADIUM Connected by SoftBank"
-  },
-  {
-   "id": "fb-jpn.1-401877547",
-   "sport": "football",
-   "sub": "J联赛 · 2026",
-   "title": "浦和红钻 vs 大阪樱花",
-   "teams": [
-    "浦和红钻",
-    "大阪樱花"
-   ],
-   "bj": "2026-11-25 18:30",
-   "dur": 115,
-   "result": "浦和红钻 2:2 大阪樱花",
-   "note": "Saitama Stadium 2002"
-  },
   {
    "id": "fb-uefa.champions-401915378",
    "sport": "football",
@@ -3089,8 +2991,9 @@
     "Mariam Bolkvadze",
     "Veronika Podrez"
    ],
-   "bj": "2026-12-02 17:30",
-   "dur": 150
+   "bj": "2026-12-02 17:35",
+   "dur": 150,
+   "result": "(4) Veronika Podrez 7-5 6-2"
   },
   {
    "id": "tn-wta-186870",
@@ -3101,7 +3004,7 @@
     "Diana Martynov",
     "Katarina Zavatska"
    ],
-   "bj": "2026-12-02 19:00",
+   "bj": "2026-12-02 19:20",
    "dur": 150
   },
   {
@@ -9058,6 +8961,19 @@
    "bj": "2027-01-01 12:00",
    "dur": 115,
    "note": "Go Media Stadium"
+  },
+  {
+   "id": "fb-aus.1-401892108",
+   "sport": "football",
+   "sub": "澳超 · 2026",
+   "title": "Western Sydney Wanderers FC vs Macarthur FC",
+   "teams": [
+    "Western Sydney Wanderers FC",
+    "Macarthur FC"
+   ],
+   "bj": "2027-01-01 16:00",
+   "dur": 115,
+   "note": "CommBank Stadium"
   }
  ],
  "sources": [
