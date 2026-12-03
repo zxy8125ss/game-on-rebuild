@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T03:59:15.934Z",
+ "updatedAt": "2026-12-03T10:46:02.369Z",
  "matches": [
   {
    "id": "fb-uefa.europa.conf-401915816",
@@ -3268,6 +3268,7 @@
    ],
    "bj": "2026-12-03 10:00",
    "dur": 115,
+   "result": "托卢卡 2:1 蓝十字",
    "note": "Estadio Nemesio Díez Riega"
   },
   {
@@ -3281,6 +3282,7 @@
    ],
    "bj": "2026-12-03 11:00",
    "dur": 115,
+   "result": "San Jose Earthquakes 3:1 Houston Dynamo FC",
    "note": "PayPal Park"
   },
   {
@@ -3292,7 +3294,7 @@
     "Weronika Falkowska",
     "Veronika Podrez"
    ],
-   "bj": "2026-12-03 18:00",
+   "bj": "2026-12-03 18:05",
    "dur": 150
   },
   {
@@ -4200,13 +4202,14 @@
    "id": "fb-usa.1-401937601",
    "sport": "football",
    "sub": "美职联 · 2026",
-   "title": "TBD Home vs 哥伦布机员",
+   "title": "新英格兰革命 vs 哥伦布机员",
    "teams": [
-    "TBD Home",
+    "新英格兰革命",
     "哥伦布机员"
    ],
    "bj": "2026-12-06 08:30",
-   "dur": 115
+   "dur": 115,
+   "note": "Gillette Stadium"
   },
   {
    "id": "fb-aus.1-401892131",
@@ -4690,10 +4693,10 @@
    "id": "fb-usa.1-401937600",
    "sport": "football",
    "sub": "美职联 · 2026",
-   "title": "FC Dallas vs TBD Away",
+   "title": "FC Dallas vs St. Louis CITY SC",
    "teams": [
     "FC Dallas",
-    "TBD Away"
+    "St. Louis CITY SC"
    ],
    "bj": "2026-12-07 04:30",
    "dur": 115,
@@ -4703,10 +4706,10 @@
    "id": "fb-usa.1-401937447",
    "sport": "football",
    "sub": "美职联 · 2026",
-   "title": "温哥华白帽 vs TBD Away",
+   "title": "温哥华白帽 vs San Jose Earthquakes",
    "teams": [
     "温哥华白帽",
-    "TBD Away"
+    "San Jose Earthquakes"
    ],
    "bj": "2026-12-07 07:30",
    "dur": 115,
