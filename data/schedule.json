@@ -1,21 +1,7 @@
 {
- "updatedAt": "2026-12-04T05:22:11.495Z",
+ "updatedAt": "2026-12-04T11:35:40.090Z",
  "note": "自动更新 45/54 项成功",
  "matches": [
-  {
-   "id": "fb-aus.1-401892133",
-   "sport": "football",
-   "sub": "澳超 · 2026",
-   "title": "Macarthur FC vs Melbourne City FC",
-   "teams": [
-    "Macarthur FC",
-    "Melbourne City FC"
-   ],
-   "bj": "2026-11-27 16:40",
-   "dur": 115,
-   "result": "Macarthur FC 2:0 Melbourne City FC",
-   "note": "Campbelltown Sports Stadium"
-  },
   {
    "id": "fb-tur.1-401888241",
    "sport": "football",
@@ -2844,6 +2830,7 @@
    ],
    "bj": "2026-12-04 17:30",
    "dur": 115,
+   "result": "东京FC 1:0 川崎前锋",
    "note": "Japan National Stadium"
   },
   {
@@ -7409,6 +7396,19 @@
    "note": "Mendizorrotza"
   },
   {
+   "id": "fb-esp.1-401882761",
+   "sport": "football",
+   "sub": "西甲 · 2026",
+   "title": "赫塔菲 vs 莱万特",
+   "teams": [
+    "赫塔菲",
+    "莱万特"
+   ],
+   "bj": "2026-12-21 01:30",
+   "dur": 115,
+   "note": "Estadio Coliseum"
+  },
+  {
    "id": "fb-por.1-401885365",
    "sport": "football",
    "sub": "葡超 · 2026",
@@ -7472,19 +7472,6 @@
    "bj": "2026-12-21 04:00",
    "dur": 115,
    "note": "Riazor"
-  },
-  {
-   "id": "fb-esp.1-401882761",
-   "sport": "football",
-   "sub": "西甲 · 2026",
-   "title": "赫塔菲 vs 莱万特",
-   "teams": [
-    "赫塔菲",
-    "莱万特"
-   ],
-   "bj": "2026-12-21 04:00",
-   "dur": 115,
-   "note": "Estadio Coliseum"
   },
   {
    "id": "fb-por.1-401885359",
@@ -8551,6 +8538,32 @@
    "bj": "2027-01-03 04:30",
    "dur": 115,
    "note": "Estádio José Alvalade"
+  },
+  {
+   "id": "fb-aus.1-401892105",
+   "sport": "football",
+   "sub": "澳超 · 2026",
+   "title": "墨尔本胜利 vs Perth Glory FC",
+   "teams": [
+    "墨尔本胜利",
+    "Perth Glory FC"
+   ],
+   "bj": "2027-01-03 14:00",
+   "dur": 115,
+   "note": "Melbourne Rectangular Stadium"
+  },
+  {
+   "id": "fb-ita.1-401874793",
+   "sport": "football",
+   "sub": "意甲 · 2026",
+   "title": "国际米兰 vs 萨索洛",
+   "teams": [
+    "国际米兰",
+    "萨索洛"
+   ],
+   "bj": "2027-01-03 19:30",
+   "dur": 115,
+   "note": "San Siro"
   }
  ],
  "sources": [
