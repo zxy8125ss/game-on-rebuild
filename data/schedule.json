@@ -1,119 +1,7 @@
 {
- "updatedAt": "2026-12-05T04:26:29.904Z",
+ "updatedAt": "2026-12-05T13:30:49.726Z",
  "note": "自动更新 45/54 项成功",
  "matches": [
-  {
-   "id": "fb-jpn.1-401877537",
-   "sport": "football",
-   "sub": "J联赛 · 2026",
-   "title": "Kyoto Sanga vs 大阪樱花",
-   "teams": [
-    "Kyoto Sanga",
-    "大阪樱花"
-   ],
-   "bj": "2026-11-28 13:00",
-   "dur": 115,
-   "result": "Kyoto Sanga 4:1 大阪樱花",
-   "note": "Sanga Stadium by Kyocera"
-  },
-  {
-   "id": "fb-jpn.1-401877539",
-   "sport": "football",
-   "sub": "J联赛 · 2026",
-   "title": "Shimizu S-Pulse vs 浦和红钻",
-   "teams": [
-    "Shimizu S-Pulse",
-    "浦和红钻"
-   ],
-   "bj": "2026-11-28 13:00",
-   "dur": 115,
-   "result": "Shimizu S-Pulse 1:0 浦和红钻",
-   "note": "IAI Stadium Nihondaira"
-  },
-  {
-   "id": "fb-jpn.1-401877542",
-   "sport": "football",
-   "sub": "J联赛 · 2026",
-   "title": "Kashima Antlers vs Fagiano Okayama",
-   "teams": [
-    "Kashima Antlers",
-    "Fagiano Okayama"
-   ],
-   "bj": "2026-11-28 14:00",
-   "dur": 115,
-   "result": "Kashima Antlers 1:1 Fagiano Okayama",
-   "note": "Kashima Soccer Stadium"
-  },
-  {
-   "id": "fb-jpn.1-401877516",
-   "sport": "football",
-   "sub": "J联赛 · 2026",
-   "title": "神户胜利船 vs 千叶市原",
-   "teams": [
-    "神户胜利船",
-    "千叶市原"
-   ],
-   "bj": "2026-11-28 14:00",
-   "dur": 115,
-   "result": "神户胜利船 3:1 千叶市原",
-   "note": "Kobe Wing Stadium"
-  },
-  {
-   "id": "fb-jpn.1-401877525",
-   "sport": "football",
-   "sub": "J联赛 · 2026",
-   "title": "Kashiwa Reysol vs 广岛三箭",
-   "teams": [
-    "Kashiwa Reysol",
-    "广岛三箭"
-   ],
-   "bj": "2026-11-28 15:00",
-   "dur": 115,
-   "result": "Kashiwa Reysol 3:1 广岛三箭",
-   "note": "Sankyo Frontier Kashiwa Stadium"
-  },
-  {
-   "id": "fb-aus.1-401892132",
-   "sport": "football",
-   "sub": "澳超 · 2026",
-   "title": "中央海岸水手 vs 奥克兰FC",
-   "teams": [
-    "中央海岸水手",
-    "奥克兰FC"
-   ],
-   "bj": "2026-11-28 16:40",
-   "dur": 115,
-   "result": "中央海岸水手 2:3 奥克兰FC",
-   "note": "Central Coast Stadium"
-  },
-  {
-   "id": "fb-esp.1-401882796",
-   "sport": "football",
-   "sub": "西甲 · 2026",
-   "title": "皇家贝蒂斯 vs 巴列卡诺",
-   "teams": [
-    "皇家贝蒂斯",
-    "巴列卡诺"
-   ],
-   "bj": "2026-11-28 21:00",
-   "dur": 115,
-   "result": "皇家贝蒂斯 0:1 巴列卡诺",
-   "note": "Estadio La Cartuja"
-  },
-  {
-   "id": "fb-tur.1-401888236",
-   "sport": "football",
-   "sub": "土超 · 2026",
-   "title": "萨姆松 vs Genclerbirligi",
-   "teams": [
-    "萨姆松",
-    "Genclerbirligi"
-   ],
-   "bj": "2026-11-28 21:00",
-   "dur": 115,
-   "result": "萨姆松 3:1 Genclerbirligi",
-   "note": "Samsun 19 Mayis Stadium"
-  },
   {
    "id": "fb-ita.1-401875081",
    "sport": "football",
@@ -2826,6 +2714,7 @@
    ],
    "bj": "2026-12-05 12:00",
    "dur": 115,
+   "result": "千叶市原 3:2 Kashima Antlers",
    "note": "Fukuda Denshi Arena"
   },
   {
@@ -2839,6 +2728,7 @@
    ],
    "bj": "2026-12-05 13:00",
    "dur": 115,
+   "result": "东京绿茵 1:0 Kyoto Sanga",
    "note": "Tokyo Stadium"
   },
   {
@@ -2852,6 +2742,7 @@
    ],
    "bj": "2026-12-05 13:00",
    "dur": 115,
+   "result": "浦和红钻 0:0 Nagoya Grampus",
    "note": "Saitama Stadium 2002"
   },
   {
@@ -2865,6 +2756,7 @@
    ],
    "bj": "2026-12-05 14:00",
    "dur": 115,
+   "result": "大阪樱花 1:1 Mito Hollyhock",
    "note": "Yodoko Sakura Stadium"
   },
   {
@@ -2878,6 +2770,7 @@
    ],
    "bj": "2026-12-05 14:00",
    "dur": 115,
+   "result": "长崎成功丸 2:2 Shimizu S-Pulse",
    "note": "PEACE STADIUM Connected by SoftBank"
   },
   {
@@ -2891,6 +2784,7 @@
    ],
    "bj": "2026-12-05 16:40",
    "dur": 115,
+   "result": "Western Sydney Wanderers FC 1:0 Perth Glory FC",
    "note": "CommBank Stadium"
   },
   {
@@ -2904,6 +2798,7 @@
    ],
    "bj": "2026-12-05 18:30",
    "dur": 115,
+   "result": "科尼亚 2:0 加济安泰普",
    "note": "Medas Konya Büyüksehir Stadyumu"
   },
   {
@@ -8136,6 +8031,19 @@
    "note": "The Scot Foam Stadium at Dens Park"
   },
   {
+   "id": "fb-esp.1-401882750",
+   "sport": "football",
+   "sub": "西甲 · 2026",
+   "title": "巴列卡诺 vs 马竞",
+   "teams": [
+    "巴列卡诺",
+    "马竞"
+   ],
+   "bj": "2027-01-02 21:00",
+   "dur": 115,
+   "note": "Estadio de Vallecas"
+  },
+  {
    "id": "fb-ita.1-401875014",
    "sport": "football",
    "sub": "意甲 · 2026",
@@ -8266,6 +8174,19 @@
    "note": "Fir Park"
   },
   {
+   "id": "fb-esp.1-401882753",
+   "sport": "football",
+   "sub": "西甲 · 2026",
+   "title": "莱万特 vs 瓦伦西亚",
+   "teams": [
+    "莱万特",
+    "瓦伦西亚"
+   ],
+   "bj": "2027-01-02 23:15",
+   "dur": 115,
+   "note": "Estadi Ciutat de València"
+  },
+  {
    "id": "fb-fra.1-401876367",
    "sport": "football",
    "sub": "法甲 · 2026",
@@ -8305,6 +8226,19 @@
    "note": "Vitality Stadium"
   },
   {
+   "id": "fb-esp.1-401882748",
+   "sport": "football",
+   "sub": "西甲 · 2026",
+   "title": "皇家社会 vs 奥萨苏纳",
+   "teams": [
+    "皇家社会",
+    "奥萨苏纳"
+   ],
+   "bj": "2027-01-03 01:30",
+   "dur": 115,
+   "note": "Reale Arena"
+  },
+  {
    "id": "fb-ita.1-401874986",
    "sport": "football",
    "sub": "意甲 · 2026",
@@ -8316,6 +8250,19 @@
    "bj": "2027-01-03 03:45",
    "dur": 115,
    "note": "U-Power Stadium"
+  },
+  {
+   "id": "fb-esp.1-401882754",
+   "sport": "football",
+   "sub": "西甲 · 2026",
+   "title": "西班牙人 vs 巴塞罗那",
+   "teams": [
+    "西班牙人",
+    "巴塞罗那"
+   ],
+   "bj": "2027-01-03 04:00",
+   "dur": 115,
+   "note": "RCDE Stadium"
   },
   {
    "id": "fb-fra.1-401876363",
@@ -8422,6 +8369,19 @@
    "note": "Ibrox Stadium"
   },
   {
+   "id": "fb-esp.1-401882747",
+   "sport": "football",
+   "sub": "西甲 · 2026",
+   "title": "比利亚雷亚尔 vs 塞维利亚",
+   "teams": [
+    "比利亚雷亚尔",
+    "塞维利亚"
+   ],
+   "bj": "2027-01-03 21:00",
+   "dur": 115,
+   "note": "Estadio de la Cerámica"
+  },
+  {
    "id": "fb-eng.1-401879183",
    "sport": "football",
    "sub": "英超 · 2026",
@@ -8485,6 +8445,19 @@
    "bj": "2027-01-03 22:30",
    "dur": 115,
    "note": "The SMISA Stadium"
+  },
+  {
+   "id": "fb-esp.1-401882749",
+   "sport": "football",
+   "sub": "西甲 · 2026",
+   "title": "皇家马德里 vs 赫塔菲",
+   "teams": [
+    "皇家马德里",
+    "赫塔菲"
+   ],
+   "bj": "2027-01-03 23:15",
+   "dur": 115,
+   "note": "Santiago Bernabéu"
   },
   {
    "id": "fb-por.1-401885353",
@@ -8552,6 +8525,32 @@
    "note": "Ennio Tardini"
   },
   {
+   "id": "fb-esp.1-401882752",
+   "sport": "football",
+   "sub": "西甲 · 2026",
+   "title": "Málaga vs 埃尔切",
+   "teams": [
+    "Málaga",
+    "埃尔切"
+   ],
+   "bj": "2027-01-04 01:30",
+   "dur": 115,
+   "note": "La Rosaleda"
+  },
+  {
+   "id": "fb-esp.1-401882751",
+   "sport": "football",
+   "sub": "西甲 · 2026",
+   "title": "桑坦德竞技 vs 毕尔巴鄂竞技",
+   "teams": [
+    "桑坦德竞技",
+    "毕尔巴鄂竞技"
+   ],
+   "bj": "2027-01-04 01:30",
+   "dur": 115,
+   "note": "El Sardineros"
+  },
+  {
    "id": "fb-ita.1-401875000",
    "sport": "football",
    "sub": "意甲 · 2026",
@@ -8589,123 +8588,6 @@
    "bj": "2027-01-04 04:00",
    "dur": 115,
    "note": "Balaidos"
-  },
-  {
-   "id": "fb-esp.1-401882754",
-   "sport": "football",
-   "sub": "西甲 · 2026",
-   "title": "西班牙人 vs 巴塞罗那",
-   "teams": [
-    "西班牙人",
-    "巴塞罗那"
-   ],
-   "bj": "2027-01-04 04:00",
-   "dur": 115,
-   "note": "RCDE Stadium"
-  },
-  {
-   "id": "fb-esp.1-401882753",
-   "sport": "football",
-   "sub": "西甲 · 2026",
-   "title": "莱万特 vs 瓦伦西亚",
-   "teams": [
-    "莱万特",
-    "瓦伦西亚"
-   ],
-   "bj": "2027-01-04 04:00",
-   "dur": 115,
-   "note": "Estadi Ciutat de València"
-  },
-  {
-   "id": "fb-esp.1-401882752",
-   "sport": "football",
-   "sub": "西甲 · 2026",
-   "title": "Málaga vs 埃尔切",
-   "teams": [
-    "Málaga",
-    "埃尔切"
-   ],
-   "bj": "2027-01-04 04:00",
-   "dur": 115,
-   "note": "La Rosaleda"
-  },
-  {
-   "id": "fb-esp.1-401882751",
-   "sport": "football",
-   "sub": "西甲 · 2026",
-   "title": "桑坦德竞技 vs 毕尔巴鄂竞技",
-   "teams": [
-    "桑坦德竞技",
-    "毕尔巴鄂竞技"
-   ],
-   "bj": "2027-01-04 04:00",
-   "dur": 115,
-   "note": "El Sardineros"
-  },
-  {
-   "id": "fb-esp.1-401882750",
-   "sport": "football",
-   "sub": "西甲 · 2026",
-   "title": "巴列卡诺 vs 马竞",
-   "teams": [
-    "巴列卡诺",
-    "马竞"
-   ],
-   "bj": "2027-01-04 04:00",
-   "dur": 115,
-   "note": "Estadio de Vallecas"
-  },
-  {
-   "id": "fb-esp.1-401882756",
-   "sport": "football",
-   "sub": "西甲 · 2026",
-   "title": "皇家贝蒂斯 vs Alavés",
-   "teams": [
-    "皇家贝蒂斯",
-    "Alavés"
-   ],
-   "bj": "2027-01-04 04:00",
-   "dur": 115,
-   "note": "Estadio La Cartuja"
-  },
-  {
-   "id": "fb-esp.1-401882749",
-   "sport": "football",
-   "sub": "西甲 · 2026",
-   "title": "皇家马德里 vs 赫塔菲",
-   "teams": [
-    "皇家马德里",
-    "赫塔菲"
-   ],
-   "bj": "2027-01-04 04:00",
-   "dur": 115,
-   "note": "Santiago Bernabéu"
-  },
-  {
-   "id": "fb-esp.1-401882748",
-   "sport": "football",
-   "sub": "西甲 · 2026",
-   "title": "皇家社会 vs 奥萨苏纳",
-   "teams": [
-    "皇家社会",
-    "奥萨苏纳"
-   ],
-   "bj": "2027-01-04 04:00",
-   "dur": 115,
-   "note": "Reale Arena"
-  },
-  {
-   "id": "fb-esp.1-401882747",
-   "sport": "football",
-   "sub": "西甲 · 2026",
-   "title": "比利亚雷亚尔 vs 塞维利亚",
-   "teams": [
-    "比利亚雷亚尔",
-    "塞维利亚"
-   ],
-   "bj": "2027-01-04 04:00",
-   "dur": 115,
-   "note": "Estadio de la Cerámica"
   },
   {
    "id": "fb-por.1-401885349",
