@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-05T21:57:28.742Z",
- "note": "自动更新 45/54 项成功",
+ "updatedAt": "2026-12-06T04:00:35.762Z",
+ "note": "自动更新 44/54 项成功",
  "matches": [
   {
    "id": "fb-jpn.1-401877541",
@@ -337,16 +337,6 @@
    "dur": 115,
    "result": "Fenerbahce 3:0 Erzurum BB",
    "note": "Şükrü Saracoğlu Stadium"
-  },
-  {
-   "id": "f1-2026-22-r",
-   "sport": "f1",
-   "sub": "卡塔尔大奖赛（第22站）",
-   "title": "正赛",
-   "teams": [],
-   "bj": "2026-11-30 00:00",
-   "dur": 120,
-   "note": "卢塞尔国际赛道"
   },
   {
    "id": "tn-wta-186843",
@@ -2248,16 +2238,6 @@
    "note": "U-Power Stadium"
   },
   {
-   "id": "f1-2026-23-q",
-   "sport": "f1",
-   "sub": "阿布扎比大奖赛（第23站）",
-   "title": "排位赛",
-   "teams": [],
-   "bj": "2026-12-05 22:00",
-   "dur": 60,
-   "note": "亚斯码头赛道"
-  },
-  {
    "id": "tn-wta-186875",
    "sport": "tennis",
    "sub": "Open Angers Loire Trélazé · 女单",
@@ -2754,6 +2734,7 @@
    ],
    "bj": "2026-12-06 04:00",
    "dur": 115,
+   "result": "布伦特福德 1:1 曼城",
    "note": "Gtech Community Stadium"
   },
   {
@@ -2767,6 +2748,7 @@
    ],
    "bj": "2026-12-06 04:00",
    "dur": 115,
+   "result": "巴塞罗那 4:1 塞尔塔",
    "note": "Spotify Camp Nou"
   },
   {
@@ -2794,6 +2776,7 @@
    ],
    "bj": "2026-12-06 04:30",
    "dur": 115,
+   "result": "布拉加 3:2 Arouca",
    "note": "Estádio Municipal de Braga"
   },
   {
@@ -2807,6 +2790,7 @@
    ],
    "bj": "2026-12-06 08:30",
    "dur": 115,
+   "result": "新英格兰革命 2:1 哥伦布机员",
    "note": "Gillette Stadium"
   },
   {
@@ -2820,6 +2804,7 @@
    ],
    "bj": "2026-12-06 10:00",
    "dur": 115,
+   "result": "惠灵顿凤凰 2:1 Adelaide United FC",
    "note": "Sky Stadium"
   },
   {
@@ -2847,18 +2832,6 @@
    "bj": "2026-12-06 13:00",
    "dur": 115,
    "note": "Edion Peace Wing Hiroshima"
-  },
-  {
-   "id": "tn-wta-186920",
-   "sport": "tennis",
-   "sub": "Quito Open · 女单",
-   "title": "Darja Semenistaja vs Ipek Oz",
-   "teams": [
-    "Darja Semenistaja",
-    "Ipek Oz"
-   ],
-   "bj": "2026-12-06 13:00",
-   "dur": 150
   },
   {
    "id": "fb-jpn.1-401877511",
@@ -2989,16 +2962,6 @@
    "bj": "2026-12-06 21:00",
    "dur": 115,
    "note": "Eryaman Stadium"
-  },
-  {
-   "id": "f1-2026-23-r",
-   "sport": "f1",
-   "sub": "阿布扎比大奖赛（第23站）",
-   "title": "正赛",
-   "teams": [],
-   "bj": "2026-12-06 21:00",
-   "dur": 120,
-   "note": "亚斯码头赛道"
   },
   {
    "id": "fb-ned.1-401875528",
@@ -3167,6 +3130,18 @@
    "bj": "2026-12-07 00:00",
    "dur": 115,
    "note": "Papara Park"
+  },
+  {
+   "id": "tn-wta-186920",
+   "sport": "tennis",
+   "sub": "Quito Open · 女单",
+   "title": "Darja Semenistaja vs Ipek Oz",
+   "teams": [
+    "Darja Semenistaja",
+    "Ipek Oz"
+   ],
+   "bj": "2026-12-07 00:00",
+   "dur": 150
   },
   {
    "id": "fb-fra.1-401876380",
@@ -8105,7 +8080,7 @@
   "足球 世预赛欧洲区: 0 场",
   "网球 ATP: 0 场",
   "网球 WTA: 101 场",
-  "F1: 52 场",
+  "F1: 跳过（403 https://api.jolpi.ca/ergast/f1/current/races.json?limit=100）",
   "电竞 LPL/2026 Season/Split 1: 55 场",
   "电竞 LPL/2026 Season/Split 1 Playoffs: 20 场",
   "电竞 LPL/2026 Season/Split 2: 71 场",
