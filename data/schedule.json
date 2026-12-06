@@ -1,189 +1,7 @@
 {
- "updatedAt": "2026-12-06T04:00:35.762Z",
+ "updatedAt": "2026-12-06T13:40:43.780Z",
  "note": "自动更新 44/54 项成功",
  "matches": [
-  {
-   "id": "fb-jpn.1-401877541",
-   "sport": "football",
-   "sub": "J联赛 · 2026",
-   "title": "Mito Hollyhock vs 长崎成功丸",
-   "teams": [
-    "Mito Hollyhock",
-    "长崎成功丸"
-   ],
-   "bj": "2026-11-29 13:00",
-   "dur": 115,
-   "result": "Mito Hollyhock 1:0 长崎成功丸",
-   "note": "Kasamatsu Stadium"
-  },
-  {
-   "id": "fb-jpn.1-401877523",
-   "sport": "football",
-   "sub": "J联赛 · 2026",
-   "title": "横滨水手 vs 东京FC",
-   "teams": [
-    "横滨水手",
-    "东京FC"
-   ],
-   "bj": "2026-11-29 13:00",
-   "dur": 115,
-   "result": "横滨水手 1:1 东京FC",
-   "note": "Nissan Stadium"
-  },
-  {
-   "id": "fb-jpn.1-401877540",
-   "sport": "football",
-   "sub": "J联赛 · 2026",
-   "title": "川崎前锋 vs 大阪钢巴",
-   "teams": [
-    "川崎前锋",
-    "大阪钢巴"
-   ],
-   "bj": "2026-11-29 14:00",
-   "dur": 115,
-   "result": "川崎前锋 1:2 大阪钢巴",
-   "note": "Uvance Todoroki Stadium by Fujitsu"
-  },
-  {
-   "id": "fb-jpn.1-401877538",
-   "sport": "football",
-   "sub": "J联赛 · 2026",
-   "title": "Nagoya Grampus vs 福冈黄蜂",
-   "teams": [
-    "Nagoya Grampus",
-    "福冈黄蜂"
-   ],
-   "bj": "2026-11-29 14:00",
-   "dur": 115,
-   "result": "Nagoya Grampus 1:0 福冈黄蜂",
-   "note": "Toyota Stadium (Japan)"
-  },
-  {
-   "id": "fb-jpn.1-401877524",
-   "sport": "football",
-   "sub": "J联赛 · 2026",
-   "title": "町田泽维亚 vs 东京绿茵",
-   "teams": [
-    "町田泽维亚",
-    "东京绿茵"
-   ],
-   "bj": "2026-11-29 15:00",
-   "dur": 115,
-   "result": "町田泽维亚 4:1 东京绿茵",
-   "note": "Machida Gion Stadium"
-  },
-  {
-   "id": "fb-tur.1-401888367",
-   "sport": "football",
-   "sub": "土超 · 2026",
-   "title": "Çorum FK vs Kocaelispor",
-   "teams": [
-    "Çorum FK",
-    "Kocaelispor"
-   ],
-   "bj": "2026-11-29 18:30",
-   "dur": 115,
-   "result": "Çorum FK 0:1 Kocaelispor",
-   "note": "Çorum Sehir Stadyumu"
-  },
-  {
-   "id": "fb-ned.1-401875538",
-   "sport": "football",
-   "sub": "荷甲 · 2026",
-   "title": "阿德尤拉海牙 vs 乌德勒支",
-   "teams": [
-    "阿德尤拉海牙",
-    "乌德勒支"
-   ],
-   "bj": "2026-11-29 19:15",
-   "dur": 115,
-   "result": "阿德尤拉海牙 3:4 乌德勒支",
-   "note": "ADO Den Haag Stadium"
-  },
-  {
-   "id": "fb-ita.1-401875031",
-   "sport": "football",
-   "sub": "意甲 · 2026",
-   "title": "乌迪内斯 vs 佛罗伦萨",
-   "teams": [
-    "乌迪内斯",
-    "佛罗伦萨"
-   ],
-   "bj": "2026-11-29 19:30",
-   "dur": 115,
-   "result": "乌迪内斯 1:0 佛罗伦萨",
-   "note": "Stadio Friuli"
-  },
-  {
-   "id": "fb-eng.1-401879229",
-   "sport": "football",
-   "sub": "英超 · 2026",
-   "title": "埃弗顿 vs 利物浦",
-   "teams": [
-    "埃弗顿",
-    "利物浦"
-   ],
-   "bj": "2026-11-29 20:00",
-   "dur": 115,
-   "result": "埃弗顿 1:1 利物浦",
-   "note": "Hill Dickinson Stadium"
-  },
-  {
-   "id": "fb-esp.1-401882787",
-   "sport": "football",
-   "sub": "西甲 · 2026",
-   "title": "瓦伦西亚 vs 奥萨苏纳",
-   "teams": [
-    "瓦伦西亚",
-    "奥萨苏纳"
-   ],
-   "bj": "2026-11-29 21:00",
-   "dur": 115,
-   "result": "瓦伦西亚 1:1 奥萨苏纳",
-   "note": "Mestalla Stadium"
-  },
-  {
-   "id": "fb-tur.1-401888242",
-   "sport": "football",
-   "sub": "土超 · 2026",
-   "title": "埃于普 vs 伊斯坦布尔巴萨克塞希尔",
-   "teams": [
-    "埃于普",
-    "伊斯坦布尔巴萨克塞希尔"
-   ],
-   "bj": "2026-11-29 21:00",
-   "dur": 115,
-   "result": "埃于普 1:5 伊斯坦布尔巴萨克塞希尔",
-   "note": "Esenyurt Necmi Kadioglu Stadi"
-  },
-  {
-   "id": "fb-ned.1-401875535",
-   "sport": "football",
-   "sub": "荷甲 · 2026",
-   "title": "费耶诺德 vs Ajax Amsterdam",
-   "teams": [
-    "费耶诺德",
-    "Ajax Amsterdam"
-   ],
-   "bj": "2026-11-29 21:30",
-   "dur": 115,
-   "result": "费耶诺德 1:1 Ajax Amsterdam",
-   "note": "De Kuip"
-  },
-  {
-   "id": "fb-ned.1-401875534",
-   "sport": "football",
-   "sub": "荷甲 · 2026",
-   "title": "锡塔德 vs 海伦芬",
-   "teams": [
-    "锡塔德",
-    "海伦芬"
-   ],
-   "bj": "2026-11-29 21:30",
-   "dur": 115,
-   "result": "锡塔德 1:2 海伦芬",
-   "note": "Fortuna Sittard Stadion"
-  },
   {
    "id": "fb-ita.1-401874992",
    "sport": "football",
@@ -2818,6 +2636,7 @@
    ],
    "bj": "2026-12-06 11:00",
    "dur": 115,
+   "result": "蓝十字 2:0 托卢卡",
    "note": "Estadio Banorte"
   },
   {
@@ -2831,6 +2650,7 @@
    ],
    "bj": "2026-12-06 13:00",
    "dur": 115,
+   "result": "广岛三箭 0:1 神户胜利船",
    "note": "Edion Peace Wing Hiroshima"
   },
   {
@@ -2844,6 +2664,7 @@
    ],
    "bj": "2026-12-06 14:00",
    "dur": 115,
+   "result": "大阪钢巴 0:0 横滨水手",
    "note": "Suita City Football Stadium"
   },
   {
@@ -2857,6 +2678,7 @@
    ],
    "bj": "2026-12-06 14:00",
    "dur": 115,
+   "result": "悉尼FC 2:2 墨尔本胜利",
    "note": "Allianz Stadium"
   },
   {
@@ -2870,6 +2692,7 @@
    ],
    "bj": "2026-12-06 15:00",
    "dur": 115,
+   "result": "Kashiwa Reysol 1:0 福冈黄蜂",
    "note": "Sankyo Frontier Kashiwa Stadium"
   },
   {
@@ -2883,6 +2706,7 @@
    ],
    "bj": "2026-12-06 15:00",
    "dur": 115,
+   "result": "町田泽维亚 1:1 Fagiano Okayama",
    "note": "Machida Gion Stadium"
   },
   {
@@ -2896,6 +2720,7 @@
    ],
    "bj": "2026-12-06 18:30",
    "dur": 115,
+   "result": "Erzurum BB 2:2 Kocaelispor",
    "note": "Erzurum Kazim Karabekir"
   },
   {
@@ -2909,6 +2734,7 @@
    ],
    "bj": "2026-12-06 19:15",
    "dur": 115,
+   "result": "海伦芬 2:1 SC Cambuur",
    "note": "Abe Lenstra Stadion"
   },
   {
@@ -2922,6 +2748,7 @@
    ],
    "bj": "2026-12-06 19:30",
    "dur": 115,
+   "result": "热那亚 2:2 都灵",
    "note": "Stadio Luigi Ferraris"
   },
   {
