@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T17:31:37.319Z",
+ "updatedAt": "2026-12-06T21:57:09.944Z",
  "note": "自动更新 44/54 项成功",
  "matches": [
   {
@@ -2440,7 +2440,8 @@
     "Clara Burel"
    ],
    "bj": "2026-12-06 22:25",
-   "dur": 150
+   "dur": 150,
+   "result": "(8) Clara Burel 6-4"
   },
   {
    "id": "fb-ger.1-401884711",
@@ -2481,6 +2482,7 @@
    ],
    "bj": "2026-12-06 23:30",
    "dur": 115,
+   "result": "Estrela 1:0 吉尔维森特",
    "note": "Estádio José Gomes"
   },
   {
@@ -2521,6 +2523,7 @@
    ],
    "bj": "2026-12-07 00:00",
    "dur": 115,
+   "result": "特拉布宗 3:0 Çorum FK",
    "note": "Papara Park"
   },
   {
@@ -2547,6 +2550,7 @@
    ],
    "bj": "2026-12-07 00:15",
    "dur": 115,
+   "result": "Stade Rennais 4:3 布雷斯特",
    "note": "Roazhon Park"
   },
   {
@@ -2560,6 +2564,7 @@
    ],
    "bj": "2026-12-07 00:30",
    "dur": 115,
+   "result": "热刺 1:1 阿森纳",
    "note": "Tottenham Hotspur Stadium"
   },
   {
@@ -2573,6 +2578,7 @@
    ],
    "bj": "2026-12-07 00:30",
    "dur": 115,
+   "result": "埃尔弗斯贝格 5:2 斯图加特",
    "note": "URSAPHARM-Arena an der Kaiserlinde"
   },
   {
@@ -2586,6 +2592,7 @@
    ],
    "bj": "2026-12-07 01:00",
    "dur": 115,
+   "result": "尤文图斯 4:0 乌迪内斯",
    "note": "Allianz Stadium"
   },
   {
@@ -2599,6 +2606,7 @@
    ],
    "bj": "2026-12-07 01:00",
    "dur": 115,
+   "result": "夏洛特FC 3:1 辛辛那提",
    "note": "Bank of America Stadium"
   },
   {
@@ -2612,6 +2620,7 @@
    ],
    "bj": "2026-12-07 01:30",
    "dur": 115,
+   "result": "赫塔菲 0:3 瓦伦西亚",
    "note": "Estadio Coliseum"
   },
   {
@@ -2625,6 +2634,7 @@
    ],
    "bj": "2026-12-07 02:00",
    "dur": 115,
+   "result": "埃斯托里尔 0:0 Vitória de Guimaraes",
    "note": "Estádio António Coimbra da Mota"
   },
   {
@@ -2638,6 +2648,7 @@
    ],
    "bj": "2026-12-07 03:45",
    "dur": 115,
+   "result": "AC米兰 1:0 帕尔马",
    "note": "San Siro"
   },
   {
@@ -2651,6 +2662,7 @@
    ],
    "bj": "2026-12-07 03:45",
    "dur": 115,
+   "result": "马赛 1:0 尼斯",
    "note": "Stade Vélodrome"
   },
   {
@@ -7449,6 +7461,110 @@
    "bj": "2027-01-05 04:15",
    "dur": 115,
    "note": "Estádio António Coimbra da Mota"
+  },
+  {
+   "id": "fb-ita.1-401875126",
+   "sport": "football",
+   "sub": "意甲 · 2026",
+   "title": "热那亚 vs 蒙扎",
+   "teams": [
+    "热那亚",
+    "蒙扎"
+   ],
+   "bj": "2027-01-06 01:30",
+   "dur": 115,
+   "note": "Stadio Luigi Ferraris"
+  },
+  {
+   "id": "fb-ita.1-401875099",
+   "sport": "football",
+   "sub": "意甲 · 2026",
+   "title": "威尼斯 vs AS Roma",
+   "teams": [
+    "威尼斯",
+    "AS Roma"
+   ],
+   "bj": "2027-01-06 01:30",
+   "dur": 115,
+   "note": "Stadio Pier Luigi Penzo"
+  },
+  {
+   "id": "fb-eng.1-401879177",
+   "sport": "football",
+   "sub": "英超 · 2026",
+   "title": "阿森纳 vs 布伦特福德",
+   "teams": [
+    "阿森纳",
+    "布伦特福德"
+   ],
+   "bj": "2027-01-06 03:30",
+   "dur": 115,
+   "note": "Emirates Stadium"
+  },
+  {
+   "id": "fb-eng.1-401879176",
+   "sport": "football",
+   "sub": "英超 · 2026",
+   "title": "布莱顿 vs 伯恩茅斯",
+   "teams": [
+    "布莱顿",
+    "伯恩茅斯"
+   ],
+   "bj": "2027-01-06 03:30",
+   "dur": 115,
+   "note": "American Express Stadium"
+  },
+  {
+   "id": "fb-eng.1-401879174",
+   "sport": "football",
+   "sub": "英超 · 2026",
+   "title": "埃弗顿 vs 阿斯顿维拉",
+   "teams": [
+    "埃弗顿",
+    "阿斯顿维拉"
+   ],
+   "bj": "2027-01-06 03:30",
+   "dur": 115,
+   "note": "Hill Dickinson Stadium"
+  },
+  {
+   "id": "fb-eng.1-401879169",
+   "sport": "football",
+   "sub": "英超 · 2026",
+   "title": "诺丁汉森林 vs 赫尔城",
+   "teams": [
+    "诺丁汉森林",
+    "赫尔城"
+   ],
+   "bj": "2027-01-06 03:30",
+   "dur": 115,
+   "note": "The City Ground"
+  },
+  {
+   "id": "fb-ita.1-401875034",
+   "sport": "football",
+   "sub": "意甲 · 2026",
+   "title": "AC米兰 vs 佛罗伦萨",
+   "teams": [
+    "AC米兰",
+    "佛罗伦萨"
+   ],
+   "bj": "2027-01-06 03:45",
+   "dur": 115,
+   "note": "San Siro"
+  },
+  {
+   "id": "fb-eng.1-401878727",
+   "sport": "football",
+   "sub": "英超 · 2026",
+   "title": "桑德兰 vs 利物浦",
+   "teams": [
+    "桑德兰",
+    "利物浦"
+   ],
+   "bj": "2027-01-06 04:15",
+   "dur": 115,
+   "note": "Stadium of Light"
   }
  ],
  "sources": [

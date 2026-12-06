@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T17:31:37.320Z",
+ "updatedAt": "2026-12-06T21:57:09.944Z",
  "matches": [
   {
    "id": "tn-wta-186854",
@@ -2439,7 +2439,8 @@
     "Clara Burel"
    ],
    "bj": "2026-12-06 22:25",
-   "dur": 150
+   "dur": 150,
+   "result": "(8) Clara Burel 6-4"
   },
   {
    "id": "fb-ger.1-401884711",
@@ -2480,6 +2481,7 @@
    ],
    "bj": "2026-12-06 23:30",
    "dur": 115,
+   "result": "Estrela 1:0 吉尔维森特",
    "note": "Estádio José Gomes"
   },
   {
@@ -2520,6 +2522,7 @@
    ],
    "bj": "2026-12-07 00:00",
    "dur": 115,
+   "result": "特拉布宗 3:0 Çorum FK",
    "note": "Papara Park"
   },
   {
@@ -2546,6 +2549,7 @@
    ],
    "bj": "2026-12-07 00:15",
    "dur": 115,
+   "result": "Stade Rennais 4:3 布雷斯特",
    "note": "Roazhon Park"
   },
   {
@@ -2559,6 +2563,7 @@
    ],
    "bj": "2026-12-07 00:30",
    "dur": 115,
+   "result": "热刺 1:1 阿森纳",
    "note": "Tottenham Hotspur Stadium"
   },
   {
@@ -2572,6 +2577,7 @@
    ],
    "bj": "2026-12-07 00:30",
    "dur": 115,
+   "result": "埃尔弗斯贝格 5:2 斯图加特",
    "note": "URSAPHARM-Arena an der Kaiserlinde"
   },
   {
@@ -2585,6 +2591,7 @@
    ],
    "bj": "2026-12-07 01:00",
    "dur": 115,
+   "result": "尤文图斯 4:0 乌迪内斯",
    "note": "Allianz Stadium"
   },
   {
@@ -2598,6 +2605,7 @@
    ],
    "bj": "2026-12-07 01:00",
    "dur": 115,
+   "result": "夏洛特FC 3:1 辛辛那提",
    "note": "Bank of America Stadium"
   },
   {
@@ -2611,6 +2619,7 @@
    ],
    "bj": "2026-12-07 01:30",
    "dur": 115,
+   "result": "赫塔菲 0:3 瓦伦西亚",
    "note": "Estadio Coliseum"
   },
   {
@@ -2624,6 +2633,7 @@
    ],
    "bj": "2026-12-07 02:00",
    "dur": 115,
+   "result": "埃斯托里尔 0:0 Vitória de Guimaraes",
    "note": "Estádio António Coimbra da Mota"
   },
   {
@@ -2637,6 +2647,7 @@
    ],
    "bj": "2026-12-07 03:45",
    "dur": 115,
+   "result": "AC米兰 1:0 帕尔马",
    "note": "San Siro"
   },
   {
@@ -2650,6 +2661,7 @@
    ],
    "bj": "2026-12-07 03:45",
    "dur": 115,
+   "result": "马赛 1:0 尼斯",
    "note": "Stade Vélodrome"
   },
   {
