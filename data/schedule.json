@@ -1,98 +1,7 @@
 {
- "updatedAt": "2026-12-07T04:20:01.533Z",
+ "updatedAt": "2026-12-07T15:39:30.530Z",
  "note": "自动更新 44/54 项成功",
  "matches": [
-  {
-   "id": "tn-wta-186854",
-   "sport": "tennis",
-   "sub": "Open Angers Loire Trélazé · 女单",
-   "title": "Valentina Ryser vs Elena Pridankina",
-   "teams": [
-    "Valentina Ryser",
-    "Elena Pridankina"
-   ],
-   "bj": "2026-11-30 17:05",
-   "dur": 150,
-   "result": "Elena Pridankina 6-2 6-0"
-  },
-  {
-   "id": "tn-wta-186869",
-   "sport": "tennis",
-   "sub": "Open Angers Loire Trélazé · 女单",
-   "title": "Jenny Lim vs Sarah Iliev",
-   "teams": [
-    "Jenny Lim",
-    "Sarah Iliev"
-   ],
-   "bj": "2026-11-30 18:15",
-   "dur": 150,
-   "result": "Sarah Iliev 6-1 6-4"
-  },
-  {
-   "id": "tn-wta-186867",
-   "sport": "tennis",
-   "sub": "Open Angers Loire Trélazé · 女单",
-   "title": "Zhang Shuai vs Darya Astakhova",
-   "teams": [
-    "Zhang Shuai",
-    "Darya Astakhova"
-   ],
-   "bj": "2026-11-30 20:05",
-   "dur": 150,
-   "result": "(2) Zhang Shuai 6-2 6-2"
-  },
-  {
-   "id": "tn-wta-186853",
-   "sport": "tennis",
-   "sub": "Open Angers Loire Trélazé · 女单",
-   "title": "Lisa Pigato vs Anna-Lena Friedsam",
-   "teams": [
-    "Lisa Pigato",
-    "Anna-Lena Friedsam"
-   ],
-   "bj": "2026-11-30 21:15",
-   "dur": 150,
-   "result": "(3) Lisa Pigato 6-4"
-  },
-  {
-   "id": "tn-wta-187619",
-   "sport": "tennis",
-   "sub": "Quito Open · 女单",
-   "title": "Rafaella Bernal vs Fernanda Labrana",
-   "teams": [
-    "Rafaella Bernal",
-    "Fernanda Labrana"
-   ],
-   "bj": "2026-11-30 23:05",
-   "dur": 150,
-   "result": "Fernanda Labrana 6-1 6-0"
-  },
-  {
-   "id": "tn-wta-187620",
-   "sport": "tennis",
-   "sub": "Quito Open · 女单",
-   "title": "Tania Varela vs Marie Vogt",
-   "teams": [
-    "Tania Varela",
-    "Marie Vogt"
-   ],
-   "bj": "2026-11-30 23:05",
-   "dur": 150,
-   "result": "Marie Vogt 6-0 6-1"
-  },
-  {
-   "id": "tn-wta-187621",
-   "sport": "tennis",
-   "sub": "Quito Open · 女单",
-   "title": "Ana Isabel Martin Morales vs Alexandra Osborne",
-   "teams": [
-    "Ana Isabel Martin Morales",
-    "Alexandra Osborne"
-   ],
-   "bj": "2026-11-30 23:10",
-   "dur": 150,
-   "result": "Alexandra Osborne 6-0 6-1"
-  },
   {
    "id": "fb-tur.1-401888239",
    "sport": "football",
@@ -4686,6 +4595,19 @@
    "note": "Santiago Bernabéu"
   },
   {
+   "id": "fb-mex.1-401938872",
+   "sport": "football",
+   "sub": "墨超 · 2026",
+   "title": "瓜达拉哈拉 vs 蓝十字",
+   "teams": [
+    "瓜达拉哈拉",
+    "蓝十字"
+   ],
+   "bj": "2026-12-14 04:00",
+   "dur": 115,
+   "note": "Estadio Akron"
+  },
+  {
    "id": "fb-por.1-401885369",
    "sport": "football",
    "sub": "葡超 · 2026",
@@ -6206,6 +6128,19 @@
    "note": "Estádio José Alvalade"
   },
   {
+   "id": "fb-mex.1-401938871",
+   "sport": "football",
+   "sub": "墨超 · 2026",
+   "title": "蓝十字 vs 瓜达拉哈拉",
+   "teams": [
+    "蓝十字",
+    "瓜达拉哈拉"
+   ],
+   "bj": "2026-12-25 04:00",
+   "dur": 115,
+   "note": "Estadio Banorte"
+  },
+  {
    "id": "fb-aus.1-401892116",
    "sport": "football",
    "sub": "澳超 · 2026",
@@ -7608,6 +7543,45 @@
    "bj": "2027-01-06 04:15",
    "dur": 115,
    "note": "Stadium of Light"
+  },
+  {
+   "id": "fb-ita.1-401875070",
+   "sport": "football",
+   "sub": "意甲 · 2026",
+   "title": "尤文图斯 vs 都灵",
+   "teams": [
+    "尤文图斯",
+    "都灵"
+   ],
+   "bj": "2027-01-06 19:30",
+   "dur": 115,
+   "note": "Allianz Stadium"
+  },
+  {
+   "id": "fb-ita.1-401875087",
+   "sport": "football",
+   "sub": "意甲 · 2026",
+   "title": "弗罗西诺内 vs 博洛尼亚",
+   "teams": [
+    "弗罗西诺内",
+    "博洛尼亚"
+   ],
+   "bj": "2027-01-06 22:00",
+   "dur": 115,
+   "note": "Stadio Benito Stirpe"
+  },
+  {
+   "id": "fb-ita.1-401875033",
+   "sport": "football",
+   "sub": "意甲 · 2026",
+   "title": "莱切 vs 帕尔马",
+   "teams": [
+    "莱切",
+    "帕尔马"
+   ],
+   "bj": "2027-01-06 22:00",
+   "dur": 115,
+   "note": "Via Del Mare"
   }
  ],
  "sources": [
@@ -7624,13 +7598,13 @@
   "足球 土超: 29 场",
   "足球 苏超: 40 场",
   "足球 美职联: 10 场",
-  "足球 墨超: 4 场",
+  "足球 墨超: 6 场",
   "足球 巴甲: 10 场",
   "足球 J联赛: 32 场",
   "足球 澳超: 28 场",
   "足球 中超: 0 场",
   "足球 世预赛欧洲区: 0 场",
-  "网球 ATP: 0 场",
+  "网球 ATP: 12 场",
   "网球 WTA: 66 场",
   "F1: 跳过（403 https://api.jolpi.ca/ergast/f1/current/races.json?limit=100）",
   "电竞 LPL/2026 Season/Split 1: 55 场",
