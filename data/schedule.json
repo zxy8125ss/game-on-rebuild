@@ -1,209 +1,7 @@
 {
- "updatedAt": "2026-12-07T15:39:30.530Z",
+ "updatedAt": "2026-12-07T22:12:31.033Z",
  "note": "自动更新 44/54 项成功",
  "matches": [
-  {
-   "id": "fb-tur.1-401888239",
-   "sport": "football",
-   "sub": "土超 · 2026",
-   "title": "Goztepe vs 特拉布宗",
-   "teams": [
-    "Goztepe",
-    "特拉布宗"
-   ],
-   "bj": "2026-12-01 00:00",
-   "dur": 115,
-   "result": "Goztepe 0:1 特拉布宗",
-   "note": "Göztepe Gürsel Aksel Stadi"
-  },
-  {
-   "id": "tn-wta-186896",
-   "sport": "tennis",
-   "sub": "Quito Open · 女单",
-   "title": "Polona Hercog vs Lea Ma",
-   "teams": [
-    "Polona Hercog",
-    "Lea Ma"
-   ],
-   "bj": "2026-12-01 00:05",
-   "dur": 150,
-   "result": "(5) Polona Hercog 6-3 6-2"
-  },
-  {
-   "id": "tn-wta-186904",
-   "sport": "tennis",
-   "sub": "Quito Open · 女单",
-   "title": "Martina Colmegna vs Zhibek Kulambayeva",
-   "teams": [
-    "Martina Colmegna",
-    "Zhibek Kulambayeva"
-   ],
-   "bj": "2026-12-01 00:10",
-   "dur": 150,
-   "result": "Zhibek Kulambayeva 7-5"
-  },
-  {
-   "id": "tn-wta-186862",
-   "sport": "tennis",
-   "sub": "Open Angers Loire Trélazé · 女单",
-   "title": "Jessika Ponchet vs Darya Khamutsianskaya",
-   "teams": [
-    "Jessika Ponchet",
-    "Darya Khamutsianskaya"
-   ],
-   "bj": "2026-12-01 00:30",
-   "dur": 150,
-   "result": "Jessika Ponchet 6-2 6-3"
-  },
-  {
-   "id": "tn-wta-187622",
-   "sport": "tennis",
-   "sub": "Quito Open · 女单",
-   "title": "Dulce Maria Villarreal vs Abigail Rencheli",
-   "teams": [
-    "Dulce Maria Villarreal",
-    "Abigail Rencheli"
-   ],
-   "bj": "2026-12-01 00:35",
-   "dur": 150,
-   "result": "Abigail Rencheli 6-2 6-0"
-  },
-  {
-   "id": "fb-ita.1-401875095",
-   "sport": "football",
-   "sub": "意甲 · 2026",
-   "title": "莱切 vs 亚特兰大",
-   "teams": [
-    "莱切",
-    "亚特兰大"
-   ],
-   "bj": "2026-12-01 01:30",
-   "dur": 115,
-   "result": "莱切 1:2 亚特兰大",
-   "note": "Via Del Mare"
-  },
-  {
-   "id": "fb-tur.1-401888237",
-   "sport": "football",
-   "sub": "土超 · 2026",
-   "title": "贝西克塔斯 vs 加拉塔萨雷",
-   "teams": [
-    "贝西克塔斯",
-    "加拉塔萨雷"
-   ],
-   "bj": "2026-12-01 02:00",
-   "dur": 115,
-   "result": "贝西克塔斯 1:1 加拉塔萨雷",
-   "note": "Vodafone Park"
-  },
-  {
-   "id": "tn-wta-186852",
-   "sport": "tennis",
-   "sub": "Open Angers Loire Trélazé · 女单",
-   "title": "Barbora Palicova vs 卡塔尔",
-   "teams": [
-    "Barbora Palicova",
-    "卡塔尔"
-   ],
-   "bj": "2026-12-01 02:00",
-   "dur": 150,
-   "result": "(1) Sonay Kartal 6-0 6-2"
-  },
-  {
-   "id": "tn-wta-186860",
-   "sport": "tennis",
-   "sub": "Open Angers Loire Trélazé · 女单",
-   "title": "科斯托维奇 vs Manon Leonard",
-   "teams": [
-    "科斯托维奇",
-    "Manon Leonard"
-   ],
-   "bj": "2026-12-01 03:25",
-   "dur": 150,
-   "result": "(7) Teodora Kostovic 6-4 3-6 6-1"
-  },
-  {
-   "id": "fb-ita.1-401875019",
-   "sport": "football",
-   "sub": "意甲 · 2026",
-   "title": "卡利亚里 vs AC米兰",
-   "teams": [
-    "卡利亚里",
-    "AC米兰"
-   ],
-   "bj": "2026-12-01 03:45",
-   "dur": 115,
-   "result": "卡利亚里 0:1 AC米兰",
-   "note": "Unipol Domus"
-  },
-  {
-   "id": "fb-esp.1-401882792",
-   "sport": "football",
-   "sub": "西甲 · 2026",
-   "title": "西班牙人 vs 赫塔菲",
-   "teams": [
-    "西班牙人",
-    "赫塔菲"
-   ],
-   "bj": "2026-12-01 04:00",
-   "dur": 115,
-   "result": "西班牙人 0:0 赫塔菲",
-   "note": "RCDE Stadium"
-  },
-  {
-   "id": "tn-wta-186899",
-   "sport": "tennis",
-   "sub": "Quito Open · 女单",
-   "title": "Laura Pigossi vs Valentina Vargas",
-   "teams": [
-    "Laura Pigossi",
-    "Valentina Vargas"
-   ],
-   "bj": "2026-12-01 04:10",
-   "dur": 150,
-   "result": "Laura Pigossi 6-0 6-3"
-  },
-  {
-   "id": "fb-por.1-401885386",
-   "sport": "football",
-   "sub": "葡超 · 2026",
-   "title": "本菲卡 vs 法马利康",
-   "teams": [
-    "本菲卡",
-    "法马利康"
-   ],
-   "bj": "2026-12-01 04:15",
-   "dur": 115,
-   "result": "本菲卡 4:0 法马利康",
-   "note": "Estádio da Luz"
-  },
-  {
-   "id": "fb-por.1-401885391",
-   "sport": "football",
-   "sub": "葡超 · 2026",
-   "title": "卡萨皮亚 vs 布拉加",
-   "teams": [
-    "卡萨皮亚",
-    "布拉加"
-   ],
-   "bj": "2026-12-01 04:15",
-   "dur": 115,
-   "result": "卡萨皮亚 1:1 布拉加",
-   "note": "Estádio Municipal de Rio Maior"
-  },
-  {
-   "id": "tn-wta-186900",
-   "sport": "tennis",
-   "sub": "Quito Open · 女单",
-   "title": "Carolina Alves vs Aran Teixido Garcia",
-   "teams": [
-    "Carolina Alves",
-    "Aran Teixido Garcia"
-   ],
-   "bj": "2026-12-01 05:50",
-   "dur": 150,
-   "result": "Carolina Alves 6-2 6-2"
-  },
   {
    "id": "tn-wta-186871",
    "sport": "tennis",
@@ -2655,6 +2453,7 @@
    ],
    "bj": "2026-12-08 01:00",
    "dur": 115,
+   "result": "卡西帕萨 1:1 Goztepe",
    "note": "Recep Tayyip Erdogan Stadium"
   },
   {
@@ -2668,6 +2467,7 @@
    ],
    "bj": "2026-12-08 01:30",
    "dur": 115,
+   "result": "威尼斯 2:1 萨索洛",
    "note": "Stadio Pier Luigi Penzo"
   },
   {
@@ -2681,6 +2481,7 @@
    ],
    "bj": "2026-12-08 03:45",
    "dur": 115,
+   "result": "佛罗伦萨 3:1 卡利亚里",
    "note": "Stadio Artemio Franchi"
   },
   {
@@ -2694,6 +2495,7 @@
    ],
    "bj": "2026-12-08 04:00",
    "dur": 115,
+   "result": "塞维利亚 6:1 Málaga",
    "note": "Ramón Sánchez Pizjuán Stadium"
   },
   {
@@ -2707,6 +2509,7 @@
    ],
    "bj": "2026-12-08 04:00",
    "dur": 115,
+   "result": "希伯尼安 1:2 流浪者",
    "note": "Easter Road"
   },
   {
@@ -3436,6 +3239,19 @@
    "bj": "2026-12-11 04:00",
    "dur": 115,
    "note": "Daio Wasabi Stayen Stadium"
+  },
+  {
+   "id": "fb-mex.1-401938871",
+   "sport": "football",
+   "sub": "墨超 · 2026",
+   "title": "蓝十字 vs 瓜达拉哈拉",
+   "teams": [
+    "蓝十字",
+    "瓜达拉哈拉"
+   ],
+   "bj": "2026-12-11 10:00",
+   "dur": 115,
+   "note": "Estadio Banorte"
   },
   {
    "id": "fb-aus.1-401892128",
@@ -4595,19 +4411,6 @@
    "note": "Santiago Bernabéu"
   },
   {
-   "id": "fb-mex.1-401938872",
-   "sport": "football",
-   "sub": "墨超 · 2026",
-   "title": "瓜达拉哈拉 vs 蓝十字",
-   "teams": [
-    "瓜达拉哈拉",
-    "蓝十字"
-   ],
-   "bj": "2026-12-14 04:00",
-   "dur": 115,
-   "note": "Estadio Akron"
-  },
-  {
    "id": "fb-por.1-401885369",
    "sport": "football",
    "sub": "葡超 · 2026",
@@ -4619,6 +4422,19 @@
    "bj": "2026-12-14 04:30",
    "dur": 115,
    "note": "Estádio do Dragão"
+  },
+  {
+   "id": "fb-mex.1-401938872",
+   "sport": "football",
+   "sub": "墨超 · 2026",
+   "title": "瓜达拉哈拉 vs 蓝十字",
+   "teams": [
+    "瓜达拉哈拉",
+    "蓝十字"
+   ],
+   "bj": "2026-12-14 10:07",
+   "dur": 115,
+   "note": "Estadio Akron"
   },
   {
    "id": "fb-tur.1-401888228",
@@ -6128,19 +5944,6 @@
    "note": "Estádio José Alvalade"
   },
   {
-   "id": "fb-mex.1-401938871",
-   "sport": "football",
-   "sub": "墨超 · 2026",
-   "title": "蓝十字 vs 瓜达拉哈拉",
-   "teams": [
-    "蓝十字",
-    "瓜达拉哈拉"
-   ],
-   "bj": "2026-12-25 04:00",
-   "dur": 115,
-   "note": "Estadio Banorte"
-  },
-  {
    "id": "fb-aus.1-401892116",
    "sport": "football",
    "sub": "澳超 · 2026",
@@ -7582,11 +7385,89 @@
    "bj": "2027-01-06 22:00",
    "dur": 115,
    "note": "Via Del Mare"
+  },
+  {
+   "id": "fb-ita.1-401874843",
+   "sport": "football",
+   "sub": "意甲 · 2026",
+   "title": "亚特兰大 vs 科莫",
+   "teams": [
+    "亚特兰大",
+    "科莫"
+   ],
+   "bj": "2027-01-07 01:00",
+   "dur": 115,
+   "note": "New Balance Arena"
+  },
+  {
+   "id": "fb-eng.1-401879175",
+   "sport": "football",
+   "sub": "英超 · 2026",
+   "title": "水晶宫 vs 切尔西",
+   "teams": [
+    "水晶宫",
+    "切尔西"
+   ],
+   "bj": "2027-01-07 03:30",
+   "dur": 115,
+   "note": "Selhurst Park"
+  },
+  {
+   "id": "fb-eng.1-401879173",
+   "sport": "football",
+   "sub": "英超 · 2026",
+   "title": "富勒姆 vs 热刺",
+   "teams": [
+    "富勒姆",
+    "热刺"
+   ],
+   "bj": "2027-01-07 03:30",
+   "dur": 115,
+   "note": "Craven Cottage"
+  },
+  {
+   "id": "fb-eng.1-401879172",
+   "sport": "football",
+   "sub": "英超 · 2026",
+   "title": "伊普斯维奇 vs 考文垂",
+   "teams": [
+    "伊普斯维奇",
+    "考文垂"
+   ],
+   "bj": "2027-01-07 03:30",
+   "dur": 115,
+   "note": "Portman Road"
+  },
+  {
+   "id": "fb-ita.1-401874778",
+   "sport": "football",
+   "sub": "意甲 · 2026",
+   "title": "拉齐奥 vs 国际米兰",
+   "teams": [
+    "拉齐奥",
+    "国际米兰"
+   ],
+   "bj": "2027-01-07 03:45",
+   "dur": 115,
+   "note": "Olimpico"
+  },
+  {
+   "id": "fb-eng.1-401879171",
+   "sport": "football",
+   "sub": "英超 · 2026",
+   "title": "利兹联 vs 曼城",
+   "teams": [
+    "利兹联",
+    "曼城"
+   ],
+   "bj": "2027-01-07 04:15",
+   "dur": 115,
+   "note": "Elland Road"
   }
  ],
  "sources": [
-  "足球 英超: 79 场",
-  "足球 西甲: 44 场",
+  "足球 英超: 80 场",
+  "足球 西甲: 43 场",
   "足球 德甲: 27 场",
   "足球 意甲: 50 场",
   "足球 法甲: 27 场",
@@ -7594,8 +7475,8 @@
   "足球 欧联: 18 场",
   "足球 欧协联: 36 场",
   "足球 荷甲: 26 场",
-  "足球 葡超: 40 场",
-  "足球 土超: 29 场",
+  "足球 葡超: 38 场",
+  "足球 土超: 27 场",
   "足球 苏超: 40 场",
   "足球 美职联: 10 场",
   "足球 墨超: 6 场",
