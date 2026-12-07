@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T21:57:09.944Z",
+ "updatedAt": "2026-12-07T04:20:01.533Z",
  "note": "自动更新 44/54 项成功",
  "matches": [
   {
@@ -2676,6 +2676,7 @@
    ],
    "bj": "2026-12-07 04:00",
    "dur": 115,
+   "result": "马竞 5:6 皇家贝蒂斯",
    "note": "Riyadh Air Metropolitano"
   },
   {
@@ -2689,6 +2690,7 @@
    ],
    "bj": "2026-12-07 04:30",
    "dur": 115,
+   "result": "法马利康 3:1 维塞乌",
    "note": "Estádio Municipal 22 de Junho"
   },
   {
@@ -2702,6 +2704,7 @@
    ],
    "bj": "2026-12-07 04:30",
    "dur": 115,
+   "result": "FC Dallas 0:2 St. Louis CITY SC",
    "note": "Toyota Stadium"
   },
   {
@@ -2715,6 +2718,7 @@
    ],
    "bj": "2026-12-07 07:30",
    "dur": 115,
+   "result": "温哥华白帽 4:2 San Jose Earthquakes",
    "note": "BC Place"
   },
   {
@@ -2728,6 +2732,7 @@
    ],
    "bj": "2026-12-07 10:07",
    "dur": 115,
+   "result": "瓜达拉哈拉 1:1 蒙特雷",
    "note": "Estadio Akron"
   },
   {
@@ -4135,6 +4140,32 @@
    "note": "Estádio Cidade de Barcelos"
   },
   {
+   "id": "fb-usa.1-401938766",
+   "sport": "football",
+   "sub": "美职联 · 2026",
+   "title": "新英格兰革命 vs 夏洛特FC",
+   "teams": [
+    "新英格兰革命",
+    "夏洛特FC"
+   ],
+   "bj": "2026-12-13 07:30",
+   "dur": 115,
+   "note": "Gillette Stadium"
+  },
+  {
+   "id": "fb-usa.1-401938810",
+   "sport": "football",
+   "sub": "美职联 · 2026",
+   "title": "温哥华白帽 vs St. Louis CITY SC",
+   "teams": [
+    "温哥华白帽",
+    "St. Louis CITY SC"
+   ],
+   "bj": "2026-12-13 10:00",
+   "dur": 115,
+   "note": "BC Place"
+  },
+  {
    "id": "fb-jpn.1-401877507",
    "sport": "football",
    "sub": "J联赛 · 2026",
@@ -4234,7 +4265,7 @@
     "Western Sydney Wanderers FC",
     "惠灵顿凤凰"
    ],
-   "bj": "2026-12-13 14:00",
+   "bj": "2026-12-13 16:00",
    "dur": 115,
    "note": "CommBank Stadium"
   },
@@ -5108,6 +5139,18 @@
    "bj": "2026-12-19 03:45",
    "dur": 115,
    "note": "Via Del Mare"
+  },
+  {
+   "id": "fb-usa.1-401938809",
+   "sport": "football",
+   "sub": "美职联 · 2026",
+   "title": "TBD Home vs TBD Away",
+   "teams": [
+    "TBD Home",
+    "TBD Away"
+   ],
+   "bj": "2026-12-19 04:00",
+   "dur": 115
   },
   {
    "id": "fb-jpn.1-401877501",
@@ -7580,7 +7623,7 @@
   "足球 葡超: 40 场",
   "足球 土超: 29 场",
   "足球 苏超: 40 场",
-  "足球 美职联: 7 场",
+  "足球 美职联: 10 场",
   "足球 墨超: 4 场",
   "足球 巴甲: 10 场",
   "足球 J联赛: 32 场",
