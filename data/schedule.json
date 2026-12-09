@@ -1,33 +1,7 @@
 {
- "updatedAt": "2026-12-09T18:02:21.310Z",
+ "updatedAt": "2026-12-09T23:46:33.872Z",
  "note": "自动更新 44/54 项成功",
  "matches": [
-  {
-   "id": "tn-wta-186873",
-   "sport": "tennis",
-   "sub": "Open Angers Loire Trélazé · 女单",
-   "title": "Zhang Shuai vs Sarah Iliev",
-   "teams": [
-    "Zhang Shuai",
-    "Sarah Iliev"
-   ],
-   "bj": "2026-12-03 02:20",
-   "dur": 150,
-   "result": "(2) Zhang Shuai 6-2 6-1"
-  },
-  {
-   "id": "tn-wta-186855",
-   "sport": "tennis",
-   "sub": "Open Angers Loire Trélazé · 女单",
-   "title": "Lisa Pigato vs Elena Pridankina",
-   "teams": [
-    "Lisa Pigato",
-    "Elena Pridankina"
-   ],
-   "bj": "2026-12-03 03:35",
-   "dur": 150,
-   "result": "Elena Pridankina 6-2 3-6 6-4"
-  },
   {
    "id": "tn-wta-186861",
    "sport": "tennis",
@@ -1891,6 +1865,7 @@
    ],
    "bj": "2026-12-10 01:45",
    "dur": 115,
+   "result": "皇家贝蒂斯 0:0 科莫",
    "note": "Estadio La Cartuja"
   },
   {
@@ -1904,6 +1879,7 @@
    ],
    "bj": "2026-12-10 01:45",
    "dur": 115,
+   "result": "Slovan Bratislava 0:3 Shakhtar Donetsk",
    "note": "Národny Futbalovy Stadión"
   },
   {
@@ -1917,6 +1893,7 @@
    ],
    "bj": "2026-12-10 03:00",
    "dur": 115,
+   "result": "巴列卡诺 0:5 毕尔巴鄂竞技",
    "note": "Estadio de Vallecas"
   },
   {
@@ -1930,6 +1907,7 @@
    ],
    "bj": "2026-12-10 04:00",
    "dur": 115,
+   "result": "阿森纳 2:4 皇家马德里",
    "note": "Emirates Stadium"
   },
   {
@@ -1943,6 +1921,7 @@
    ],
    "bj": "2026-12-10 04:00",
    "dur": 115,
+   "result": "多特蒙德 2:1 国际米兰",
    "note": "Signal Iduna Park"
   },
   {
@@ -1956,6 +1935,7 @@
    ],
    "bj": "2026-12-10 04:00",
    "dur": 115,
+   "result": "LASK Linz 2:2 Fenerbahce",
    "note": "Raiffeisen Arena (Linz)"
   },
   {
@@ -1969,6 +1949,7 @@
    ],
    "bj": "2026-12-10 04:00",
    "dur": 115,
+   "result": "朗斯 4:0 Bodo/Glimt",
    "note": "Stade Bollaert-Delelis"
   },
   {
@@ -1982,6 +1963,7 @@
    ],
    "bj": "2026-12-10 04:00",
    "dur": 115,
+   "result": "利物浦 1:2 FC Porto",
    "note": "Anfield"
   },
   {
@@ -1995,6 +1977,7 @@
    ],
    "bj": "2026-12-10 04:00",
    "dur": 115,
+   "result": "埃因霍温 1:1 马竞",
    "note": "Philips Stadion"
   },
   {
@@ -2008,6 +1991,7 @@
    ],
    "bj": "2026-12-10 04:00",
    "dur": 115,
+   "result": "斯图加特 0:1 里尔",
    "note": "MHPArena"
   },
   {
@@ -6766,6 +6750,32 @@
    "bj": "2027-01-08 18:45",
    "dur": 115,
    "note": "HBF Park"
+  },
+  {
+   "id": "fb-ned.1-401875502",
+   "sport": "football",
+   "sub": "荷甲 · 2026",
+   "title": "特温特 vs 锡塔德",
+   "teams": [
+    "特温特",
+    "锡塔德"
+   ],
+   "bj": "2027-01-09 03:00",
+   "dur": 115,
+   "note": "De Grolsch Veste"
+  },
+  {
+   "id": "fb-ger.1-401884691",
+   "sport": "football",
+   "sub": "德甲 · 2026",
+   "title": "多特蒙德 vs Mainz",
+   "teams": [
+    "多特蒙德",
+    "Mainz"
+   ],
+   "bj": "2027-01-09 03:30",
+   "dur": 115,
+   "note": "Signal Iduna Park"
   }
  ],
  "sources": [
