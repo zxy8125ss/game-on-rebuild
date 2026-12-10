@@ -1,20 +1,7 @@
 {
- "updatedAt": "2026-12-10T05:07:11.085Z",
+ "updatedAt": "2026-12-10T11:20:35.279Z",
  "note": "自动更新 44/54 项成功",
  "matches": [
-  {
-   "id": "tn-wta-186861",
-   "sport": "tennis",
-   "sub": "Open Angers Loire Trélazé · 女单",
-   "title": "Weronika Falkowska vs Veronika Podrez",
-   "teams": [
-    "Weronika Falkowska",
-    "Veronika Podrez"
-   ],
-   "bj": "2026-12-03 18:05",
-   "dur": 150,
-   "result": "Weronika Falkowska 6-2"
-  },
   {
    "id": "tn-wta-186874",
    "sport": "tennis",
@@ -6776,6 +6763,45 @@
    "bj": "2027-01-09 03:30",
    "dur": 115,
    "note": "Signal Iduna Park"
+  },
+  {
+   "id": "fb-aus.1-401892102",
+   "sport": "football",
+   "sub": "澳超 · 2026",
+   "title": "Newcastle Jets vs 奥克兰FC",
+   "teams": [
+    "Newcastle Jets",
+    "奥克兰FC"
+   ],
+   "bj": "2027-01-09 14:00",
+   "dur": 115,
+   "note": "McDonald Jones Stadium"
+  },
+  {
+   "id": "fb-aus.1-401892101",
+   "sport": "football",
+   "sub": "澳超 · 2026",
+   "title": "Brisbane Roar FC vs 墨尔本胜利",
+   "teams": [
+    "Brisbane Roar FC",
+    "墨尔本胜利"
+   ],
+   "bj": "2027-01-09 15:00",
+   "dur": 115,
+   "note": "Dolphin Stadium"
+  },
+  {
+   "id": "fb-aus.1-401892100",
+   "sport": "football",
+   "sub": "澳超 · 2026",
+   "title": "Adelaide United FC vs 悉尼FC",
+   "teams": [
+    "Adelaide United FC",
+    "悉尼FC"
+   ],
+   "bj": "2027-01-09 16:40",
+   "dur": 115,
+   "note": "Hindmarsh Stadium"
   }
  ],
  "sources": [
