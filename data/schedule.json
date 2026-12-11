@@ -1,21 +1,7 @@
 {
- "updatedAt": "2026-12-11T07:11:42.977Z",
+ "updatedAt": "2026-12-11T12:05:17.594Z",
  "note": "自动更新 44/54 项成功",
  "matches": [
-  {
-   "id": "fb-jpn.1-401877522",
-   "sport": "football",
-   "sub": "J联赛 · 2026",
-   "title": "东京FC vs 川崎前锋",
-   "teams": [
-    "东京FC",
-    "川崎前锋"
-   ],
-   "bj": "2026-12-04 17:30",
-   "dur": 115,
-   "result": "东京FC 1:0 川崎前锋",
-   "note": "Japan National Stadium"
-  },
   {
    "id": "tn-wta-186877",
    "sport": "tennis",
@@ -2378,6 +2364,7 @@
    ],
    "bj": "2026-12-11 16:40",
    "dur": 115,
+   "result": "Adelaide United FC 0:1 Macarthur FC",
    "note": "Hindmarsh Stadium"
   },
   {
@@ -2781,7 +2768,7 @@
    ],
    "bj": "2026-12-13 00:00",
    "dur": 115,
-   "note": "Esenyurt Necmi Kadioglu Stadi"
+   "note": "Recep Tayyip Erdogan Stadium"
   },
   {
    "id": "fb-fra.1-401876370",
@@ -6967,6 +6954,32 @@
    "bj": "2027-01-10 14:00",
    "dur": 115,
    "note": "Melbourne Rectangular Stadium"
+  },
+  {
+   "id": "fb-ned.1-401875497",
+   "sport": "football",
+   "sub": "荷甲 · 2026",
+   "title": "NEC Nijmegen vs SC Cambuur",
+   "teams": [
+    "NEC Nijmegen",
+    "SC Cambuur"
+   ],
+   "bj": "2027-01-10 19:15",
+   "dur": 115,
+   "note": "Goffertstadion"
+  },
+  {
+   "id": "fb-ita.1-401874805",
+   "sport": "football",
+   "sub": "意甲 · 2026",
+   "title": "科莫 vs 拉齐奥",
+   "teams": [
+    "科莫",
+    "拉齐奥"
+   ],
+   "bj": "2027-01-10 19:30",
+   "dur": 115,
+   "note": "Giuseppe Sinigaglia"
   }
  ],
  "sources": [
