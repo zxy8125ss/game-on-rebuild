@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T02:04:56.476Z",
+ "updatedAt": "2026-12-11T07:11:42.977Z",
  "note": "自动更新 44/54 项成功",
  "matches": [
   {
@@ -2364,6 +2364,7 @@
    ],
    "bj": "2026-12-11 10:00",
    "dur": 115,
+   "result": "蓝十字 2:1 瓜达拉哈拉",
    "note": "Estadio Banorte"
   },
   {
@@ -6953,6 +6954,19 @@
    "bj": "2027-01-10 04:00",
    "dur": 115,
    "note": "AFAS Stadion"
+  },
+  {
+   "id": "fb-aus.1-401892099",
+   "sport": "football",
+   "sub": "澳超 · 2026",
+   "title": "Melbourne City FC vs 惠灵顿凤凰",
+   "teams": [
+    "Melbourne City FC",
+    "惠灵顿凤凰"
+   ],
+   "bj": "2027-01-10 14:00",
+   "dur": 115,
+   "note": "Melbourne Rectangular Stadium"
   }
  ],
  "sources": [
