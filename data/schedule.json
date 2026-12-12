@@ -1,63 +1,7 @@
 {
- "updatedAt": "2026-12-12T01:59:18.373Z",
+ "updatedAt": "2026-12-12T07:08:58.448Z",
  "note": "自动更新 44/54 项成功",
  "matches": [
-  {
-   "id": "fb-jpn.1-401877513",
-   "sport": "football",
-   "sub": "J联赛 · 2026",
-   "title": "东京绿茵 vs Kyoto Sanga",
-   "teams": [
-    "东京绿茵",
-    "Kyoto Sanga"
-   ],
-   "bj": "2026-12-05 13:00",
-   "dur": 115,
-   "result": "东京绿茵 1:0 Kyoto Sanga",
-   "note": "Tokyo Stadium"
-  },
-  {
-   "id": "fb-jpn.1-401877515",
-   "sport": "football",
-   "sub": "J联赛 · 2026",
-   "title": "浦和红钻 vs Nagoya Grampus",
-   "teams": [
-    "浦和红钻",
-    "Nagoya Grampus"
-   ],
-   "bj": "2026-12-05 13:00",
-   "dur": 115,
-   "result": "浦和红钻 0:0 Nagoya Grampus",
-   "note": "Saitama Stadium 2002"
-  },
-  {
-   "id": "fb-jpn.1-401877520",
-   "sport": "football",
-   "sub": "J联赛 · 2026",
-   "title": "大阪樱花 vs Mito Hollyhock",
-   "teams": [
-    "大阪樱花",
-    "Mito Hollyhock"
-   ],
-   "bj": "2026-12-05 14:00",
-   "dur": 115,
-   "result": "大阪樱花 1:1 Mito Hollyhock",
-   "note": "Yodoko Sakura Stadium"
-  },
-  {
-   "id": "fb-jpn.1-401877509",
-   "sport": "football",
-   "sub": "J联赛 · 2026",
-   "title": "长崎成功丸 vs Shimizu S-Pulse",
-   "teams": [
-    "长崎成功丸",
-    "Shimizu S-Pulse"
-   ],
-   "bj": "2026-12-05 14:00",
-   "dur": 115,
-   "result": "长崎成功丸 2:2 Shimizu S-Pulse",
-   "note": "PEACE STADIUM Connected by SoftBank"
-  },
   {
    "id": "fb-aus.1-401892130",
    "sport": "football",
@@ -2260,6 +2204,7 @@
    ],
    "bj": "2026-12-12 12:00",
    "dur": 115,
+   "result": "奥克兰FC 0:1 悉尼FC",
    "note": "Go Media Stadium"
   },
   {
@@ -2273,6 +2218,7 @@
    ],
    "bj": "2026-12-12 13:00",
    "dur": 115,
+   "result": "大阪樱花 1:2 町田泽维亚",
    "note": "Yodoko Sakura Stadium"
   },
   {
@@ -2286,6 +2232,7 @@
    ],
    "bj": "2026-12-12 13:00",
    "dur": 115,
+   "result": "Shimizu S-Pulse 3:2 神户胜利船",
    "note": "IAI Stadium Nihondaira"
   },
   {
