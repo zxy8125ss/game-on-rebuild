@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T21:02:43.651Z",
+ "updatedAt": "2026-12-12T01:59:18.374Z",
  "matches": [
   {
    "id": "fb-jpn.1-401877513",
@@ -2332,6 +2332,7 @@
    ],
    "bj": "2026-12-12 03:30",
    "dur": 115,
+   "result": "汉堡 1:3 Schalke 04",
    "note": "Volksparkstadion"
   },
   {
@@ -2345,6 +2346,7 @@
    ],
    "bj": "2026-12-12 03:45",
    "dur": 115,
+   "result": "乌迪内斯 2:3 弗罗西诺内",
    "note": "Stadio Friuli"
   },
   {
@@ -2358,6 +2360,7 @@
    ],
    "bj": "2026-12-12 03:45",
    "dur": 115,
+   "result": "欧塞尔 1:1 图卢兹",
    "note": "Stade de l'Abbé-Deschamps"
   },
   {
@@ -2371,6 +2374,7 @@
    ],
    "bj": "2026-12-12 04:00",
    "dur": 115,
+   "result": "埃尔切 0:0 塞维利亚",
    "note": "Estadio Martínez Valero"
   },
   {
@@ -2384,6 +2388,7 @@
    ],
    "bj": "2026-12-12 04:15",
    "dur": 115,
+   "result": "维塞乌 1:1 Arouca",
    "note": "Estádio do Fontelo"
   },
   {
@@ -2396,7 +2401,8 @@
     "Darwin Blanch"
    ],
    "bj": "2026-12-12 04:20",
-   "dur": 150
+   "dur": 150,
+   "result": "(5) Darwin Blanch"
   },
   {
    "id": "fb-aus.1-401892126",
@@ -2436,28 +2442,6 @@
    "bj": "2026-12-12 13:00",
    "dur": 115,
    "note": "IAI Stadium Nihondaira"
-  },
-  {
-   "id": "tn-atp-187762",
-   "sport": "tennis",
-   "sub": "Next Gen ATP Finals · 男单",
-   "title": "TBD vs Jan Kumstat",
-   "teams": [
-    "Jan Kumstat"
-   ],
-   "bj": "2026-12-12 13:00",
-   "dur": 150
-  },
-  {
-   "id": "tn-atp-187763",
-   "sport": "tennis",
-   "sub": "Next Gen ATP Finals · 男单",
-   "title": "Rei Sakamoto vs TBD",
-   "teams": [
-    "Rei Sakamoto"
-   ],
-   "bj": "2026-12-12 13:00",
-   "dur": 150
   },
   {
    "id": "fb-aus.1-401892125",
@@ -2822,6 +2806,30 @@
    "bj": "2026-12-13 02:00",
    "dur": 115,
    "note": "Estádio do Marítimo"
+  },
+  {
+   "id": "tn-atp-187763",
+   "sport": "tennis",
+   "sub": "Next Gen ATP Finals · 男单",
+   "title": "Rei Sakamoto vs Martin Landaluce",
+   "teams": [
+    "Rei Sakamoto",
+    "Martin Landaluce"
+   ],
+   "bj": "2026-12-13 02:00",
+   "dur": 150
+  },
+  {
+   "id": "tn-atp-187762",
+   "sport": "tennis",
+   "sub": "Next Gen ATP Finals · 男单",
+   "title": "Darwin Blanch vs Jan Kumstat",
+   "teams": [
+    "Darwin Blanch",
+    "Jan Kumstat"
+   ],
+   "bj": "2026-12-13 03:30",
+   "dur": 150
   },
   {
    "id": "fb-ita.1-401874821",
