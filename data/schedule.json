@@ -1,35 +1,7 @@
 {
- "updatedAt": "2026-12-12T07:08:58.448Z",
+ "updatedAt": "2026-12-12T12:22:34.110Z",
  "note": "自动更新 44/54 项成功",
  "matches": [
-  {
-   "id": "fb-aus.1-401892130",
-   "sport": "football",
-   "sub": "澳超 · 2026",
-   "title": "Western Sydney Wanderers FC vs Perth Glory FC",
-   "teams": [
-    "Western Sydney Wanderers FC",
-    "Perth Glory FC"
-   ],
-   "bj": "2026-12-05 16:40",
-   "dur": 115,
-   "result": "Western Sydney Wanderers FC 1:0 Perth Glory FC",
-   "note": "CommBank Stadium"
-  },
-  {
-   "id": "fb-tur.1-401888232",
-   "sport": "football",
-   "sub": "土超 · 2026",
-   "title": "科尼亚 vs 加济安泰普",
-   "teams": [
-    "科尼亚",
-    "加济安泰普"
-   ],
-   "bj": "2026-12-05 18:30",
-   "dur": 115,
-   "result": "科尼亚 2:0 加济安泰普",
-   "note": "Medas Konya Büyüksehir Stadyumu"
-  },
   {
    "id": "fb-eng.1-401879213",
    "sport": "football",
@@ -2246,6 +2218,7 @@
    ],
    "bj": "2026-12-12 14:00",
    "dur": 115,
+   "result": "中央海岸水手 0:1 Brisbane Roar FC",
    "note": "Central Coast Stadium"
   },
   {
@@ -2259,6 +2232,7 @@
    ],
    "bj": "2026-12-12 15:00",
    "dur": 115,
+   "result": "大阪钢巴 1:0 东京绿茵",
    "note": "Suita City Football Stadium"
   },
   {
@@ -2272,6 +2246,7 @@
    ],
    "bj": "2026-12-12 16:40",
    "dur": 115,
+   "result": "墨尔本胜利 2:1 Newcastle Jets",
    "note": "Melbourne Rectangular Stadium"
   },
   {
