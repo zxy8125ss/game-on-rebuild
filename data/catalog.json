@@ -1,20 +1,6 @@
 {
- "updatedAt": "2026-12-13T00:39:19.102Z",
+ "updatedAt": "2026-12-13T05:41:07.583Z",
  "matches": [
-  {
-   "id": "fb-jpn.1-401877510",
-   "sport": "football",
-   "sub": "J联赛 · 2026",
-   "title": "广岛三箭 vs 神户胜利船",
-   "teams": [
-    "广岛三箭",
-    "神户胜利船"
-   ],
-   "bj": "2026-12-06 13:00",
-   "dur": 115,
-   "result": "广岛三箭 0:1 神户胜利船",
-   "note": "Edion Peace Wing Hiroshima"
-  },
   {
    "id": "fb-jpn.1-401877511",
    "sport": "football",
@@ -2263,6 +2249,7 @@
    ],
    "bj": "2026-12-13 07:30",
    "dur": 115,
+   "result": "新英格兰革命 2:0 夏洛特FC",
    "note": "Gillette Stadium"
   },
   {
@@ -2276,6 +2263,7 @@
    ],
    "bj": "2026-12-13 10:00",
    "dur": 115,
+   "result": "温哥华白帽 2:0 St. Louis CITY SC",
    "note": "BC Place"
   },
   {
@@ -3518,13 +3506,14 @@
    "id": "fb-usa.1-401938809",
    "sport": "football",
    "sub": "美职联 · 2026",
-   "title": "TBD Home vs TBD Away",
+   "title": "温哥华白帽 vs 新英格兰革命",
    "teams": [
-    "TBD Home",
-    "TBD Away"
+    "温哥华白帽",
+    "新英格兰革命"
    ],
-   "bj": "2026-12-19 04:00",
-   "dur": 115
+   "bj": "2026-12-19 10:00",
+   "dur": 115,
+   "note": "BC Place"
   },
   {
    "id": "fb-jpn.1-401877501",
