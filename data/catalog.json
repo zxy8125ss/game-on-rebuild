@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T19:48:27.038Z",
+ "updatedAt": "2026-12-13T00:39:19.102Z",
  "matches": [
   {
    "id": "fb-jpn.1-401877510",
@@ -2111,6 +2111,7 @@
    ],
    "bj": "2026-12-13 02:00",
    "dur": 115,
+   "result": "马里迪莫 1:2 里奥阿维",
    "note": "Estádio do Marítimo"
   },
   {
@@ -2123,7 +2124,8 @@
     "Martin Landaluce"
    ],
    "bj": "2026-12-13 02:05",
-   "dur": 150
+   "dur": 150,
+   "result": "(1) Martin Landaluce"
   },
   {
    "id": "fb-ita.1-401874821",
@@ -2136,6 +2138,7 @@
    ],
    "bj": "2026-12-13 03:45",
    "dur": 115,
+   "result": "科莫 2:1 博洛尼亚",
    "note": "Giuseppe Sinigaglia"
   },
   {
@@ -2149,6 +2152,7 @@
    ],
    "bj": "2026-12-13 03:45",
    "dur": 115,
+   "result": "昂热 1:0 斯特拉斯堡",
    "note": "Stade Raymond Kopa"
   },
   {
@@ -2162,6 +2166,7 @@
    ],
    "bj": "2026-12-13 03:45",
    "dur": 115,
+   "result": "布雷斯特 0:1 特鲁瓦",
    "note": "Stade Francis-Le Blé"
   },
   {
@@ -2175,6 +2180,7 @@
    ],
    "bj": "2026-12-13 03:45",
    "dur": 115,
+   "result": "Le Havre AC 2:0 Le Mans",
    "note": "Stade Océane"
   },
   {
@@ -2188,19 +2194,8 @@
    ],
    "bj": "2026-12-13 03:45",
    "dur": 115,
+   "result": "尼斯 1:2 朗斯",
    "note": "Allianz Riviera"
-  },
-  {
-   "id": "tn-atp-187762",
-   "sport": "tennis",
-   "sub": "Next Gen ATP Finals · 男单",
-   "title": "Darwin Blanch vs Jan Kumstat",
-   "teams": [
-    "Darwin Blanch",
-    "Jan Kumstat"
-   ],
-   "bj": "2026-12-13 03:50",
-   "dur": 150
   },
   {
    "id": "fb-esp.1-401882775",
@@ -2213,6 +2208,7 @@
    ],
    "bj": "2026-12-13 04:00",
    "dur": 115,
+   "result": "皇家贝蒂斯 1:1 桑坦德竞技",
    "note": "Estadio La Cartuja"
   },
   {
@@ -2226,7 +2222,21 @@
    ],
    "bj": "2026-12-13 04:00",
    "dur": 115,
+   "result": "兹沃勒 0:2 埃克塞尔西奥",
    "note": "MAC³PARK Stadion"
+  },
+  {
+   "id": "tn-atp-187762",
+   "sport": "tennis",
+   "sub": "Next Gen ATP Finals · 男单",
+   "title": "Darwin Blanch vs Jan Kumstat",
+   "teams": [
+    "Darwin Blanch",
+    "Jan Kumstat"
+   ],
+   "bj": "2026-12-13 04:10",
+   "dur": 150,
+   "result": "(5) Darwin Blanch 4-2"
   },
   {
    "id": "fb-por.1-401885372",
@@ -2239,6 +2249,7 @@
    ],
    "bj": "2026-12-13 04:30",
    "dur": 115,
+   "result": "吉尔维森特 0:4 里斯本竞技",
    "note": "Estádio Cidade de Barcelos"
   },
   {
@@ -2678,6 +2689,18 @@
    "bj": "2026-12-14 00:00",
    "dur": 115,
    "note": "Şükrü Saracoğlu Stadium"
+  },
+  {
+   "id": "tn-atp-187768",
+   "sport": "tennis",
+   "sub": "Next Gen ATP Finals · 男单",
+   "title": "Darwin Blanch vs Martin Landaluce",
+   "teams": [
+    "Darwin Blanch",
+    "Martin Landaluce"
+   ],
+   "bj": "2026-12-14 00:00",
+   "dur": 150
   },
   {
    "id": "fb-fra.1-401876369",
