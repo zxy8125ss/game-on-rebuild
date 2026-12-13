@@ -1,62 +1,6 @@
 {
- "updatedAt": "2026-12-13T05:41:07.583Z",
+ "updatedAt": "2026-12-13T10:02:29.311Z",
  "matches": [
-  {
-   "id": "fb-jpn.1-401877511",
-   "sport": "football",
-   "sub": "J联赛 · 2026",
-   "title": "大阪钢巴 vs 横滨水手",
-   "teams": [
-    "大阪钢巴",
-    "横滨水手"
-   ],
-   "bj": "2026-12-06 14:00",
-   "dur": 115,
-   "result": "大阪钢巴 0:0 横滨水手",
-   "note": "Suita City Football Stadium"
-  },
-  {
-   "id": "fb-aus.1-401892129",
-   "sport": "football",
-   "sub": "澳超 · 2026",
-   "title": "悉尼FC vs 墨尔本胜利",
-   "teams": [
-    "悉尼FC",
-    "墨尔本胜利"
-   ],
-   "bj": "2026-12-06 14:00",
-   "dur": 115,
-   "result": "悉尼FC 2:2 墨尔本胜利",
-   "note": "Allianz Stadium"
-  },
-  {
-   "id": "fb-jpn.1-401877521",
-   "sport": "football",
-   "sub": "J联赛 · 2026",
-   "title": "Kashiwa Reysol vs 福冈黄蜂",
-   "teams": [
-    "Kashiwa Reysol",
-    "福冈黄蜂"
-   ],
-   "bj": "2026-12-06 15:00",
-   "dur": 115,
-   "result": "Kashiwa Reysol 1:0 福冈黄蜂",
-   "note": "Sankyo Frontier Kashiwa Stadium"
-  },
-  {
-   "id": "fb-jpn.1-401877512",
-   "sport": "football",
-   "sub": "J联赛 · 2026",
-   "title": "町田泽维亚 vs Fagiano Okayama",
-   "teams": [
-    "町田泽维亚",
-    "Fagiano Okayama"
-   ],
-   "bj": "2026-12-06 15:00",
-   "dur": 115,
-   "result": "町田泽维亚 1:1 Fagiano Okayama",
-   "note": "Machida Gion Stadium"
-  },
   {
    "id": "fb-tur.1-401888229",
    "sport": "football",
@@ -2277,6 +2221,7 @@
    ],
    "bj": "2026-12-13 12:00",
    "dur": 115,
+   "result": "横滨水手 1:0 长崎成功丸",
    "note": "Nissan Stadium"
   },
   {
@@ -2290,6 +2235,7 @@
    ],
    "bj": "2026-12-13 13:00",
    "dur": 115,
+   "result": "Fagiano Okayama 0:0 Kashiwa Reysol",
    "note": "City Light Stadium"
   },
   {
@@ -2303,6 +2249,7 @@
    ],
    "bj": "2026-12-13 13:00",
    "dur": 115,
+   "result": "Kyoto Sanga 1:3 千叶市原",
    "note": "Sanga Stadium by Kyocera"
   },
   {
@@ -2316,6 +2263,7 @@
    ],
    "bj": "2026-12-13 13:00",
    "dur": 115,
+   "result": "广岛三箭 3:1 Kashima Antlers",
    "note": "Edion Peace Wing Hiroshima"
   },
   {
@@ -2329,6 +2277,7 @@
    ],
    "bj": "2026-12-13 14:00",
    "dur": 115,
+   "result": "福冈黄蜂 1:3 东京FC",
    "note": "Best Denki Stadium"
   },
   {
@@ -2342,6 +2291,7 @@
    ],
    "bj": "2026-12-13 14:00",
    "dur": 115,
+   "result": "Nagoya Grampus 1:1 Mito Hollyhock",
    "note": "Toyota Stadium (Japan)"
   },
   {
@@ -2355,6 +2305,7 @@
    ],
    "bj": "2026-12-13 14:00",
    "dur": 115,
+   "result": "浦和红钻 0:3 川崎前锋",
    "note": "Saitama Stadium 2002"
   },
   {
@@ -2368,6 +2319,7 @@
    ],
    "bj": "2026-12-13 16:00",
    "dur": 115,
+   "result": "Western Sydney Wanderers FC 1:6 惠灵顿凤凰",
    "note": "CommBank Stadium"
   },
   {
@@ -2379,7 +2331,7 @@
     "Min Liu",
     "Aneta Kucmova"
    ],
-   "bj": "2026-12-13 17:30",
+   "bj": "2026-12-13 17:35",
    "dur": 150
   },
   {
