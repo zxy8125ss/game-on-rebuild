@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T05:46:06.055Z",
+ "updatedAt": "2026-12-15T11:31:43.209Z",
  "matches": [
   {
    "id": "fb-uefa.champions-401915290",
@@ -2479,6 +2479,7 @@
    ],
    "bj": "2026-12-15 16:30",
    "dur": 115,
+   "result": "Adelaide United FC 0:1 Brisbane Roar FC",
    "note": "Hindmarsh Stadium"
   },
   {
@@ -2490,8 +2491,9 @@
     "Polina Iatcenko",
     "Mia Ristic"
    ],
-   "bj": "2026-12-15 17:00",
-   "dur": 150
+   "bj": "2026-12-15 17:05",
+   "dur": 150,
+   "result": "Mia Ristic 6-2 7-5"
   },
   {
    "id": "tn-wta-187589",
@@ -2502,7 +2504,7 @@
     "Ekaterine Gorgodze",
     "Samira De Stefano"
    ],
-   "bj": "2026-12-15 18:30",
+   "bj": "2026-12-15 18:50",
    "dur": 150
   },
   {
@@ -2514,7 +2516,7 @@
     "泰希曼",
     "Alice Tubello"
    ],
-   "bj": "2026-12-15 19:30",
+   "bj": "2026-12-15 20:15",
    "dur": 150
   },
   {
@@ -2526,7 +2528,7 @@
     "Weronika Falkowska",
     "亚历山德罗娃"
    ],
-   "bj": "2026-12-15 22:30",
+   "bj": "2026-12-15 23:15",
    "dur": 150
   },
   {
@@ -2538,7 +2540,7 @@
     "Tamara Korpatsch",
     "Anna-Lena Friedsam"
    ],
-   "bj": "2026-12-16 00:00",
+   "bj": "2026-12-16 00:45",
    "dur": 150
   },
   {
@@ -2550,7 +2552,7 @@
     "Gina Feistel",
     "Greet Minnen"
    ],
-   "bj": "2026-12-16 01:30",
+   "bj": "2026-12-16 02:15",
    "dur": 150
   },
   {
@@ -2573,6 +2575,17 @@
    "teams": [
     "雅克莫",
     "索尔维托尔莫"
+   ],
+   "bj": "2026-12-16 13:00",
+   "dur": 150
+  },
+  {
+   "id": "tn-wta-187613",
+   "sport": "tennis",
+   "sub": "Open BLS de Limoges · 女单",
+   "title": "Mia Ristic vs TBD",
+   "teams": [
+    "Mia Ristic"
    ],
    "bj": "2026-12-16 13:00",
    "dur": 150
