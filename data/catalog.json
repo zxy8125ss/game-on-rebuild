@@ -1,19 +1,6 @@
 {
- "updatedAt": "2026-12-16T19:13:01.007Z",
+ "updatedAt": "2026-12-16T22:15:59.499Z",
  "matches": [
-  {
-   "id": "tn-atp-187752",
-   "sport": "tennis",
-   "sub": "Next Gen ATP Finals · 男单",
-   "title": "Joel Josef Schwaerzler vs Martin Landaluce",
-   "teams": [
-    "Joel Josef Schwaerzler",
-    "Martin Landaluce"
-   ],
-   "bj": "2026-12-10 04:40",
-   "dur": 150,
-   "result": "(1) Martin Landaluce 4-1 4-2 4-2"
-  },
   {
    "id": "tn-atp-187760",
    "sport": "tennis",
@@ -2345,7 +2332,8 @@
     "Lisa Pigato"
    ],
    "bj": "2026-12-17 02:10",
-   "dur": 150
+   "dur": 150,
+   "result": "(6) Lisa Pigato 6-4 6-1"
   },
   {
    "id": "tn-wta-187609",
@@ -2356,8 +2344,9 @@
     "季莫菲耶娃",
     "Greet Minnen"
    ],
-   "bj": "2026-12-17 03:30",
-   "dur": 150
+   "bj": "2026-12-17 03:50",
+   "dur": 150,
+   "result": "Greet Minnen 7-5 6-3"
   },
   {
    "id": "tn-wta-187608",
@@ -2664,6 +2653,18 @@
    "bj": "2026-12-18 04:00",
    "dur": 115,
    "note": "Stadionul Ion Oblemenco"
+  },
+  {
+   "id": "tn-wta-187604",
+   "sport": "tennis",
+   "sub": "Open BLS de Limoges · 女单",
+   "title": "Greet Minnen vs Lisa Pigato",
+   "teams": [
+    "Greet Minnen",
+    "Lisa Pigato"
+   ],
+   "bj": "2026-12-18 13:00",
+   "dur": 150
   },
   {
    "id": "fb-aus.1-401892122",
