@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T07:01:38.673Z",
+ "updatedAt": "2026-12-16T10:15:25.431Z",
  "note": "自动更新 44/54 项成功",
  "matches": [
   {
@@ -2249,7 +2249,7 @@
     "Vendula Valdmannova",
     "Tina Nadine Smith"
    ],
-   "bj": "2026-12-16 17:00",
+   "bj": "2026-12-16 17:05",
    "dur": 150
   },
   {
@@ -6386,6 +6386,19 @@
    "bj": "2027-01-15 03:30",
    "dur": 115,
    "note": "Veltins Arena"
+  },
+  {
+   "id": "fb-aus.1-401892097",
+   "sport": "football",
+   "sub": "澳超 · 2026",
+   "title": "墨尔本胜利 vs 奥克兰FC",
+   "teams": [
+    "墨尔本胜利",
+    "奥克兰FC"
+   ],
+   "bj": "2027-01-15 16:40",
+   "dur": 115,
+   "note": "Melbourne Rectangular Stadium"
   }
  ],
  "sources": [
