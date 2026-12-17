@@ -1,32 +1,6 @@
 {
- "updatedAt": "2026-12-17T11:04:00.142Z",
+ "updatedAt": "2026-12-17T15:27:21.681Z",
  "matches": [
-  {
-   "id": "tn-atp-187760",
-   "sport": "tennis",
-   "sub": "Next Gen ATP Finals · 男单",
-   "title": "Pierluigi Basile vs Rei Sakamoto",
-   "teams": [
-    "Pierluigi Basile",
-    "Rei Sakamoto"
-   ],
-   "bj": "2026-12-10 21:05",
-   "dur": 150,
-   "result": "(3) Rei Sakamoto 4-2 4-1"
-  },
-  {
-   "id": "tn-atp-187757",
-   "sport": "tennis",
-   "sub": "Next Gen ATP Finals · 男单",
-   "title": "Jan Kumstat vs Moise Kouame",
-   "teams": [
-    "Jan Kumstat",
-    "Moise Kouame"
-   ],
-   "bj": "2026-12-10 22:35",
-   "dur": 150,
-   "result": "(6) Jan Kumstat 4-0 4-1 4-2"
-  },
   {
    "id": "fb-uefa.europa.conf-401915737",
    "sport": "football",
@@ -2371,7 +2345,8 @@
     "Zhang Shuai"
    ],
    "bj": "2026-12-17 19:00",
-   "dur": 150
+   "dur": 150,
+   "result": "(4) Zhang Shuai 6-2 6-4"
   },
   {
    "id": "tn-wta-187606",
@@ -2383,7 +2358,8 @@
     "Aneta Kucmova"
    ],
    "bj": "2026-12-17 20:30",
-   "dur": 150
+   "dur": 150,
+   "result": "Jenny Lim 6-1 6-1"
   },
   {
    "id": "tn-wta-187607",
@@ -2394,8 +2370,9 @@
     "Anna-Lena Friedsam",
     "Jessika Ponchet"
    ],
-   "bj": "2026-12-17 22:00",
-   "dur": 150
+   "bj": "2026-12-17 21:50",
+   "dur": 150,
+   "result": "Jessika Ponchet 6-3 6-4"
   },
   {
    "id": "tn-wta-187613",
@@ -2656,11 +2633,24 @@
    "note": "Stadionul Ion Oblemenco"
   },
   {
+   "id": "tn-wta-187611",
+   "sport": "tennis",
+   "sub": "Open BLS de Limoges · 女单",
+   "title": "Jenny Lim vs Zhang Shuai",
+   "teams": [
+    "Jenny Lim",
+    "Zhang Shuai"
+   ],
+   "bj": "2026-12-18 13:00",
+   "dur": 150
+  },
+  {
    "id": "tn-wta-187605",
    "sport": "tennis",
    "sub": "Open BLS de Limoges · 女单",
-   "title": "TBD vs Joanna Garland",
+   "title": "Jessika Ponchet vs Joanna Garland",
    "teams": [
+    "Jessika Ponchet",
     "Joanna Garland"
    ],
    "bj": "2026-12-18 13:00",

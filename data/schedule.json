@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T11:04:00.141Z",
+ "updatedAt": "2026-12-17T15:27:21.681Z",
  "note": "自动更新 44/54 项成功",
  "matches": [
   {
@@ -2229,7 +2229,8 @@
     "Zhang Shuai"
    ],
    "bj": "2026-12-17 19:00",
-   "dur": 150
+   "dur": 150,
+   "result": "(4) Zhang Shuai 6-2 6-4"
   },
   {
    "id": "tn-wta-187606",
@@ -2241,7 +2242,8 @@
     "Aneta Kucmova"
    ],
    "bj": "2026-12-17 20:30",
-   "dur": 150
+   "dur": 150,
+   "result": "Jenny Lim 6-1 6-1"
   },
   {
    "id": "tn-wta-187607",
@@ -2252,8 +2254,9 @@
     "Anna-Lena Friedsam",
     "Jessika Ponchet"
    ],
-   "bj": "2026-12-17 22:00",
-   "dur": 150
+   "bj": "2026-12-17 21:50",
+   "dur": 150,
+   "result": "Jessika Ponchet 6-3 6-4"
   },
   {
    "id": "tn-wta-187613",
@@ -2514,11 +2517,24 @@
    "note": "Stadionul Ion Oblemenco"
   },
   {
+   "id": "tn-wta-187611",
+   "sport": "tennis",
+   "sub": "Open BLS de Limoges · 女单",
+   "title": "Jenny Lim vs Zhang Shuai",
+   "teams": [
+    "Jenny Lim",
+    "Zhang Shuai"
+   ],
+   "bj": "2026-12-18 13:00",
+   "dur": 150
+  },
+  {
    "id": "tn-wta-187605",
    "sport": "tennis",
    "sub": "Open BLS de Limoges · 女单",
-   "title": "TBD vs Joanna Garland",
+   "title": "Jessika Ponchet vs Joanna Garland",
    "teams": [
+    "Jessika Ponchet",
     "Joanna Garland"
    ],
    "bj": "2026-12-18 13:00",
@@ -6487,6 +6503,175 @@
    "bj": "2027-01-16 18:45",
    "dur": 115,
    "note": "HBF Park"
+  },
+  {
+   "id": "fb-eng.1-401878724",
+   "sport": "football",
+   "sub": "英超 · 2026",
+   "title": "考文垂 vs 埃弗顿",
+   "teams": [
+    "考文垂",
+    "埃弗顿"
+   ],
+   "bj": "2027-01-16 20:30",
+   "dur": 115,
+   "note": "Coventry Building Society Arena"
+  },
+  {
+   "id": "fb-tur.1-401888361",
+   "sport": "football",
+   "sub": "土超 · 2026",
+   "title": "Çorum FK vs 科尼亚",
+   "teams": [
+    "Çorum FK",
+    "科尼亚"
+   ],
+   "bj": "2027-01-16 21:00",
+   "dur": 115,
+   "note": "Çorum Sehir Stadyumu"
+  },
+  {
+   "id": "fb-ita.1-401874846",
+   "sport": "football",
+   "sub": "意甲 · 2026",
+   "title": "卡利亚里 vs 科莫",
+   "teams": [
+    "卡利亚里",
+    "科莫"
+   ],
+   "bj": "2027-01-16 22:00",
+   "dur": 115,
+   "note": "Unipol Domus"
+  },
+  {
+   "id": "fb-ger.1-401884673",
+   "sport": "football",
+   "sub": "德甲 · 2026",
+   "title": "多特蒙德 vs 弗赖堡",
+   "teams": [
+    "多特蒙德",
+    "弗赖堡"
+   ],
+   "bj": "2027-01-16 22:30",
+   "dur": 115,
+   "note": "Signal Iduna Park"
+  },
+  {
+   "id": "fb-ger.1-401884668",
+   "sport": "football",
+   "sub": "德甲 · 2026",
+   "title": "门兴 vs 柏林联合",
+   "teams": [
+    "门兴",
+    "柏林联合"
+   ],
+   "bj": "2027-01-16 22:30",
+   "dur": 115,
+   "note": "BORUSSIA-PARK"
+  },
+  {
+   "id": "fb-ger.1-401884667",
+   "sport": "football",
+   "sub": "德甲 · 2026",
+   "title": "汉堡 vs 奥格斯堡",
+   "teams": [
+    "汉堡",
+    "奥格斯堡"
+   ],
+   "bj": "2027-01-16 22:30",
+   "dur": 115,
+   "note": "Volksparkstadion"
+  },
+  {
+   "id": "fb-ger.1-401884665",
+   "sport": "football",
+   "sub": "德甲 · 2026",
+   "title": "帕德博恩 vs 科隆",
+   "teams": [
+    "帕德博恩",
+    "科隆"
+   ],
+   "bj": "2027-01-16 22:30",
+   "dur": 115,
+   "note": "Home Deluxe Arena"
+  },
+  {
+   "id": "fb-ger.1-401884671",
+   "sport": "football",
+   "sub": "德甲 · 2026",
+   "title": "霍芬海姆 vs 莱比锡红牛",
+   "teams": [
+    "霍芬海姆",
+    "莱比锡红牛"
+   ],
+   "bj": "2027-01-16 22:30",
+   "dur": 115,
+   "note": "PreZero Arena"
+  },
+  {
+   "id": "fb-eng.1-401879167",
+   "sport": "football",
+   "sub": "英超 · 2026",
+   "title": "切尔西 vs 桑德兰",
+   "teams": [
+    "切尔西",
+    "桑德兰"
+   ],
+   "bj": "2027-01-16 23:00",
+   "dur": 115,
+   "note": "Stamford Bridge"
+  },
+  {
+   "id": "fb-eng.1-401878723",
+   "sport": "football",
+   "sub": "英超 · 2026",
+   "title": "赫尔城 vs 阿森纳",
+   "teams": [
+    "赫尔城",
+    "阿森纳"
+   ],
+   "bj": "2027-01-16 23:00",
+   "dur": 115,
+   "note": "The MKM Stadium"
+  },
+  {
+   "id": "fb-eng.1-401879166",
+   "sport": "football",
+   "sub": "英超 · 2026",
+   "title": "利物浦 vs 水晶宫",
+   "teams": [
+    "利物浦",
+    "水晶宫"
+   ],
+   "bj": "2027-01-16 23:00",
+   "dur": 115,
+   "note": "Anfield"
+  },
+  {
+   "id": "fb-eng.1-401878722",
+   "sport": "football",
+   "sub": "英超 · 2026",
+   "title": "曼城 vs 诺丁汉森林",
+   "teams": [
+    "曼城",
+    "诺丁汉森林"
+   ],
+   "bj": "2027-01-16 23:00",
+   "dur": 115,
+   "note": "Etihad Stadium"
+  },
+  {
+   "id": "fb-eng.1-401878721",
+   "sport": "football",
+   "sub": "英超 · 2026",
+   "title": "纽卡斯尔 vs 富勒姆",
+   "teams": [
+    "纽卡斯尔",
+    "富勒姆"
+   ],
+   "bj": "2027-01-16 23:00",
+   "dur": 115,
+   "note": "St. James' Park"
   }
  ],
  "sources": [
@@ -6510,7 +6695,7 @@
   "足球 中超: 0 场",
   "足球 世预赛欧洲区: 0 场",
   "网球 ATP: 15 场",
-  "网球 WTA: 30 场",
+  "网球 WTA: 31 场",
   "F1: 跳过（403 https://api.jolpi.ca/ergast/f1/current/races.json?limit=100）",
   "电竞 LPL/2026 Season/Split 1: 55 场",
   "电竞 LPL/2026 Season/Split 1 Playoffs: 20 场",
