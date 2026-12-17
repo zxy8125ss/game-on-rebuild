@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T03:19:23.499Z",
+ "updatedAt": "2026-12-17T11:04:00.142Z",
  "matches": [
   {
    "id": "tn-atp-187760",
@@ -2357,8 +2357,9 @@
     "Ekaterine Gorgodze",
     "Joanna Garland"
    ],
-   "bj": "2026-12-17 17:00",
-   "dur": 150
+   "bj": "2026-12-17 17:05",
+   "dur": 150,
+   "result": "(8) Joanna Garland 6-3 7-5"
   },
   {
    "id": "tn-wta-187614",
@@ -2369,7 +2370,7 @@
     "Vendula Valdmannova",
     "Zhang Shuai"
    ],
-   "bj": "2026-12-17 18:30",
+   "bj": "2026-12-17 19:00",
    "dur": 150
   },
   {
@@ -2381,7 +2382,7 @@
     "Jenny Lim",
     "Aneta Kucmova"
    ],
-   "bj": "2026-12-17 19:30",
+   "bj": "2026-12-17 20:30",
    "dur": 150
   },
   {
@@ -2393,7 +2394,7 @@
     "Anna-Lena Friedsam",
     "Jessika Ponchet"
    ],
-   "bj": "2026-12-17 21:00",
+   "bj": "2026-12-17 22:00",
    "dur": 150
   },
   {
@@ -2405,7 +2406,7 @@
     "Mia Ristic",
     "亚历山德罗娃"
    ],
-   "bj": "2026-12-17 22:30",
+   "bj": "2026-12-17 23:30",
    "dur": 150
   },
   {
@@ -2417,7 +2418,7 @@
     "索尔维托尔莫",
     "Alice Tubello"
    ],
-   "bj": "2026-12-18 00:00",
+   "bj": "2026-12-18 01:00",
    "dur": 150
   },
   {
@@ -2653,6 +2654,17 @@
    "bj": "2026-12-18 04:00",
    "dur": 115,
    "note": "Stadionul Ion Oblemenco"
+  },
+  {
+   "id": "tn-wta-187605",
+   "sport": "tennis",
+   "sub": "Open BLS de Limoges · 女单",
+   "title": "TBD vs Joanna Garland",
+   "teams": [
+    "Joanna Garland"
+   ],
+   "bj": "2026-12-18 13:00",
+   "dur": 150
   },
   {
    "id": "tn-wta-187604",
