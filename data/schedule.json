@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T19:06:06.422Z",
+ "updatedAt": "2026-12-18T02:23:50.737Z",
  "note": "自动更新 44/54 项成功",
  "matches": [
   {
@@ -1777,6 +1777,7 @@
    ],
    "bj": "2026-12-18 04:00",
    "dur": 115,
+   "result": "Ajax Amsterdam 1:2 赫塔菲",
    "note": "Johan Cruijff Arena"
   },
   {
@@ -1790,6 +1791,7 @@
    ],
    "bj": "2026-12-18 04:00",
    "dur": 115,
+   "result": "摩纳哥 6:0 Lincoln Red Imps",
    "note": "Stade Louis II"
   },
   {
@@ -1803,6 +1805,7 @@
    ],
    "bj": "2026-12-18 04:00",
    "dur": 115,
+   "result": "亚特兰大 4:0 Mjällby AIF",
    "note": "New Balance Arena"
   },
   {
@@ -1816,6 +1819,7 @@
    ],
    "bj": "2026-12-18 04:00",
    "dur": 115,
+   "result": "Borac Banja Luka 0:6 Riga FC",
    "note": "Gradski Stadion Banja Luka"
   },
   {
@@ -1829,6 +1833,7 @@
    ],
    "bj": "2026-12-18 04:00",
    "dur": 115,
+   "result": "布拉加 4:2 Egnatia",
    "note": "Estádio Municipal de Braga"
   },
   {
@@ -1842,6 +1847,7 @@
    ],
    "bj": "2026-12-18 04:00",
    "dur": 115,
+   "result": "CSKA Sofia 4:1 FC Thun",
    "note": "Balgarska Armia Stadium"
   },
   {
@@ -1855,6 +1861,7 @@
    ],
    "bj": "2026-12-18 04:00",
    "dur": 115,
+   "result": "FC Lugano 2:0 Sint-Truidense",
    "note": "AIL Arena"
   },
   {
@@ -1868,6 +1875,7 @@
    ],
    "bj": "2026-12-18 04:00",
    "dur": 115,
+   "result": "FC Midtjylland 0:0 Hajduk Split",
    "note": "MCH Arena"
   },
   {
@@ -1881,6 +1889,7 @@
    ],
    "bj": "2026-12-18 04:00",
    "dur": 115,
+   "result": "FC Nordsjælland 5:1 KuPS Kuopio",
    "note": "Right to Dream Park"
   },
   {
@@ -1894,6 +1903,7 @@
    ],
    "bj": "2026-12-18 04:00",
    "dur": 115,
+   "result": "特温特 1:0 Kairat Almaty",
    "note": "De Grolsch Veste"
   },
   {
@@ -1907,6 +1917,7 @@
    ],
    "bj": "2026-12-18 04:00",
    "dur": 115,
+   "result": "Inter D'Escaldes 0:0 AGF",
    "note": "Estadi de la FAF d'Encamp"
   },
   {
@@ -1920,6 +1931,7 @@
    ],
    "bj": "2026-12-18 04:00",
    "dur": 115,
+   "result": "Jablonec 1:0 Iberia 1999",
    "note": "Stadion Strelnice"
   },
   {
@@ -1933,6 +1945,7 @@
    ],
    "bj": "2026-12-18 04:00",
    "dur": 115,
+   "result": "KAA Gent 2:0 SK Brann",
    "note": "Ghelamco Arena"
   },
   {
@@ -1946,6 +1959,7 @@
    ],
    "bj": "2026-12-18 04:00",
    "dur": 115,
+   "result": "Kauno Zalgiris 0:3 弗赖堡",
    "note": "S. Darius and S. Gireno Stadium"
   },
   {
@@ -1959,6 +1973,7 @@
    ],
    "bj": "2026-12-18 04:00",
    "dur": 115,
+   "result": "Pafos 0:2 Heart of Midlothian",
    "note": "Alphamega Stadium"
   },
   {
@@ -1972,6 +1987,7 @@
    ],
    "bj": "2026-12-18 04:00",
    "dur": 115,
+   "result": "Panathinaikos 1:1 布莱顿",
    "note": "Athens Olympic Stadium"
   },
   {
@@ -1985,6 +2001,7 @@
    ],
    "bj": "2026-12-18 04:00",
    "dur": 115,
+   "result": "Red Star Belgrade 2:1 特拉布宗",
    "note": "Rajko Mitic Stadium"
   },
   {
@@ -1998,6 +2015,7 @@
    ],
    "bj": "2026-12-18 04:00",
    "dur": 115,
+   "result": "Universitatea Craiova 0:3 F.C. København",
    "note": "Stadionul Ion Oblemenco"
   },
   {
@@ -6285,6 +6303,136 @@
    "bj": "2027-01-17 03:00",
    "dur": 115,
    "note": "ADO Den Haag Stadium"
+  },
+  {
+   "id": "fb-ita.1-401875092",
+   "sport": "football",
+   "sub": "意甲 · 2026",
+   "title": "那不勒斯 vs 佛罗伦萨",
+   "teams": [
+    "那不勒斯",
+    "佛罗伦萨"
+   ],
+   "bj": "2027-01-17 03:45",
+   "dur": 115,
+   "note": "Stadio Diego Armando Maradona"
+  },
+  {
+   "id": "fb-fra.1-401876357",
+   "sport": "football",
+   "sub": "法甲 · 2026",
+   "title": "欧塞尔 vs 特鲁瓦",
+   "teams": [
+    "欧塞尔",
+    "特鲁瓦"
+   ],
+   "bj": "2027-01-17 03:45",
+   "dur": 115,
+   "note": "Stade de l'Abbé-Deschamps"
+  },
+  {
+   "id": "fb-fra.1-401876353",
+   "sport": "football",
+   "sub": "法甲 · 2026",
+   "title": "尼斯 vs Le Havre AC",
+   "teams": [
+    "尼斯",
+    "Le Havre AC"
+   ],
+   "bj": "2027-01-17 03:45",
+   "dur": 115,
+   "note": "Allianz Riviera"
+  },
+  {
+   "id": "fb-fra.1-401876351",
+   "sport": "football",
+   "sub": "法甲 · 2026",
+   "title": "Stade Rennais vs 朗斯",
+   "teams": [
+    "Stade Rennais",
+    "朗斯"
+   ],
+   "bj": "2027-01-17 03:45",
+   "dur": 115,
+   "note": "Roazhon Park"
+  },
+  {
+   "id": "fb-fra.1-401876350",
+   "sport": "football",
+   "sub": "法甲 · 2026",
+   "title": "斯特拉斯堡 vs Le Mans",
+   "teams": [
+    "斯特拉斯堡",
+    "Le Mans"
+   ],
+   "bj": "2027-01-17 03:45",
+   "dur": 115,
+   "note": "Stade de la Meinau"
+  },
+  {
+   "id": "fb-ned.1-401875489",
+   "sport": "football",
+   "sub": "荷甲 · 2026",
+   "title": "锡塔德 vs 埃因霍温",
+   "teams": [
+    "锡塔德",
+    "埃因霍温"
+   ],
+   "bj": "2027-01-17 04:00",
+   "dur": 115,
+   "note": "Fortuna Sittard Stadion"
+  },
+  {
+   "id": "fb-por.1-401885335",
+   "sport": "football",
+   "sub": "葡超 · 2026",
+   "title": "布拉加 vs 莫雷伦斯",
+   "teams": [
+    "布拉加",
+    "莫雷伦斯"
+   ],
+   "bj": "2027-01-17 04:00",
+   "dur": 115,
+   "note": "Estádio Municipal de Braga"
+  },
+  {
+   "id": "fb-por.1-401885339",
+   "sport": "football",
+   "sub": "葡超 · 2026",
+   "title": "里斯本竞技 vs Estrela",
+   "teams": [
+    "里斯本竞技",
+    "Estrela"
+   ],
+   "bj": "2027-01-17 04:30",
+   "dur": 115,
+   "note": "Estádio José Alvalade"
+  },
+  {
+   "id": "fb-mex.1-401944088",
+   "sport": "football",
+   "sub": "墨超 · 2026",
+   "title": "瓜达拉哈拉 vs Atlético de San Luis",
+   "teams": [
+    "瓜达拉哈拉",
+    "Atlético de San Luis"
+   ],
+   "bj": "2027-01-17 07:00",
+   "dur": 115,
+   "note": "Estadio Akron"
+  },
+  {
+   "id": "fb-mex.1-401944101",
+   "sport": "football",
+   "sub": "墨超 · 2026",
+   "title": "蒙特雷 vs Atlas",
+   "teams": [
+    "蒙特雷",
+    "Atlas"
+   ],
+   "bj": "2027-01-17 09:00",
+   "dur": 115,
+   "note": "Estadio BBVA"
   }
  ],
  "sources": [

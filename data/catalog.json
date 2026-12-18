@@ -1,19 +1,6 @@
 {
- "updatedAt": "2026-12-17T19:06:06.423Z",
+ "updatedAt": "2026-12-18T02:23:50.738Z",
  "matches": [
-  {
-   "id": "tn-atp-187751",
-   "sport": "tennis",
-   "sub": "Next Gen ATP Finals · 男单",
-   "title": "Darwin Blanch vs Martin Landaluce",
-   "teams": [
-    "Darwin Blanch",
-    "Martin Landaluce"
-   ],
-   "bj": "2026-12-11 04:40",
-   "dur": 150,
-   "result": "(1) Martin Landaluce"
-  },
   {
    "id": "fb-aus.1-401892128",
    "sport": "football",
@@ -1880,6 +1867,7 @@
    ],
    "bj": "2026-12-18 04:00",
    "dur": 115,
+   "result": "Ajax Amsterdam 1:2 赫塔菲",
    "note": "Johan Cruijff Arena"
   },
   {
@@ -1893,6 +1881,7 @@
    ],
    "bj": "2026-12-18 04:00",
    "dur": 115,
+   "result": "摩纳哥 6:0 Lincoln Red Imps",
    "note": "Stade Louis II"
   },
   {
@@ -1906,6 +1895,7 @@
    ],
    "bj": "2026-12-18 04:00",
    "dur": 115,
+   "result": "亚特兰大 4:0 Mjällby AIF",
    "note": "New Balance Arena"
   },
   {
@@ -1919,6 +1909,7 @@
    ],
    "bj": "2026-12-18 04:00",
    "dur": 115,
+   "result": "Borac Banja Luka 0:6 Riga FC",
    "note": "Gradski Stadion Banja Luka"
   },
   {
@@ -1932,6 +1923,7 @@
    ],
    "bj": "2026-12-18 04:00",
    "dur": 115,
+   "result": "布拉加 4:2 Egnatia",
    "note": "Estádio Municipal de Braga"
   },
   {
@@ -1945,6 +1937,7 @@
    ],
    "bj": "2026-12-18 04:00",
    "dur": 115,
+   "result": "CSKA Sofia 4:1 FC Thun",
    "note": "Balgarska Armia Stadium"
   },
   {
@@ -1958,6 +1951,7 @@
    ],
    "bj": "2026-12-18 04:00",
    "dur": 115,
+   "result": "FC Lugano 2:0 Sint-Truidense",
    "note": "AIL Arena"
   },
   {
@@ -1971,6 +1965,7 @@
    ],
    "bj": "2026-12-18 04:00",
    "dur": 115,
+   "result": "FC Midtjylland 0:0 Hajduk Split",
    "note": "MCH Arena"
   },
   {
@@ -1984,6 +1979,7 @@
    ],
    "bj": "2026-12-18 04:00",
    "dur": 115,
+   "result": "FC Nordsjælland 5:1 KuPS Kuopio",
    "note": "Right to Dream Park"
   },
   {
@@ -1997,6 +1993,7 @@
    ],
    "bj": "2026-12-18 04:00",
    "dur": 115,
+   "result": "特温特 1:0 Kairat Almaty",
    "note": "De Grolsch Veste"
   },
   {
@@ -2010,6 +2007,7 @@
    ],
    "bj": "2026-12-18 04:00",
    "dur": 115,
+   "result": "Inter D'Escaldes 0:0 AGF",
    "note": "Estadi de la FAF d'Encamp"
   },
   {
@@ -2023,6 +2021,7 @@
    ],
    "bj": "2026-12-18 04:00",
    "dur": 115,
+   "result": "Jablonec 1:0 Iberia 1999",
    "note": "Stadion Strelnice"
   },
   {
@@ -2036,6 +2035,7 @@
    ],
    "bj": "2026-12-18 04:00",
    "dur": 115,
+   "result": "KAA Gent 2:0 SK Brann",
    "note": "Ghelamco Arena"
   },
   {
@@ -2049,6 +2049,7 @@
    ],
    "bj": "2026-12-18 04:00",
    "dur": 115,
+   "result": "Kauno Zalgiris 0:3 弗赖堡",
    "note": "S. Darius and S. Gireno Stadium"
   },
   {
@@ -2062,6 +2063,7 @@
    ],
    "bj": "2026-12-18 04:00",
    "dur": 115,
+   "result": "Pafos 0:2 Heart of Midlothian",
    "note": "Alphamega Stadium"
   },
   {
@@ -2075,6 +2077,7 @@
    ],
    "bj": "2026-12-18 04:00",
    "dur": 115,
+   "result": "Panathinaikos 1:1 布莱顿",
    "note": "Athens Olympic Stadium"
   },
   {
@@ -2088,6 +2091,7 @@
    ],
    "bj": "2026-12-18 04:00",
    "dur": 115,
+   "result": "Red Star Belgrade 2:1 特拉布宗",
    "note": "Rajko Mitic Stadium"
   },
   {
@@ -2101,6 +2105,7 @@
    ],
    "bj": "2026-12-18 04:00",
    "dur": 115,
+   "result": "Universitatea Craiova 0:3 F.C. København",
    "note": "Stadionul Ion Oblemenco"
   },
   {
