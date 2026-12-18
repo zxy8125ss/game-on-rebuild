@@ -1,21 +1,7 @@
 {
- "updatedAt": "2026-12-18T02:23:50.737Z",
+ "updatedAt": "2026-12-18T10:40:12.580Z",
  "note": "自动更新 44/54 项成功",
  "matches": [
-  {
-   "id": "fb-aus.1-401892128",
-   "sport": "football",
-   "sub": "澳超 · 2026",
-   "title": "Adelaide United FC vs Macarthur FC",
-   "teams": [
-    "Adelaide United FC",
-    "Macarthur FC"
-   ],
-   "bj": "2026-12-11 16:40",
-   "dur": 115,
-   "result": "Adelaide United FC 0:1 Macarthur FC",
-   "note": "Hindmarsh Stadium"
-  },
   {
    "id": "fb-aus.1-401892127",
    "sport": "football",
@@ -2040,7 +2026,7 @@
     "Greet Minnen",
     "Lisa Pigato"
    ],
-   "bj": "2026-12-18 18:30",
+   "bj": "2026-12-18 18:35",
    "dur": 150
   },
   {
@@ -5863,19 +5849,6 @@
    "note": "Ennio Tardini"
   },
   {
-   "id": "fb-ned.1-401875446",
-   "sport": "football",
-   "sub": "荷甲 · 2026",
-   "title": "海伦芬 vs 鹿特丹斯巴达",
-   "teams": [
-    "海伦芬",
-    "鹿特丹斯巴达"
-   ],
-   "bj": "2027-01-16 03:00",
-   "dur": 115,
-   "note": "Abe Lenstra Stadion"
-  },
-  {
    "id": "fb-ger.1-401884672",
    "sport": "football",
    "sub": "德甲 · 2026",
@@ -6305,6 +6278,19 @@
    "note": "ADO Den Haag Stadium"
   },
   {
+   "id": "fb-ned.1-401875446",
+   "sport": "football",
+   "sub": "荷甲 · 2026",
+   "title": "海伦芬 vs 鹿特丹斯巴达",
+   "teams": [
+    "海伦芬",
+    "鹿特丹斯巴达"
+   ],
+   "bj": "2027-01-17 03:00",
+   "dur": 115,
+   "note": "Abe Lenstra Stadion"
+  },
+  {
    "id": "fb-ita.1-401875092",
    "sport": "football",
    "sub": "意甲 · 2026",
@@ -6433,6 +6419,45 @@
    "bj": "2027-01-17 09:00",
    "dur": 115,
    "note": "Estadio BBVA"
+  },
+  {
+   "id": "fb-mex.1-401944151",
+   "sport": "football",
+   "sub": "墨超 · 2026",
+   "title": "蓝十字 vs 帕丘卡",
+   "teams": [
+    "蓝十字",
+    "帕丘卡"
+   ],
+   "bj": "2027-01-17 11:00",
+   "dur": 115,
+   "note": "Estadio Banorte"
+  },
+  {
+   "id": "fb-aus.1-401892093",
+   "sport": "football",
+   "sub": "澳超 · 2026",
+   "title": "Adelaide United FC vs Western Sydney Wanderers FC",
+   "teams": [
+    "Adelaide United FC",
+    "Western Sydney Wanderers FC"
+   ],
+   "bj": "2027-01-17 14:00",
+   "dur": 115,
+   "note": "Hindmarsh Stadium"
+  },
+  {
+   "id": "fb-tur.1-401888208",
+   "sport": "football",
+   "sub": "土超 · 2026",
+   "title": "Kocaelispor vs 卡西帕萨",
+   "teams": [
+    "Kocaelispor",
+    "卡西帕萨"
+   ],
+   "bj": "2027-01-17 18:30",
+   "dur": 115,
+   "note": "Yildiz Entegre Kocaeli Stadyumu"
   }
  ],
  "sources": [
