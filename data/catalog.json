@@ -1,103 +1,6 @@
 {
- "updatedAt": "2026-12-18T15:26:08.867Z",
+ "updatedAt": "2026-12-18T19:00:36.374Z",
  "matches": [
-  {
-   "id": "fb-tur.1-401888364",
-   "sport": "football",
-   "sub": "土超 · 2026",
-   "title": "Çorum FK vs Amed SFK",
-   "teams": [
-    "Çorum FK",
-    "Amed SFK"
-   ],
-   "bj": "2026-12-12 01:00",
-   "dur": 115,
-   "result": "Çorum FK 0:4 Amed SFK",
-   "note": "Çorum Sehir Stadyumu"
-  },
-  {
-   "id": "tn-atp-187750",
-   "sport": "tennis",
-   "sub": "Next Gen ATP Finals · 男单",
-   "title": "Federico Cina vs Martin Landaluce",
-   "teams": [
-    "Federico Cina",
-    "Martin Landaluce"
-   ],
-   "bj": "2026-12-12 02:30",
-   "dur": 150,
-   "result": "(1) Martin Landaluce"
-  },
-  {
-   "id": "fb-ger.1-401884704",
-   "sport": "football",
-   "sub": "德甲 · 2026",
-   "title": "汉堡 vs Schalke 04",
-   "teams": [
-    "汉堡",
-    "Schalke 04"
-   ],
-   "bj": "2026-12-12 03:30",
-   "dur": 115,
-   "result": "汉堡 1:3 Schalke 04",
-   "note": "Volksparkstadion"
-  },
-  {
-   "id": "fb-ita.1-401874775",
-   "sport": "football",
-   "sub": "意甲 · 2026",
-   "title": "乌迪内斯 vs 弗罗西诺内",
-   "teams": [
-    "乌迪内斯",
-    "弗罗西诺内"
-   ],
-   "bj": "2026-12-12 03:45",
-   "dur": 115,
-   "result": "乌迪内斯 2:3 弗罗西诺内",
-   "note": "Stadio Friuli"
-  },
-  {
-   "id": "fb-fra.1-401876375",
-   "sport": "football",
-   "sub": "法甲 · 2026",
-   "title": "欧塞尔 vs 图卢兹",
-   "teams": [
-    "欧塞尔",
-    "图卢兹"
-   ],
-   "bj": "2026-12-12 03:45",
-   "dur": 115,
-   "result": "欧塞尔 1:1 图卢兹",
-   "note": "Stade de l'Abbé-Deschamps"
-  },
-  {
-   "id": "fb-esp.1-401882773",
-   "sport": "football",
-   "sub": "西甲 · 2026",
-   "title": "埃尔切 vs 塞维利亚",
-   "teams": [
-    "埃尔切",
-    "塞维利亚"
-   ],
-   "bj": "2026-12-12 04:00",
-   "dur": 115,
-   "result": "埃尔切 0:0 塞维利亚",
-   "note": "Estadio Martínez Valero"
-  },
-  {
-   "id": "fb-por.1-401885375",
-   "sport": "football",
-   "sub": "葡超 · 2026",
-   "title": "维塞乌 vs Arouca",
-   "teams": [
-    "维塞乌",
-    "Arouca"
-   ],
-   "bj": "2026-12-12 04:15",
-   "dur": 115,
-   "result": "维塞乌 1:1 Arouca",
-   "note": "Estádio do Fontelo"
-  },
   {
    "id": "tn-atp-187755",
    "sport": "tennis",
@@ -110,20 +13,6 @@
    "bj": "2026-12-12 04:20",
    "dur": 150,
    "result": "(5) Darwin Blanch"
-  },
-  {
-   "id": "fb-aus.1-401892126",
-   "sport": "football",
-   "sub": "澳超 · 2026",
-   "title": "奥克兰FC vs 悉尼FC",
-   "teams": [
-    "奥克兰FC",
-    "悉尼FC"
-   ],
-   "bj": "2026-12-12 12:00",
-   "dur": 115,
-   "result": "奥克兰FC 0:1 悉尼FC",
-   "note": "Go Media Stadium"
   },
   {
    "id": "fb-jpn.1-401877495",
@@ -2104,7 +1993,8 @@
     "Zhang Shuai"
    ],
    "bj": "2026-12-18 21:50",
-   "dur": 150
+   "dur": 150,
+   "result": "(4) Zhang Shuai 6-2 6-4"
   },
   {
    "id": "tn-wta-187612",
@@ -2115,8 +2005,9 @@
     "Alice Tubello",
     "亚历山德罗娃"
    ],
-   "bj": "2026-12-18 23:30",
-   "dur": 150
+   "bj": "2026-12-18 23:35",
+   "dur": 150,
+   "result": "(1) Ekaterina Alexandrova 6-4 6-2"
   },
   {
    "id": "fb-tur.1-401888363",
@@ -2129,6 +2020,7 @@
    ],
    "bj": "2026-12-19 01:00",
    "dur": 115,
+   "result": "Amed SFK 3:0 Goztepe",
    "note": "Diyarbakir Stadyumu"
   },
   {
@@ -2142,6 +2034,7 @@
    ],
    "bj": "2026-12-19 01:00",
    "dur": 115,
+   "result": "卡西帕萨 0:0 Fenerbahce",
    "note": "Recep Tayyip Erdogan Stadium"
   },
   {
@@ -2273,18 +2166,6 @@
    "bj": "2026-12-19 13:00",
    "dur": 115,
    "note": "Paloma Mizuho Stadium"
-  },
-  {
-   "id": "tn-wta-187616",
-   "sport": "tennis",
-   "sub": "Open BLS de Limoges · 女单",
-   "title": "Greet Minnen vs Joanna Garland",
-   "teams": [
-    "Greet Minnen",
-    "Joanna Garland"
-   ],
-   "bj": "2026-12-19 13:00",
-   "dur": 150
   },
   {
    "id": "fb-jpn.1-401877492",
@@ -2625,6 +2506,18 @@
    "note": "Stadion Woudestein"
   },
   {
+   "id": "tn-wta-187617",
+   "sport": "tennis",
+   "sub": "Open BLS de Limoges · 女单",
+   "title": "Zhang Shuai vs 亚历山德罗娃",
+   "teams": [
+    "Zhang Shuai",
+    "亚历山德罗娃"
+   ],
+   "bj": "2026-12-19 23:30",
+   "dur": 150
+  },
+  {
    "id": "fb-tur.1-401888216",
    "sport": "football",
    "sub": "土超 · 2026",
@@ -2688,6 +2581,18 @@
    "bj": "2026-12-20 01:30",
    "dur": 115,
    "note": "Red Bull Arena"
+  },
+  {
+   "id": "tn-wta-187616",
+   "sport": "tennis",
+   "sub": "Open BLS de Limoges · 女单",
+   "title": "Greet Minnen vs Joanna Garland",
+   "teams": [
+    "Greet Minnen",
+    "Joanna Garland"
+   ],
+   "bj": "2026-12-20 01:30",
+   "dur": 150
   },
   {
    "id": "fb-ned.1-401875508",
@@ -6965,6 +6870,71 @@
    "bj": "2027-01-18 09:00",
    "dur": 115,
    "note": "Estadio León"
+  },
+  {
+   "id": "fb-tur.1-401888212",
+   "sport": "football",
+   "sub": "土超 · 2026",
+   "title": "埃于普 vs 萨姆松",
+   "teams": [
+    "埃于普",
+    "萨姆松"
+   ],
+   "bj": "2027-01-19 01:00",
+   "dur": 115,
+   "note": "Esenyurt Necmi Kadioglu Stadi"
+  },
+  {
+   "id": "fb-por.1-401885338",
+   "sport": "football",
+   "sub": "葡超 · 2026",
+   "title": "法马利康 vs 埃斯托里尔",
+   "teams": [
+    "法马利康",
+    "埃斯托里尔"
+   ],
+   "bj": "2027-01-19 02:45",
+   "dur": 115,
+   "note": "Estádio Municipal 22 de Junho"
+  },
+  {
+   "id": "fb-ita.1-401875132",
+   "sport": "football",
+   "sub": "意甲 · 2026",
+   "title": "威尼斯 vs 弗罗西诺内",
+   "teams": [
+    "威尼斯",
+    "弗罗西诺内"
+   ],
+   "bj": "2027-01-19 03:45",
+   "dur": 115,
+   "note": "Stadio Pier Luigi Penzo"
+  },
+  {
+   "id": "fb-eng.1-401879168",
+   "sport": "football",
+   "sub": "英超 · 2026",
+   "title": "布伦特福德 vs 布莱顿",
+   "teams": [
+    "布伦特福德",
+    "布莱顿"
+   ],
+   "bj": "2027-01-19 04:00",
+   "dur": 115,
+   "note": "Gtech Community Stadium"
+  },
+  {
+   "id": "fb-por.1-401885331",
+   "sport": "football",
+   "sub": "葡超 · 2026",
+   "title": "Arouca vs Vitória de Guimaraes",
+   "teams": [
+    "Arouca",
+    "Vitória de Guimaraes"
+   ],
+   "bj": "2027-01-19 04:45",
+   "dur": 115,
+   "note": "Estádio Municipal de Arouca"
   }
  ]
 }
