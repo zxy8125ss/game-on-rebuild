@@ -1,118 +1,6 @@
 {
- "updatedAt": "2026-12-19T10:10:59.905Z",
+ "updatedAt": "2026-12-19T14:45:52.095Z",
  "matches": [
-  {
-   "id": "fb-tur.1-401888221",
-   "sport": "football",
-   "sub": "土超 · 2026",
-   "title": "Erzurum BB vs 卡西帕萨",
-   "teams": [
-    "Erzurum BB",
-    "卡西帕萨"
-   ],
-   "bj": "2026-12-12 18:30",
-   "dur": 115,
-   "result": "Erzurum BB 0:1 卡西帕萨",
-   "note": "Erzurum Kazim Karabekir"
-  },
-  {
-   "id": "fb-esp.1-401882771",
-   "sport": "football",
-   "sub": "西甲 · 2026",
-   "title": "莱万特 vs Alavés",
-   "teams": [
-    "莱万特",
-    "Alavés"
-   ],
-   "bj": "2026-12-12 21:00",
-   "dur": 115,
-   "result": "莱万特 3:3 Alavés",
-   "note": "Estadi Ciutat de València"
-  },
-  {
-   "id": "fb-tur.1-401888226",
-   "sport": "football",
-   "sub": "土超 · 2026",
-   "title": "Alanyaspor vs 萨姆松",
-   "teams": [
-    "Alanyaspor",
-    "萨姆松"
-   ],
-   "bj": "2026-12-12 21:00",
-   "dur": 115,
-   "result": "Alanyaspor 1:2 萨姆松",
-   "note": "Kirbiyik Holding Stadyumu"
-  },
-  {
-   "id": "fb-ita.1-401874820",
-   "sport": "football",
-   "sub": "意甲 · 2026",
-   "title": "卡利亚里 vs 威尼斯",
-   "teams": [
-    "卡利亚里",
-    "威尼斯"
-   ],
-   "bj": "2026-12-12 22:00",
-   "dur": 115,
-   "result": "卡利亚里 0:0 威尼斯",
-   "note": "Unipol Domus"
-  },
-  {
-   "id": "fb-ger.1-401884709",
-   "sport": "football",
-   "sub": "德甲 · 2026",
-   "title": "多特蒙德 vs 奥格斯堡",
-   "teams": [
-    "多特蒙德",
-    "奥格斯堡"
-   ],
-   "bj": "2026-12-12 22:30",
-   "dur": 115,
-   "result": "多特蒙德 4:2 奥格斯堡",
-   "note": "Signal Iduna Park"
-  },
-  {
-   "id": "fb-ger.1-401884703",
-   "sport": "football",
-   "sub": "德甲 · 2026",
-   "title": "科隆 vs 莱比锡红牛",
-   "teams": [
-    "科隆",
-    "莱比锡红牛"
-   ],
-   "bj": "2026-12-12 22:30",
-   "dur": 115,
-   "result": "科隆 4:1 莱比锡红牛",
-   "note": "RheinEnergieStadion"
-  },
-  {
-   "id": "fb-ger.1-401884701",
-   "sport": "football",
-   "sub": "德甲 · 2026",
-   "title": "帕德博恩 vs 埃尔弗斯贝格",
-   "teams": [
-    "帕德博恩",
-    "埃尔弗斯贝格"
-   ],
-   "bj": "2026-12-12 22:30",
-   "dur": 115,
-   "result": "帕德博恩 1:4 埃尔弗斯贝格",
-   "note": "Home Deluxe Arena"
-  },
-  {
-   "id": "fb-ger.1-401884708",
-   "sport": "football",
-   "sub": "德甲 · 2026",
-   "title": "斯图加特 vs 柏林联合",
-   "teams": [
-    "斯图加特",
-    "柏林联合"
-   ],
-   "bj": "2026-12-12 22:30",
-   "dur": 115,
-   "result": "斯图加特 2:1 柏林联合",
-   "note": "MHPArena"
-  },
   {
    "id": "fb-eng.1-401879206",
    "sport": "football",
@@ -2203,6 +2091,7 @@
    ],
    "bj": "2026-12-19 16:40",
    "dur": 115,
+   "result": "Melbourne City FC 0:0 墨尔本胜利",
    "note": "Melbourne Rectangular Stadium"
   },
   {
@@ -2216,6 +2105,7 @@
    ],
    "bj": "2026-12-19 18:30",
    "dur": 115,
+   "result": "科尼亚 1:0 埃于普",
    "note": "Medas Konya Büyüksehir Stadyumu"
   },
   {
@@ -2229,6 +2119,7 @@
    ],
    "bj": "2026-12-19 20:30",
    "dur": 115,
+   "result": "布伦特福德 1:4 纽卡斯尔",
    "note": "Gtech Community Stadium"
   },
   {
