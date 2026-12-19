@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T19:00:36.373Z",
+ "updatedAt": "2026-12-19T02:16:14.967Z",
  "note": "自动更新 44/54 项成功",
  "matches": [
   {
@@ -1997,6 +1997,7 @@
    ],
    "bj": "2026-12-19 01:30",
    "dur": 115,
+   "result": "弗罗西诺内 2:6 拉齐奥",
    "note": "Stadio Benito Stirpe"
   },
   {
@@ -2010,6 +2011,7 @@
    ],
    "bj": "2026-12-19 03:00",
    "dur": 115,
+   "result": "特尔斯达 2:0 Willem II",
    "note": "711 Stadion"
   },
   {
@@ -2023,6 +2025,7 @@
    ],
    "bj": "2026-12-19 03:30",
    "dur": 115,
+   "result": "拜仁慕尼黑 2:0 云达不莱梅",
    "note": "Allianz Arena"
   },
   {
@@ -2036,6 +2039,7 @@
    ],
    "bj": "2026-12-19 03:45",
    "dur": 115,
+   "result": "莱切 1:5 国际米兰",
    "note": "Via Del Mare"
   },
   {
@@ -6624,6 +6628,201 @@
    "bj": "2027-01-18 02:00",
    "dur": 115,
    "note": "Estadio Olímpico Universitario"
+  },
+  {
+   "id": "fb-ita.1-401875059",
+   "sport": "football",
+   "sub": "意甲 · 2026",
+   "title": "尤文图斯 vs 热那亚",
+   "teams": [
+    "尤文图斯",
+    "热那亚"
+   ],
+   "bj": "2027-01-18 03:45",
+   "dur": 115,
+   "note": "Allianz Stadium"
+  },
+  {
+   "id": "fb-fra.1-401876356",
+   "sport": "football",
+   "sub": "法甲 · 2026",
+   "title": "里昂 vs 洛里昂",
+   "teams": [
+    "里昂",
+    "洛里昂"
+   ],
+   "bj": "2027-01-18 03:45",
+   "dur": 115,
+   "note": "Groupama Stadium"
+  },
+  {
+   "id": "fb-esp.1-401882736",
+   "sport": "football",
+   "sub": "西甲 · 2026",
+   "title": "马竞 vs 皇家社会",
+   "teams": [
+    "马竞",
+    "皇家社会"
+   ],
+   "bj": "2027-01-18 04:00",
+   "dur": 115,
+   "note": "Riyadh Air Metropolitano"
+  },
+  {
+   "id": "fb-esp.1-401882733",
+   "sport": "football",
+   "sub": "西甲 · 2026",
+   "title": "巴塞罗那 vs 埃尔切",
+   "teams": [
+    "巴塞罗那",
+    "埃尔切"
+   ],
+   "bj": "2027-01-18 04:00",
+   "dur": 115,
+   "note": "Spotify Camp Nou"
+  },
+  {
+   "id": "fb-esp.1-401882734",
+   "sport": "football",
+   "sub": "西甲 · 2026",
+   "title": "塞尔塔 vs 瓦伦西亚",
+   "teams": [
+    "塞尔塔",
+    "瓦伦西亚"
+   ],
+   "bj": "2027-01-18 04:00",
+   "dur": 115,
+   "note": "Balaidos"
+  },
+  {
+   "id": "fb-esp.1-401882732",
+   "sport": "football",
+   "sub": "西甲 · 2026",
+   "title": "赫塔菲 vs 毕尔巴鄂竞技",
+   "teams": [
+    "赫塔菲",
+    "毕尔巴鄂竞技"
+   ],
+   "bj": "2027-01-18 04:00",
+   "dur": 115,
+   "note": "Estadio Coliseum"
+  },
+  {
+   "id": "fb-esp.1-401882731",
+   "sport": "football",
+   "sub": "西甲 · 2026",
+   "title": "莱万特 vs 西班牙人",
+   "teams": [
+    "莱万特",
+    "西班牙人"
+   ],
+   "bj": "2027-01-18 04:00",
+   "dur": 115,
+   "note": "Estadi Ciutat de València"
+  },
+  {
+   "id": "fb-esp.1-401882730",
+   "sport": "football",
+   "sub": "西甲 · 2026",
+   "title": "Málaga vs 皇家马德里",
+   "teams": [
+    "Málaga",
+    "皇家马德里"
+   ],
+   "bj": "2027-01-18 04:00",
+   "dur": 115,
+   "note": "La Rosaleda"
+  },
+  {
+   "id": "fb-esp.1-401882729",
+   "sport": "football",
+   "sub": "西甲 · 2026",
+   "title": "桑坦德竞技 vs 奥萨苏纳",
+   "teams": [
+    "桑坦德竞技",
+    "奥萨苏纳"
+   ],
+   "bj": "2027-01-18 04:00",
+   "dur": 115,
+   "note": "El Sardineros"
+  },
+  {
+   "id": "fb-esp.1-401882728",
+   "sport": "football",
+   "sub": "西甲 · 2026",
+   "title": "巴列卡诺 vs 塞维利亚",
+   "teams": [
+    "巴列卡诺",
+    "塞维利亚"
+   ],
+   "bj": "2027-01-18 04:00",
+   "dur": 115,
+   "note": "Estadio de Vallecas"
+  },
+  {
+   "id": "fb-esp.1-401882735",
+   "sport": "football",
+   "sub": "西甲 · 2026",
+   "title": "皇家贝蒂斯 vs Deportivo",
+   "teams": [
+    "皇家贝蒂斯",
+    "Deportivo"
+   ],
+   "bj": "2027-01-18 04:00",
+   "dur": 115,
+   "note": "Estadio La Cartuja"
+  },
+  {
+   "id": "fb-esp.1-401882727",
+   "sport": "football",
+   "sub": "西甲 · 2026",
+   "title": "比利亚雷亚尔 vs Alavés",
+   "teams": [
+    "比利亚雷亚尔",
+    "Alavés"
+   ],
+   "bj": "2027-01-18 04:00",
+   "dur": 115,
+   "note": "Estadio de la Cerámica"
+  },
+  {
+   "id": "fb-por.1-401885337",
+   "sport": "football",
+   "sub": "葡超 · 2026",
+   "title": "里奥阿维 vs 吉尔维森特",
+   "teams": [
+    "里奥阿维",
+    "吉尔维森特"
+   ],
+   "bj": "2027-01-18 04:30",
+   "dur": 115,
+   "note": "Estádio do Rio Ave"
+  },
+  {
+   "id": "fb-mex.1-401944082",
+   "sport": "football",
+   "sub": "墨超 · 2026",
+   "title": "桑托斯 vs 托卢卡",
+   "teams": [
+    "桑托斯",
+    "托卢卡"
+   ],
+   "bj": "2027-01-18 07:00",
+   "dur": 115,
+   "note": "Estadio Corona"
+  },
+  {
+   "id": "fb-mex.1-401944072",
+   "sport": "football",
+   "sub": "墨超 · 2026",
+   "title": "莱昂 vs Atlante",
+   "teams": [
+    "莱昂",
+    "Atlante"
+   ],
+   "bj": "2027-01-18 09:00",
+   "dur": 115,
+   "note": "Estadio León"
   }
  ],
  "sources": [
