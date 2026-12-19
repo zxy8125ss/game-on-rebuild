@@ -1,76 +1,6 @@
 {
- "updatedAt": "2026-12-19T02:16:14.968Z",
+ "updatedAt": "2026-12-19T10:10:59.905Z",
  "matches": [
-  {
-   "id": "fb-jpn.1-401877495",
-   "sport": "football",
-   "sub": "J联赛 · 2026",
-   "title": "大阪樱花 vs 町田泽维亚",
-   "teams": [
-    "大阪樱花",
-    "町田泽维亚"
-   ],
-   "bj": "2026-12-12 13:00",
-   "dur": 115,
-   "result": "大阪樱花 1:2 町田泽维亚",
-   "note": "Yodoko Sakura Stadium"
-  },
-  {
-   "id": "fb-jpn.1-401877519",
-   "sport": "football",
-   "sub": "J联赛 · 2026",
-   "title": "Shimizu S-Pulse vs 神户胜利船",
-   "teams": [
-    "Shimizu S-Pulse",
-    "神户胜利船"
-   ],
-   "bj": "2026-12-12 13:00",
-   "dur": 115,
-   "result": "Shimizu S-Pulse 3:2 神户胜利船",
-   "note": "IAI Stadium Nihondaira"
-  },
-  {
-   "id": "fb-aus.1-401892125",
-   "sport": "football",
-   "sub": "澳超 · 2026",
-   "title": "中央海岸水手 vs Brisbane Roar FC",
-   "teams": [
-    "中央海岸水手",
-    "Brisbane Roar FC"
-   ],
-   "bj": "2026-12-12 14:00",
-   "dur": 115,
-   "result": "中央海岸水手 0:1 Brisbane Roar FC",
-   "note": "Central Coast Stadium"
-  },
-  {
-   "id": "fb-jpn.1-401877496",
-   "sport": "football",
-   "sub": "J联赛 · 2026",
-   "title": "大阪钢巴 vs 东京绿茵",
-   "teams": [
-    "大阪钢巴",
-    "东京绿茵"
-   ],
-   "bj": "2026-12-12 15:00",
-   "dur": 115,
-   "result": "大阪钢巴 1:0 东京绿茵",
-   "note": "Suita City Football Stadium"
-  },
-  {
-   "id": "fb-aus.1-401892124",
-   "sport": "football",
-   "sub": "澳超 · 2026",
-   "title": "墨尔本胜利 vs Newcastle Jets",
-   "teams": [
-    "墨尔本胜利",
-    "Newcastle Jets"
-   ],
-   "bj": "2026-12-12 16:40",
-   "dur": 115,
-   "result": "墨尔本胜利 2:1 Newcastle Jets",
-   "note": "Melbourne Rectangular Stadium"
-  },
   {
    "id": "fb-tur.1-401888221",
    "sport": "football",
@@ -2091,6 +2021,7 @@
    ],
    "bj": "2026-12-19 10:00",
    "dur": 115,
+   "result": "温哥华白帽 1:0 新英格兰革命",
    "note": "BC Place"
   },
   {
@@ -2104,6 +2035,7 @@
    ],
    "bj": "2026-12-19 12:00",
    "dur": 115,
+   "result": "千叶市原 1:0 大阪樱花",
    "note": "Fukuda Denshi Arena"
   },
   {
@@ -2117,6 +2049,7 @@
    ],
    "bj": "2026-12-19 12:00",
    "dur": 115,
+   "result": "Kyoto Sanga 5:1 Fagiano Okayama",
    "note": "Sanga Stadium by Kyocera"
   },
   {
@@ -2130,6 +2063,7 @@
    ],
    "bj": "2026-12-19 12:00",
    "dur": 115,
+   "result": "惠灵顿凤凰 1:3 奥克兰FC",
    "note": "Sky Stadium"
   },
   {
@@ -2143,6 +2077,7 @@
    ],
    "bj": "2026-12-19 13:00",
    "dur": 115,
+   "result": "Mito Hollyhock 0:0 东京FC",
    "note": "Kasamatsu Stadium"
   },
   {
@@ -2156,6 +2091,7 @@
    ],
    "bj": "2026-12-19 13:00",
    "dur": 115,
+   "result": "Nagoya Grampus 0:4 广岛三箭",
    "note": "Paloma Mizuho Stadium"
   },
   {
@@ -2169,6 +2105,7 @@
    ],
    "bj": "2026-12-19 13:30",
    "dur": 115,
+   "result": "福冈黄蜂 1:1 Shimizu S-Pulse",
    "note": "Best Denki Stadium"
   },
   {
@@ -2182,6 +2119,7 @@
    ],
    "bj": "2026-12-19 13:30",
    "dur": 115,
+   "result": "长崎成功丸 1:1 浦和红钻",
    "note": "PEACE STADIUM Connected by SoftBank"
   },
   {
@@ -2195,6 +2133,7 @@
    ],
    "bj": "2026-12-19 14:00",
    "dur": 115,
+   "result": "Kashima Antlers 2:1 东京绿茵",
    "note": "Japan National Stadium"
   },
   {
@@ -2208,6 +2147,7 @@
    ],
    "bj": "2026-12-19 14:00",
    "dur": 115,
+   "result": "神户胜利船 2:1 横滨水手",
    "note": "Kobe Wing Stadium"
   },
   {
@@ -2221,6 +2161,7 @@
    ],
    "bj": "2026-12-19 14:00",
    "dur": 115,
+   "result": "Brisbane Roar FC 0:3 Western Sydney Wanderers FC",
    "note": "Dolphin Stadium"
   },
   {
@@ -2234,6 +2175,7 @@
    ],
    "bj": "2026-12-19 15:00",
    "dur": 115,
+   "result": "大阪钢巴 1:0 町田泽维亚",
    "note": "Suita City Football Stadium"
   },
   {
@@ -2247,6 +2189,7 @@
    ],
    "bj": "2026-12-19 15:00",
    "dur": 115,
+   "result": "川崎前锋 4:0 Kashiwa Reysol",
    "note": "Uvance Todoroki Stadium by Fujitsu"
   },
   {
