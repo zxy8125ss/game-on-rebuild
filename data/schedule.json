@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T18:31:12.161Z",
+ "updatedAt": "2026-12-20T01:59:49.157Z",
  "note": "自动更新 44/54 项成功",
  "matches": [
   {
@@ -1954,6 +1954,7 @@
    ],
    "bj": "2026-12-20 01:00",
    "dur": 115,
+   "result": "AC米兰 1:1 科莫",
    "note": "San Siro"
   },
   {
@@ -1967,6 +1968,7 @@
    ],
    "bj": "2026-12-20 01:30",
    "dur": 115,
+   "result": "利物浦 2:1 热刺",
    "note": "Anfield"
   },
   {
@@ -1980,6 +1982,7 @@
    ],
    "bj": "2026-12-20 01:30",
    "dur": 115,
+   "result": "奥萨苏纳 1:3 比利亚雷亚尔",
    "note": "El Sadar"
   },
   {
@@ -1993,6 +1996,7 @@
    ],
    "bj": "2026-12-20 01:30",
    "dur": 115,
+   "result": "莱比锡红牛 2:0 多特蒙德",
    "note": "Red Bull Arena"
   },
   {
@@ -2005,7 +2009,8 @@
     "Joanna Garland"
    ],
    "bj": "2026-12-20 01:40",
-   "dur": 150
+   "dur": 150,
+   "result": "(8) Joanna Garland 7-5 7-5"
   },
   {
    "id": "fb-ned.1-401875508",
@@ -2018,6 +2023,7 @@
    ],
    "bj": "2026-12-20 01:45",
    "dur": 115,
+   "result": "锡塔德 1:2 鹿特丹斯巴达",
    "note": "Fortuna Sittard Stadion"
   },
   {
@@ -2031,6 +2037,7 @@
    ],
    "bj": "2026-12-20 02:00",
    "dur": 115,
+   "result": "Alverca 0:1 吉尔维森特",
    "note": "Complexo Desportivo FC Alverca"
   },
   {
@@ -2044,6 +2051,7 @@
    ],
    "bj": "2026-12-20 03:45",
    "dur": 115,
+   "result": "AS Roma 0:3 尤文图斯",
    "note": "Olimpico"
   },
   {
@@ -2057,6 +2065,7 @@
    ],
    "bj": "2026-12-20 04:00",
    "dur": 115,
+   "result": "巴塞罗那 3:0 皇家社会",
    "note": "Spotify Camp Nou"
   },
   {
@@ -2070,6 +2079,7 @@
    ],
    "bj": "2026-12-20 04:00",
    "dur": 115,
+   "result": "乌德勒支 0:0 海伦芬",
    "note": "Stadion Galgenwaard"
   },
   {
@@ -2083,6 +2093,7 @@
    ],
    "bj": "2026-12-20 04:30",
    "dur": 115,
+   "result": "Arouca 1:1 卡萨皮亚",
    "note": "Estádio Municipal de Arouca"
   },
   {
@@ -2297,8 +2308,9 @@
    "id": "tn-wta-187618",
    "sport": "tennis",
    "sub": "Open BLS de Limoges · 女单",
-   "title": "TBD vs 亚历山德罗娃",
+   "title": "Joanna Garland vs 亚历山德罗娃",
    "teams": [
+    "Joanna Garland",
     "亚历山德罗娃"
    ],
    "bj": "2026-12-20 22:30",
@@ -6307,6 +6319,58 @@
    "bj": "2027-01-19 01:00",
    "dur": 115,
    "note": "Esenyurt Necmi Kadioglu Stadi"
+  },
+  {
+   "id": "fb-por.1-401885338",
+   "sport": "football",
+   "sub": "葡超 · 2026",
+   "title": "法马利康 vs 埃斯托里尔",
+   "teams": [
+    "法马利康",
+    "埃斯托里尔"
+   ],
+   "bj": "2027-01-19 02:45",
+   "dur": 115,
+   "note": "Estádio Municipal 22 de Junho"
+  },
+  {
+   "id": "fb-ita.1-401875132",
+   "sport": "football",
+   "sub": "意甲 · 2026",
+   "title": "威尼斯 vs 弗罗西诺内",
+   "teams": [
+    "威尼斯",
+    "弗罗西诺内"
+   ],
+   "bj": "2027-01-19 03:45",
+   "dur": 115,
+   "note": "Stadio Pier Luigi Penzo"
+  },
+  {
+   "id": "fb-eng.1-401879168",
+   "sport": "football",
+   "sub": "英超 · 2026",
+   "title": "布伦特福德 vs 布莱顿",
+   "teams": [
+    "布伦特福德",
+    "布莱顿"
+   ],
+   "bj": "2027-01-19 04:00",
+   "dur": 115,
+   "note": "Gtech Community Stadium"
+  },
+  {
+   "id": "fb-por.1-401885331",
+   "sport": "football",
+   "sub": "葡超 · 2026",
+   "title": "Arouca vs Vitória de Guimaraes",
+   "teams": [
+    "Arouca",
+    "Vitória de Guimaraes"
+   ],
+   "bj": "2027-01-19 04:45",
+   "dur": 115,
+   "note": "Estádio Municipal de Arouca"
   }
  ],
  "sources": [
