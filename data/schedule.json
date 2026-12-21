@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T18:29:02.018Z",
+ "updatedAt": "2026-12-21T02:10:43.091Z",
  "note": "自动更新 44/54 项成功",
  "matches": [
   {
@@ -1802,6 +1802,7 @@
    ],
    "bj": "2026-12-21 01:00",
    "dur": 115,
+   "result": "热那亚 0:2 乌迪内斯",
    "note": "Stadio Luigi Ferraris"
   },
   {
@@ -1815,6 +1816,7 @@
    ],
    "bj": "2026-12-21 01:30",
    "dur": 115,
+   "result": "Alavés 2:0 埃尔切",
    "note": "Mendizorrotza"
   },
   {
@@ -1828,6 +1830,7 @@
    ],
    "bj": "2026-12-21 01:30",
    "dur": 115,
+   "result": "赫塔菲 1:0 莱万特",
    "note": "Estadio Coliseum"
   },
   {
@@ -1841,6 +1844,7 @@
    ],
    "bj": "2026-12-21 02:00",
    "dur": 115,
+   "result": "Estrela 1:1 马里迪莫",
    "note": "Estádio José Gomes"
   },
   {
@@ -1854,6 +1858,7 @@
    ],
    "bj": "2026-12-21 02:30",
    "dur": 115,
+   "result": "Schalke 04 2:1 门兴",
    "note": "Veltins Arena"
   },
   {
@@ -1867,6 +1872,7 @@
    ],
    "bj": "2026-12-21 03:00",
    "dur": 115,
+   "result": "埃因霍温 1:0 兹沃勒",
    "note": "Philips Stadion"
   },
   {
@@ -1880,6 +1886,7 @@
    ],
    "bj": "2026-12-21 03:45",
    "dur": 115,
+   "result": "亚特兰大 2:2 那不勒斯",
    "note": "New Balance Arena"
   },
   {
@@ -1893,6 +1900,7 @@
    ],
    "bj": "2026-12-21 04:00",
    "dur": 115,
+   "result": "Deportivo 0:3 皇家马德里",
    "note": "Riazor"
   },
   {
@@ -1906,6 +1914,7 @@
    ],
    "bj": "2026-12-21 04:30",
    "dur": 115,
+   "result": "圣克拉拉 1:1 Vitória de Guimaraes",
    "note": "Estádio de São Miguel"
   },
   {
@@ -5807,6 +5816,97 @@
    "bj": "2027-01-20 01:45",
    "dur": 115,
    "note": "RAMS Park"
+  },
+  {
+   "id": "fb-uefa.champions-401915362",
+   "sport": "football",
+   "sub": "欧冠 · 2026",
+   "title": "雅典AEK vs AS Roma",
+   "teams": [
+    "雅典AEK",
+    "AS Roma"
+   ],
+   "bj": "2027-01-20 04:00",
+   "dur": 115,
+   "note": "OPAP Arena"
+  },
+  {
+   "id": "fb-uefa.champions-401915279",
+   "sport": "football",
+   "sub": "欧冠 · 2026",
+   "title": "阿斯顿维拉 vs 多特蒙德",
+   "teams": [
+    "阿斯顿维拉",
+    "多特蒙德"
+   ],
+   "bj": "2027-01-20 04:00",
+   "dur": 115,
+   "note": "Villa Park"
+  },
+  {
+   "id": "fb-uefa.champions-401915278",
+   "sport": "football",
+   "sub": "欧冠 · 2026",
+   "title": "FC Porto vs Slavia Prague",
+   "teams": [
+    "FC Porto",
+    "Slavia Prague"
+   ],
+   "bj": "2027-01-20 04:00",
+   "dur": 115,
+   "note": "Estádio do Dragão"
+  },
+  {
+   "id": "fb-uefa.champions-401915360",
+   "sport": "football",
+   "sub": "欧冠 · 2026",
+   "title": "国际米兰 vs 利物浦",
+   "teams": [
+    "国际米兰",
+    "利物浦"
+   ],
+   "bj": "2027-01-20 04:00",
+   "dur": 115,
+   "note": "San Siro"
+  },
+  {
+   "id": "fb-uefa.champions-401915361",
+   "sport": "football",
+   "sub": "欧冠 · 2026",
+   "title": "里尔 vs Slovan Bratislava",
+   "teams": [
+    "里尔",
+    "Slovan Bratislava"
+   ],
+   "bj": "2027-01-20 04:00",
+   "dur": 115,
+   "note": "Decathlon Arena - Stade Pierre-Mauroy"
+  },
+  {
+   "id": "fb-uefa.champions-401915280",
+   "sport": "football",
+   "sub": "欧冠 · 2026",
+   "title": "皇家马德里 vs LASK Linz",
+   "teams": [
+    "皇家马德里",
+    "LASK Linz"
+   ],
+   "bj": "2027-01-20 04:00",
+   "dur": 115,
+   "note": "Santiago Bernabéu"
+  },
+  {
+   "id": "fb-uefa.champions-401915359",
+   "sport": "football",
+   "sub": "欧冠 · 2026",
+   "title": "斯图加特 vs 布鲁日",
+   "teams": [
+    "斯图加特",
+    "布鲁日"
+   ],
+   "bj": "2027-01-20 04:00",
+   "dur": 115,
+   "note": "MHPArena"
   }
  ],
  "sources": [
