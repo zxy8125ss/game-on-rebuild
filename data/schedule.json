@@ -1,20 +1,7 @@
 {
- "updatedAt": "2026-12-21T18:17:37.319Z",
+ "updatedAt": "2026-12-21T22:08:35.450Z",
  "note": "自动更新 44/54 项成功",
  "matches": [
-  {
-   "id": "tn-wta-187602",
-   "sport": "tennis",
-   "sub": "Open BLS de Limoges · 女单",
-   "title": "Aneta Kucmova vs Berfu Cengiz",
-   "teams": [
-    "Aneta Kucmova",
-    "Berfu Cengiz"
-   ],
-   "bj": "2026-12-15 02:30",
-   "dur": 150,
-   "result": "Aneta Kucmova 6-2 6-3"
-  },
   {
    "id": "fb-aus.1-401892157",
    "sport": "football",
@@ -1793,6 +1780,7 @@
    ],
    "bj": "2026-12-22 01:00",
    "dur": 115,
+   "result": "特拉布宗 0:1 Kocaelispor",
    "note": "Papara Park"
   },
   {
@@ -1806,6 +1794,7 @@
    ],
    "bj": "2026-12-22 02:45",
    "dur": 115,
+   "result": "里奥阿维 2:5 本菲卡",
    "note": "Estádio do Rio Ave"
   },
   {
@@ -1819,6 +1808,7 @@
    ],
    "bj": "2026-12-22 04:00",
    "dur": 115,
+   "result": "切尔西 0:2 阿斯顿维拉",
    "note": "Stamford Bridge"
   },
   {
@@ -1832,6 +1822,7 @@
    ],
    "bj": "2026-12-22 04:00",
    "dur": 115,
+   "result": "毕尔巴鄂竞技 2:1 皇家贝蒂斯",
    "note": "San Mamés"
   },
   {
@@ -5785,6 +5776,97 @@
    "bj": "2027-01-21 01:45",
    "dur": 115,
    "note": "Baku Olympic Stadium"
+  },
+  {
+   "id": "fb-uefa.champions-401915273",
+   "sport": "football",
+   "sub": "欧冠 · 2026",
+   "title": "科莫 vs 巴黎圣日耳曼",
+   "teams": [
+    "科莫",
+    "巴黎圣日耳曼"
+   ],
+   "bj": "2027-01-21 04:00",
+   "dur": 115,
+   "note": "Giuseppe Sinigaglia"
+  },
+  {
+   "id": "fb-uefa.champions-401915274",
+   "sport": "football",
+   "sub": "欧冠 · 2026",
+   "title": "朗斯 vs 曼城",
+   "teams": [
+    "朗斯",
+    "曼城"
+   ],
+   "bj": "2027-01-21 04:00",
+   "dur": 115,
+   "note": "Stade Bollaert-Delelis"
+  },
+  {
+   "id": "fb-uefa.champions-401915357",
+   "sport": "football",
+   "sub": "欧冠 · 2026",
+   "title": "曼联 vs 拜仁慕尼黑",
+   "teams": [
+    "曼联",
+    "拜仁慕尼黑"
+   ],
+   "bj": "2027-01-21 04:00",
+   "dur": 115,
+   "note": "Old Trafford"
+  },
+  {
+   "id": "fb-uefa.champions-401915276",
+   "sport": "football",
+   "sub": "欧冠 · 2026",
+   "title": "莱比锡红牛 vs Shakhtar Donetsk",
+   "teams": [
+    "莱比锡红牛",
+    "Shakhtar Donetsk"
+   ],
+   "bj": "2027-01-21 04:00",
+   "dur": 115,
+   "note": "Red Bull Arena"
+  },
+  {
+   "id": "fb-uefa.champions-401915275",
+   "sport": "football",
+   "sub": "欧冠 · 2026",
+   "title": "皇家贝蒂斯 vs 阿森纳",
+   "teams": [
+    "皇家贝蒂斯",
+    "阿森纳"
+   ],
+   "bj": "2027-01-21 04:00",
+   "dur": 115,
+   "note": "Estadio La Cartuja"
+  },
+  {
+   "id": "fb-uefa.champions-401915356",
+   "sport": "football",
+   "sub": "欧冠 · 2026",
+   "title": "里斯本竞技 vs 巴塞罗那",
+   "teams": [
+    "里斯本竞技",
+    "巴塞罗那"
+   ],
+   "bj": "2027-01-21 04:00",
+   "dur": 115,
+   "note": "Estádio José Alvalade"
+  },
+  {
+   "id": "fb-uefa.champions-401915272",
+   "sport": "football",
+   "sub": "欧冠 · 2026",
+   "title": "Viking FK vs 埃因霍温",
+   "teams": [
+    "Viking FK",
+    "埃因霍温"
+   ],
+   "bj": "2027-01-21 04:00",
+   "dur": 115,
+   "note": "Viking Stadion"
   }
  ],
  "sources": [
