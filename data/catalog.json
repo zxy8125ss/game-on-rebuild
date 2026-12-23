@@ -1,32 +1,6 @@
 {
- "updatedAt": "2026-12-23T16:04:15.942Z",
+ "updatedAt": "2026-12-23T20:01:14.910Z",
  "matches": [
-  {
-   "id": "tn-wta-187610",
-   "sport": "tennis",
-   "sub": "Open BLS de Limoges · 女单",
-   "title": "Liv Boulard vs Lisa Pigato",
-   "teams": [
-    "Liv Boulard",
-    "Lisa Pigato"
-   ],
-   "bj": "2026-12-17 02:10",
-   "dur": 150,
-   "result": "(6) Lisa Pigato 6-4 6-1"
-  },
-  {
-   "id": "tn-wta-187609",
-   "sport": "tennis",
-   "sub": "Open BLS de Limoges · 女单",
-   "title": "季莫菲耶娃 vs Greet Minnen",
-   "teams": [
-    "季莫菲耶娃",
-    "Greet Minnen"
-   ],
-   "bj": "2026-12-17 03:50",
-   "dur": 150,
-   "result": "Greet Minnen 7-5 6-3"
-  },
   {
    "id": "tn-wta-187608",
    "sport": "tennis",
