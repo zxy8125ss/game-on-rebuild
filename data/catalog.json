@@ -1,32 +1,6 @@
 {
- "updatedAt": "2026-12-24T03:19:26.561Z",
+ "updatedAt": "2026-12-24T11:41:16.086Z",
  "matches": [
-  {
-   "id": "tn-wta-187608",
-   "sport": "tennis",
-   "sub": "Open BLS de Limoges · 女单",
-   "title": "Ekaterine Gorgodze vs Joanna Garland",
-   "teams": [
-    "Ekaterine Gorgodze",
-    "Joanna Garland"
-   ],
-   "bj": "2026-12-17 17:05",
-   "dur": 150,
-   "result": "(8) Joanna Garland 6-3 7-5"
-  },
-  {
-   "id": "tn-wta-187614",
-   "sport": "tennis",
-   "sub": "Open BLS de Limoges · 女单",
-   "title": "Vendula Valdmannova vs Zhang Shuai",
-   "teams": [
-    "Vendula Valdmannova",
-    "Zhang Shuai"
-   ],
-   "bj": "2026-12-17 19:00",
-   "dur": 150,
-   "result": "(4) Zhang Shuai 6-2 6-4"
-  },
   {
    "id": "tn-wta-187606",
    "sport": "tennis",
