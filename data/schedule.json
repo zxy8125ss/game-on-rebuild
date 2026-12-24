@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T20:01:14.909Z",
+ "updatedAt": "2026-12-24T03:19:26.561Z",
  "note": "自动更新 44/54 项成功",
  "matches": [
   {
@@ -1990,7 +1990,7 @@
     "墨尔本胜利",
     "惠灵顿凤凰"
    ],
-   "bj": "2026-12-29 16:00",
+   "bj": "2026-12-29 16:45",
    "dur": 115,
    "note": "Melbourne Rectangular Stadium"
   },
@@ -5984,6 +5984,45 @@
    "bj": "2027-01-23 03:45",
    "dur": 115,
    "note": "Stade de l'Aube"
+  },
+  {
+   "id": "fb-mex.1-401944154",
+   "sport": "football",
+   "sub": "墨超 · 2026",
+   "title": "Atlético de San Luis vs 蒙特雷",
+   "teams": [
+    "Atlético de San Luis",
+    "蒙特雷"
+   ],
+   "bj": "2027-01-23 09:00",
+   "dur": 115,
+   "note": "Estadio Libertad Financiera"
+  },
+  {
+   "id": "fb-mex.1-401944069",
+   "sport": "football",
+   "sub": "墨超 · 2026",
+   "title": "FC Juárez vs 托卢卡",
+   "teams": [
+    "FC Juárez",
+    "托卢卡"
+   ],
+   "bj": "2027-01-23 09:00",
+   "dur": 115,
+   "note": "Estadio Olímpico Benito Juárez"
+  },
+  {
+   "id": "fb-mex.1-401944156",
+   "sport": "football",
+   "sub": "墨超 · 2026",
+   "title": "Atlante vs 蓝十字",
+   "teams": [
+    "Atlante",
+    "蓝十字"
+   ],
+   "bj": "2027-01-23 11:00",
+   "dur": 115,
+   "note": "Estadio Banorte"
   }
  ],
  "sources": [
