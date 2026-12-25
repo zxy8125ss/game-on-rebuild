@@ -1,34 +1,7 @@
 {
- "updatedAt": "2026-12-25T03:11:59.871Z",
+ "updatedAt": "2026-12-25T11:39:57.590Z",
  "note": "自动更新 44/54 项成功",
  "matches": [
-  {
-   "id": "fb-aus.1-401892122",
-   "sport": "football",
-   "sub": "澳超 · 2026",
-   "title": "悉尼FC vs Perth Glory FC",
-   "teams": [
-    "悉尼FC",
-    "Perth Glory FC"
-   ],
-   "bj": "2026-12-18 16:40",
-   "dur": 115,
-   "result": "悉尼FC 2:1 Perth Glory FC",
-   "note": "Allianz Stadium"
-  },
-  {
-   "id": "tn-wta-187604",
-   "sport": "tennis",
-   "sub": "Open BLS de Limoges · 女单",
-   "title": "Greet Minnen vs Lisa Pigato",
-   "teams": [
-    "Greet Minnen",
-    "Lisa Pigato"
-   ],
-   "bj": "2026-12-18 18:35",
-   "dur": 150,
-   "result": "Greet Minnen 7-5 6-4"
-  },
   {
    "id": "tn-wta-187605",
    "sport": "tennis",
@@ -6148,6 +6121,45 @@
    "bj": "2027-01-24 11:00",
    "dur": 115,
    "note": "Estadio Universitario"
+  },
+  {
+   "id": "fb-tur.1-401888359",
+   "sport": "football",
+   "sub": "土超 · 2026",
+   "title": "Erzurum BB vs Amed SFK",
+   "teams": [
+    "Erzurum BB",
+    "Amed SFK"
+   ],
+   "bj": "2027-01-24 18:30",
+   "dur": 115,
+   "note": "Erzurum Kazim Karabekir"
+  },
+  {
+   "id": "fb-ned.1-401875670",
+   "sport": "football",
+   "sub": "荷甲 · 2026",
+   "title": "高文伊格路 vs SC Cambuur",
+   "teams": [
+    "高文伊格路",
+    "SC Cambuur"
+   ],
+   "bj": "2027-01-24 19:15",
+   "dur": 115,
+   "note": "De Adelaarshorst"
+  },
+  {
+   "id": "fb-ita.1-401875135",
+   "sport": "football",
+   "sub": "意甲 · 2026",
+   "title": "热那亚 vs 帕尔马",
+   "teams": [
+    "热那亚",
+    "帕尔马"
+   ],
+   "bj": "2027-01-24 19:30",
+   "dur": 115,
+   "note": "Stadio Luigi Ferraris"
   }
  ],
  "sources": [
