@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T20:02:32.307Z",
+ "updatedAt": "2026-12-25T03:11:59.871Z",
  "note": "自动更新 44/54 项成功",
  "matches": [
   {
@@ -6070,6 +6070,84 @@
    "bj": "2027-01-24 03:45",
    "dur": 115,
    "note": "Stadium Municipal de Toulouse"
+  },
+  {
+   "id": "fb-eng.1-401879164",
+   "sport": "football",
+   "sub": "英超 · 2026",
+   "title": "布莱顿 vs 曼城",
+   "teams": [
+    "布莱顿",
+    "曼城"
+   ],
+   "bj": "2027-01-24 04:00",
+   "dur": 115,
+   "note": "American Express Stadium"
+  },
+  {
+   "id": "fb-mex.1-401944063",
+   "sport": "football",
+   "sub": "墨超 · 2026",
+   "title": "帕丘卡 vs 桑托斯",
+   "teams": [
+    "帕丘卡",
+    "桑托斯"
+   ],
+   "bj": "2027-01-24 07:00",
+   "dur": 115,
+   "note": "Estadio Hidalgo"
+  },
+  {
+   "id": "fb-mex.1-401944120",
+   "sport": "football",
+   "sub": "墨超 · 2026",
+   "title": "美洲 vs 莱昂",
+   "teams": [
+    "美洲",
+    "莱昂"
+   ],
+   "bj": "2027-01-24 09:00",
+   "dur": 115,
+   "note": "Estadio Banorte"
+  },
+  {
+   "id": "fb-mex.1-401944077",
+   "sport": "football",
+   "sub": "墨超 · 2026",
+   "title": "普埃布拉 vs 蒂华纳",
+   "teams": [
+    "普埃布拉",
+    "蒂华纳"
+   ],
+   "bj": "2027-01-24 09:00",
+   "dur": 115,
+   "note": "Estadio Cuauhtémoc"
+  },
+  {
+   "id": "fb-aus.1-401892088",
+   "sport": "football",
+   "sub": "澳超 · 2026",
+   "title": "奥克兰FC vs Perth Glory FC",
+   "teams": [
+    "奥克兰FC",
+    "Perth Glory FC"
+   ],
+   "bj": "2027-01-24 10:00",
+   "dur": 115,
+   "note": "Go Media Stadium"
+  },
+  {
+   "id": "fb-mex.1-401944062",
+   "sport": "football",
+   "sub": "墨超 · 2026",
+   "title": "老虎 vs 瓜达拉哈拉",
+   "teams": [
+    "老虎",
+    "瓜达拉哈拉"
+   ],
+   "bj": "2027-01-24 11:00",
+   "dur": 115,
+   "note": "Estadio Universitario"
   }
  ],
  "sources": [
