@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T16:02:49.277Z",
+ "updatedAt": "2026-12-25T19:55:20.523Z",
  "note": "自动更新 44/54 项成功",
  "matches": [
   {
@@ -6150,6 +6150,97 @@
    "bj": "2027-01-25 00:00",
    "dur": 115,
    "note": "Esenyurt Necmi Kadioglu Stadi"
+  },
+  {
+   "id": "fb-fra.1-401876345",
+   "sport": "football",
+   "sub": "法甲 · 2026",
+   "title": "洛里昂 vs 马赛",
+   "teams": [
+    "洛里昂",
+    "马赛"
+   ],
+   "bj": "2027-01-25 00:15",
+   "dur": 115,
+   "note": "Stade du Moustoir - Yves Allainmat"
+  },
+  {
+   "id": "fb-eng.1-401878718",
+   "sport": "football",
+   "sub": "英超 · 2026",
+   "title": "曼联 vs 利物浦",
+   "teams": [
+    "曼联",
+    "利物浦"
+   ],
+   "bj": "2027-01-25 00:30",
+   "dur": 115,
+   "note": "Old Trafford"
+  },
+  {
+   "id": "fb-ger.1-401884662",
+   "sport": "football",
+   "sub": "德甲 · 2026",
+   "title": "勒沃库森 vs 埃尔弗斯贝格",
+   "teams": [
+    "勒沃库森",
+    "埃尔弗斯贝格"
+   ],
+   "bj": "2027-01-25 00:30",
+   "dur": 115,
+   "note": "BayArena"
+  },
+  {
+   "id": "fb-ita.1-401875061",
+   "sport": "football",
+   "sub": "意甲 · 2026",
+   "title": "弗罗西诺内 vs AC米兰",
+   "teams": [
+    "弗罗西诺内",
+    "AC米兰"
+   ],
+   "bj": "2027-01-25 01:00",
+   "dur": 115,
+   "note": "Stadio Benito Stirpe"
+  },
+  {
+   "id": "fb-ger.1-401884663",
+   "sport": "football",
+   "sub": "德甲 · 2026",
+   "title": "霍芬海姆 vs 科隆",
+   "teams": [
+    "霍芬海姆",
+    "科隆"
+   ],
+   "bj": "2027-01-25 02:30",
+   "dur": 115,
+   "note": "PreZero Arena"
+  },
+  {
+   "id": "fb-ita.1-401875012",
+   "sport": "football",
+   "sub": "意甲 · 2026",
+   "title": "尤文图斯 vs 卡利亚里",
+   "teams": [
+    "尤文图斯",
+    "卡利亚里"
+   ],
+   "bj": "2027-01-25 03:45",
+   "dur": 115,
+   "note": "Allianz Stadium"
+  },
+  {
+   "id": "fb-fra.1-401876343",
+   "sport": "football",
+   "sub": "法甲 · 2026",
+   "title": "斯特拉斯堡 vs 里昂",
+   "teams": [
+    "斯特拉斯堡",
+    "里昂"
+   ],
+   "bj": "2027-01-25 03:45",
+   "dur": 115,
+   "note": "Stade de la Meinau"
   }
  ],
  "sources": [
