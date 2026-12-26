@@ -1,161 +1,7 @@
 {
- "updatedAt": "2026-12-26T03:06:06.070Z",
+ "updatedAt": "2026-12-26T11:05:33.029Z",
  "note": "自动更新 44/54 项成功",
  "matches": [
-  {
-   "id": "fb-jpn.1-401877502",
-   "sport": "football",
-   "sub": "J联赛 · 2026",
-   "title": "Mito Hollyhock vs 东京FC",
-   "teams": [
-    "Mito Hollyhock",
-    "东京FC"
-   ],
-   "bj": "2026-12-19 13:00",
-   "dur": 115,
-   "result": "Mito Hollyhock 0:0 东京FC",
-   "note": "Kasamatsu Stadium"
-  },
-  {
-   "id": "fb-jpn.1-401877499",
-   "sport": "football",
-   "sub": "J联赛 · 2026",
-   "title": "Nagoya Grampus vs 广岛三箭",
-   "teams": [
-    "Nagoya Grampus",
-    "广岛三箭"
-   ],
-   "bj": "2026-12-19 13:00",
-   "dur": 115,
-   "result": "Nagoya Grampus 0:4 广岛三箭",
-   "note": "Paloma Mizuho Stadium"
-  },
-  {
-   "id": "fb-jpn.1-401877492",
-   "sport": "football",
-   "sub": "J联赛 · 2026",
-   "title": "福冈黄蜂 vs Shimizu S-Pulse",
-   "teams": [
-    "福冈黄蜂",
-    "Shimizu S-Pulse"
-   ],
-   "bj": "2026-12-19 13:30",
-   "dur": 115,
-   "result": "福冈黄蜂 1:1 Shimizu S-Pulse",
-   "note": "Best Denki Stadium"
-  },
-  {
-   "id": "fb-jpn.1-401877497",
-   "sport": "football",
-   "sub": "J联赛 · 2026",
-   "title": "长崎成功丸 vs 浦和红钻",
-   "teams": [
-    "长崎成功丸",
-    "浦和红钻"
-   ],
-   "bj": "2026-12-19 13:30",
-   "dur": 115,
-   "result": "长崎成功丸 1:1 浦和红钻",
-   "note": "PEACE STADIUM Connected by SoftBank"
-  },
-  {
-   "id": "fb-jpn.1-401877503",
-   "sport": "football",
-   "sub": "J联赛 · 2026",
-   "title": "Kashima Antlers vs 东京绿茵",
-   "teams": [
-    "Kashima Antlers",
-    "东京绿茵"
-   ],
-   "bj": "2026-12-19 14:00",
-   "dur": 115,
-   "result": "Kashima Antlers 2:1 东京绿茵",
-   "note": "Japan National Stadium"
-  },
-  {
-   "id": "fb-jpn.1-401877493",
-   "sport": "football",
-   "sub": "J联赛 · 2026",
-   "title": "神户胜利船 vs 横滨水手",
-   "teams": [
-    "神户胜利船",
-    "横滨水手"
-   ],
-   "bj": "2026-12-19 14:00",
-   "dur": 115,
-   "result": "神户胜利船 2:1 横滨水手",
-   "note": "Kobe Wing Stadium"
-  },
-  {
-   "id": "fb-aus.1-401892120",
-   "sport": "football",
-   "sub": "澳超 · 2026",
-   "title": "Brisbane Roar FC vs Western Sydney Wanderers FC",
-   "teams": [
-    "Brisbane Roar FC",
-    "Western Sydney Wanderers FC"
-   ],
-   "bj": "2026-12-19 14:00",
-   "dur": 115,
-   "result": "Brisbane Roar FC 0:3 Western Sydney Wanderers FC",
-   "note": "Dolphin Stadium"
-  },
-  {
-   "id": "fb-jpn.1-401877494",
-   "sport": "football",
-   "sub": "J联赛 · 2026",
-   "title": "大阪钢巴 vs 町田泽维亚",
-   "teams": [
-    "大阪钢巴",
-    "町田泽维亚"
-   ],
-   "bj": "2026-12-19 15:00",
-   "dur": 115,
-   "result": "大阪钢巴 1:0 町田泽维亚",
-   "note": "Suita City Football Stadium"
-  },
-  {
-   "id": "fb-jpn.1-401877500",
-   "sport": "football",
-   "sub": "J联赛 · 2026",
-   "title": "川崎前锋 vs Kashiwa Reysol",
-   "teams": [
-    "川崎前锋",
-    "Kashiwa Reysol"
-   ],
-   "bj": "2026-12-19 15:00",
-   "dur": 115,
-   "result": "川崎前锋 4:0 Kashiwa Reysol",
-   "note": "Uvance Todoroki Stadium by Fujitsu"
-  },
-  {
-   "id": "fb-aus.1-401892119",
-   "sport": "football",
-   "sub": "澳超 · 2026",
-   "title": "Melbourne City FC vs 墨尔本胜利",
-   "teams": [
-    "Melbourne City FC",
-    "墨尔本胜利"
-   ],
-   "bj": "2026-12-19 16:40",
-   "dur": 115,
-   "result": "Melbourne City FC 0:0 墨尔本胜利",
-   "note": "Melbourne Rectangular Stadium"
-  },
-  {
-   "id": "fb-tur.1-401888217",
-   "sport": "football",
-   "sub": "土超 · 2026",
-   "title": "科尼亚 vs 埃于普",
-   "teams": [
-    "科尼亚",
-    "埃于普"
-   ],
-   "bj": "2026-12-19 18:30",
-   "dur": 115,
-   "result": "科尼亚 1:0 埃于普",
-   "note": "Medas Konya Büyüksehir Stadyumu"
-  },
   {
    "id": "fb-eng.1-401879203",
    "sport": "football",
@@ -1144,6 +990,7 @@
    ],
    "bj": "2026-12-26 16:40",
    "dur": 115,
+   "result": "Western Sydney Wanderers FC 4:2 Newcastle Jets",
    "note": "CommBank Stadium"
   },
   {
@@ -6514,6 +6361,19 @@
    "bj": "2027-01-25 09:00",
    "dur": 115,
    "note": "Estadio Corregidora"
+  },
+  {
+   "id": "fb-aus.1-401892087",
+   "sport": "football",
+   "sub": "澳超 · 2026",
+   "title": "Macarthur FC vs Adelaide United FC",
+   "teams": [
+    "Macarthur FC",
+    "Adelaide United FC"
+   ],
+   "bj": "2027-01-25 16:00",
+   "dur": 115,
+   "note": "Campbelltown Sports Stadium"
   }
  ],
  "sources": [
