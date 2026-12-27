@@ -3,7 +3,7 @@ name: 同步赛程数据
 # 本站只同步它的 schedule.json，不重复抓取、不需要任何密钥。
 on:
   schedule:
-    - cron: '28 23,8 * * *'   # 北京时间 07:28 / 16:28，原版更新后半小时
+    - cron: '8,38 * * * *'   # 每半小时同步一次原版数据
   workflow_dispatch:
 permissions:
   contents: write
