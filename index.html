@@ -98,6 +98,11 @@ button{font:inherit;cursor:pointer}
   border-radius:999px;padding:4px 12px;font-size:12px;font-weight:600;
 }
 .cal:active{background:#dde8d8}
+.intro{color:#5c6656;font-size:13px;margin-top:4px;line-height:1.5}
+.pick{display:inline-flex;align-items:center;gap:4px;font-size:12px;color:#6d7668;margin-top:6px;cursor:pointer}
+.pick input{width:16px;height:16px;accent-color:var(--grass)}
+.watch{margin-top:5px;font-size:12px;color:#9aa294}
+.watch a{color:var(--grass);font-weight:600;text-decoration:none;margin-right:10px}
 .tagbadge{display:inline-block;background:#f7e3b8;color:#7a5410;border-radius:999px;padding:1px 8px;font-size:11px;font-weight:700;margin-left:6px;vertical-align:1px}
 .weekbox{background:rgba(244,241,230,.07);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px;margin-top:16px;font-size:14px;color:#cfe0d4}
 .weekbox b{color:var(--amber)}
@@ -119,6 +124,7 @@ footer a{color:#cfe0d4}
     <div class="brand"><h1>Game <span class="on">On</span></h1><span class="tag">北京时间赛程</span></div>
     <div class="meta">
       <span id="updated"><span class="dot"></span>读取赛程中…</span>
+      <button class="refresh" id="bulkcal" type="button">把选中的加日历</button>
       <button class="refresh" id="refresh" type="button">刷新</button>
     </div>
   </header>
@@ -223,19 +229,48 @@ function renderFilters(now){
   document.querySelectorAll(".chip").forEach(b=>b.onclick=()=>{ filter=b.dataset.sport; render(); });
 }
 
+
+const WATCH_URL = {"咪咕视频":"https://www.miguvideo.com/","央视体育":"https://tv.cctv.com/","爱奇艺体育":"https://sports.iqiyi.com/","腾讯体育":"https://sports.qq.com/","哔哩哔哩":"https://live.bilibili.com/","斗鱼":"https://www.douyu.com/","虎牙":"https://www.huya.com/"};
+const WATCH_DEF = {football:["咪咕视频","央视体育"],tennis:["央视体育","咪咕视频"],f1:["央视体育","咪咕视频"],lol:["哔哩哔哩","斗鱼"],esports:["哔哩哔哩","斗鱼"]};
+function watchHTML(m){
+  const names = (Array.isArray(m.channels)&&m.channels.length) ? m.channels : (WATCH_DEF[m.sport]||[]);
+  const links = names.filter(n=>WATCH_URL[n]).map(n=>`<a href="${WATCH_URL[n]}" target="_blank" rel="noopener">${esc(n)} ↗</a>`).join("");
+  return links ? `<div class="watch">观赛 ${links}</div>` : "";
+}
+function introOf(m, now){
+  const st = statusOf(m, now), tag = tagOf(m);
+  if(m.result){
+    const mm = String(m.result).match(/(\d+)\s*[:：-]\s*(\d+)/);
+    if(mm){
+      const a=+mm[1], b=+mm[2], teams=m.teams||[];
+      const winner = a>b?teams[0]:b>a?teams[1]:null;
+      const margin = Math.abs(a-b);
+      const desc = a===b ? `战平，双方各入 ${a} 球` : `${winner||"胜方"}${margin>=3?"大胜":margin===1?"险胜":"获胜"}，比分 ${a}:${b}${(a===0||b===0)?"，零封对手":""}`;
+      return `赛果速览：${desc}。没看直播看这一句就够，细节点观赛链接找回放。`;
+    }
+    return `赛果：${m.result}`;
+  }
+  if(st==="live") return "正在进行中，点观赛链接进直播；没时间看就等赛后速览。";
+  const start = parseBJ(m); if(!start) return "";
+  const hour = +bjParts(start).hour;
+  const timeTip = (hour>=0&&hour<6) ? "凌晨场，不建议熬夜，明早看赛果速览" : (hour>=19&&hour<=23) ? "晚间黄金时间，适合看直播" : "时间还算友好";
+  const why = tag==="凯恩" ? "看凯恩的进球状态" : tag==="欧冠豪门" ? "欧冠豪门出场，含金量高" : tag==="男足" ? "国足男足的比赛" : tag==="郑钦文" ? "郑钦文出战" : tag==="中国选手" ? "中国选手出战" : tag==="F1" ? (/正赛/.test(m.title)?"正赛决定积分":"排位决定发车位") : (tag==="BLG"||tag==="WBG") ? tag+" 的比赛" : (m.sub||"");
+  return `看点：${why}；${timeTip}。`;
+}
+
 function matchHTML(m, now){
   const start = parseBJ(m), st = statusOf(m,now);
   const time = m.bj && start ? `${bjParts(start).hour}:${bjParts(start).minute}` : "待定";
   const side = st==="live" ? `<div class="live">进行中</div>`
     : m.result ? `<div class="result">${esc(m.result.replace(/^.*?(?=\d)/,""))}</div>`
-    : (m.bj ? `<button type="button" class="cal" data-ics="${esc(m.id)}">加到日历</button>` : "");
+    : (m.bj ? `<button type="button" class="cal" data-ics="${esc(m.id)}">加到日历</button><br><label class="pick"><input type="checkbox" data-pick="${esc(m.id)}">选中</label>` : "");
   const channels = Array.isArray(m.channels)&&m.channels.length ? " · "+m.channels.join(" / ") : "";
   return `<article class="match">
     <div class="time"><b>${time}</b><span>${esc(SPORTS[m.sport]||m.sport)}</span></div>
     <div class="body">
       <div class="title">${esc(m.title)}${tagOf(m)?`<span class="tagbadge">${esc(tagOf(m))}</span>`:""}</div>
       <div class="sub">${esc(m.sub||"")}${esc(channels)}</div>
-      ${m.note?`<div class="note">${esc(m.note)}</div>`:""}
+      ${m.note?`<div class="note">${esc(m.note)}</div>`:""}<div class="intro">${esc(introOf(m,now))}</div>${watchHTML(m)}
     </div>
     <div class="side">${side}</div>
   </article>`;
@@ -272,20 +307,34 @@ function render(){
   $("#more").textContent = "看关注的赛果";
 }
 
-function downloadICS(id){
-  const m = DATA.matches.find(x=>x.id===id); if(!m||!m.bj) return;
+function icsEvent(m){
   const start = parseBJ(m), end = new Date(start.getTime()+(m.dur||120)*60000);
   const fmt = d => d.toISOString().replace(/[-:]/g,"").split(".")[0]+"Z";
-  const ics = ["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Game On Rebuild//CN","BEGIN:VEVENT",
+  return ["BEGIN:VEVENT",
     "UID:"+m.id+"@game-on-rebuild","DTSTAMP:"+fmt(new Date()),
     "DTSTART:"+fmt(start),"DTEND:"+fmt(end),
     "SUMMARY:"+m.title+"（"+(m.sub||SPORTS[m.sport]||"")+"）",
     m.note? "LOCATION:"+m.note : "",
-    "END:VEVENT","END:VCALENDAR"].filter(Boolean).join("\r\n");
+    "BEGIN:VALARM","TRIGGER:-PT15M","ACTION:DISPLAY","DESCRIPTION:"+m.title+" 15 分钟后开赛","END:VALARM",
+    "END:VEVENT"].filter(Boolean);
+}
+function saveICS(events, name){
+  const ics = ["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Game On Rebuild//CN",...events.flat(),"END:VCALENDAR"].join("\r\n");
   const a = document.createElement("a");
   a.href = URL.createObjectURL(new Blob([ics],{type:"text/calendar"}));
-  a.download = m.title.replace(/[\\/:*?"<>|]/g,"") + ".ics";
-  a.click(); URL.revokeObjectURL(a.href);
+  a.download = name; a.click(); URL.revokeObjectURL(a.href);
+}
+function downloadICS(id){
+  const m = DATA.matches.find(x=>x.id===id); if(!m||!m.bj) return;
+  saveICS([icsEvent(m)], m.title.replace(/[\\/:*?"<>|]/g,"") + ".ics");
+}
+function downloadBulkICS(){
+  const now = new Date();
+  const picked = new Set([...document.querySelectorAll("[data-pick]:checked")].map(x=>x.dataset.pick));
+  const list = DATA.matches.filter(m=>picked.has(m.id) && m.bj && parseBJ(m) > now && !m.result)
+    .sort((a,b)=>parseBJ(a)-parseBJ(b));
+  if(!list.length){ alert("先勾选你想加的场次，再点这个按钮。"); return; }
+  saveICS(list.map(icsEvent), "GameOn关注赛程.ics");
 }
 
 async function load(){
@@ -306,6 +355,7 @@ async function load(){
   }
 }
 $("#refresh").onclick = load;
+$("#bulkcal").onclick = downloadBulkICS;
 $("#more").onclick = ()=>{ showPast = true; render(); window.scrollTo({top:0,behavior:"smooth"}); };
 load();
 if("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(()=>{});
