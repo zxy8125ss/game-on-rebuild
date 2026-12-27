@@ -353,7 +353,7 @@ async function load(){
     const up = new Date(DATA.updatedAt), ageH = (Date.now()-up)/36e5;
     const p = bjParts(up);
     $("#updated").innerHTML =
-      `<span class="dot ${ageH>30?"stale":""}"></span>赛程更新于 <b>${p.month}月${p.day}日 ${p.hour}:${p.minute}</b>` +
+      `<span class="dot ${ageH>30?"stale":""}"></span>数据更新于 <b>${p.month}月${p.day}日 ${p.hour}:${p.minute}</b>（北京时间，约 ${Math.max(0,Math.round(ageH))} 小时前）` +
       (DATA.note? ` · ${esc(DATA.note)}`:"");
     render();
     clearInterval(timer); timer = setInterval(render, 60000);
@@ -362,7 +362,14 @@ async function load(){
     if(!DATA) $("#main").innerHTML = `<p class="empty">暂时读不到赛程数据。</p>`;
   }
 }
-$("#refresh").onclick = load;
+$("#refresh").onclick = async () => {
+  $("#updated").innerHTML = `<span class="dot stale"></span>正在刷新到最新版…`;
+  try{
+    if("caches" in window){ for(const k of await caches.keys()) await caches.delete(k); }
+    if("serviceWorker" in navigator){ for(const r of await navigator.serviceWorker.getRegistrations()) await r.unregister(); }
+  }catch(e){}
+  location.replace(location.pathname + "?v=" + Date.now());
+};
 
 $("#more").onclick = ()=>{ showPast = true; render(); window.scrollTo({top:0,behavior:"smooth"}); };
 load();
