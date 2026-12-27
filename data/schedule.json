@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T10:40:01+08:00",
+ "updatedAt": "2026-12-27T23:42:48+08:00",
  "note": "自动更新 9/9 项成功",
  "matches": [
   {
@@ -945,7 +945,8 @@
    ],
    "bj": "2026-12-26 23:00",
    "dur": 115,
-   "note": "Tottenham Hotspur Stadium"
+   "note": "Tottenham Hotspur Stadium",
+   "result": "热刺 1:0 伯恩茅斯"
   },
   {
    "id": "epl-2026-166",
@@ -959,7 +960,8 @@
    ],
    "bj": "2026-12-27 01:30",
    "dur": 115,
-   "note": "MKM Stadium"
+   "note": "MKM Stadium",
+   "result": "赫尔城 1:1 利物浦"
   },
   {
    "id": "epl-2026-169",
@@ -973,7 +975,8 @@
    ],
    "bj": "2026-12-27 04:00",
    "dur": 115,
-   "note": "St. James' Park"
+   "note": "St. James' Park",
+   "result": "纽卡斯尔 1:2 曼城"
   },
   {
    "id": "epl-2026-162",
