@@ -1,5 +1,5 @@
 // Game On Rebuild service worker：外壳预缓存，赛程数据 stale-while-revalidate。
-const VERSION = "game-on-rebuild-v5";
+const VERSION = "game-on-rebuild-v7";
 const SHELL = ["./", "index.html", "manifest.webmanifest", "icon.svg"];
 self.addEventListener("install", e => {
   e.waitUntil(caches.open(VERSION).then(c => c.addAll(SHELL)).then(() => self.skipWaiting()));
