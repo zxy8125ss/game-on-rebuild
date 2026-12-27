@@ -1,0 +1,35 @@
+name: 同步赛程数据
+# 数据源是 Game On 原版的管线（结构化接口 + Gemini 整理 + Claude 复核），
+# 本站只同步它的 schedule.json，不重复抓取、不需要任何密钥。
+on:
+  schedule:
+    - cron: '28 23,8 * * *'   # 北京时间 07:28 / 16:28，原版更新后半小时
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: sync-data
+  cancel-in-progress: true
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: 拉取原版赛程并校验
+        run: |
+          curl -fsSL --retry 3 https://raw.githubusercontent.com/zxy8125ss/Game-On/main/data/schedule.json -o /tmp/schedule.json
+          python3 - <<'PY'
+          import json,sys
+          d=json.load(open('/tmp/schedule.json'))
+          assert isinstance(d.get('matches'),list) and len(d['matches'])>=10, '赛程条数异常，拒绝同步'
+          assert d.get('updatedAt'), '缺 updatedAt，拒绝同步'
+          print('校验通过：',len(d['matches']),'场，更新于',d['updatedAt'])
+          PY
+          cp /tmp/schedule.json data/schedule.json
+      - name: 有变化才提交
+        run: |
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add data/schedule.json
+          git diff --cached --quiet && echo '数据无变化' || git commit -m "同步赛程 $(TZ=Asia/Shanghai date '+%m-%d %H:%M')" && git push
