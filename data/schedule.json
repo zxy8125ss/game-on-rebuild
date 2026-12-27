@@ -1,0 +1,1911 @@
+{
+ "updatedAt": "2026-12-27T10:40:01+08:00",
+ "note": "自动更新 9/9 项成功",
+ "matches": [
+  {
+   "id": "epl-2026-119",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第12轮",
+   "title": "诺丁汉森林 vs 切尔西",
+   "teams": [
+    "诺丁汉森林",
+    "切尔西"
+   ],
+   "bj": "2026-11-28 04:00",
+   "dur": 115,
+   "note": "The City Ground",
+   "result": "诺丁汉森林 3:2 切尔西"
+  },
+  {
+   "id": "bl-2026-94",
+   "src": "bl",
+   "sport": "football",
+   "sub": "德甲第11轮",
+   "title": "汉堡 vs 拜仁",
+   "teams": [
+    "汉堡",
+    "拜仁"
+   ],
+   "bj": "2026-11-28 22:30",
+   "dur": 115,
+   "note": "Volksparkstadion",
+   "result": "汉堡 0:0 拜仁"
+  },
+  {
+   "id": "epl-2026-118",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第12轮",
+   "title": "曼联 vs 布伦特福德",
+   "teams": [
+    "曼联",
+    "布伦特福德"
+   ],
+   "bj": "2026-11-28 23:00",
+   "dur": 115,
+   "note": "Old Trafford",
+   "result": "曼联 0:4 布伦特福德"
+  },
+  {
+   "id": "liga-2026-134",
+   "src": "liga",
+   "sport": "football",
+   "sub": "西甲第14轮",
+   "title": "埃尔切 vs 马德里竞技",
+   "teams": [
+    "埃尔切",
+    "马德里竞技"
+   ],
+   "bj": "2026-11-29 01:30",
+   "dur": 115,
+   "note": "Estadio Martínez Valero",
+   "result": "埃尔切 2:3 马德里竞技"
+  },
+  {
+   "id": "f1-2026-22-q",
+   "src": "f1",
+   "sport": "f1",
+   "sub": "卡塔尔大奖赛（第22站）",
+   "title": "排位赛",
+   "teams": [],
+   "bj": "2026-11-29 02:00",
+   "dur": 60,
+   "note": "卢塞尔国际赛道"
+  },
+  {
+   "id": "liga-2026-138",
+   "src": "liga",
+   "sport": "football",
+   "sub": "西甲第14轮",
+   "title": "皇家马德里 vs 阿拉维斯",
+   "teams": [
+    "皇家马德里",
+    "阿拉维斯"
+   ],
+   "bj": "2026-11-29 04:00",
+   "dur": 115,
+   "note": "Bernabéu",
+   "result": "皇家马德里 1:2 阿拉维斯"
+  },
+  {
+   "id": "epl-2026-114",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第12轮",
+   "title": "埃弗顿 vs 利物浦",
+   "teams": [
+    "埃弗顿",
+    "利物浦"
+   ],
+   "bj": "2026-11-29 20:00",
+   "dur": 115,
+   "note": "Hill Dickinson Stadium",
+   "result": "埃弗顿 1:1 利物浦"
+  },
+  {
+   "id": "epl-2026-120",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第12轮",
+   "title": "桑德兰 vs 热刺",
+   "teams": [
+    "桑德兰",
+    "热刺"
+   ],
+   "bj": "2026-11-29 22:05",
+   "dur": 115,
+   "note": "Stadium of Light",
+   "result": "桑德兰 0:2 热刺"
+  },
+  {
+   "id": "liga-2026-133",
+   "src": "liga",
+   "sport": "football",
+   "sub": "西甲第14轮",
+   "title": "拉科鲁尼亚 vs 巴塞罗那",
+   "teams": [
+    "拉科鲁尼亚",
+    "巴塞罗那"
+   ],
+   "bj": "2026-11-29 23:15",
+   "dur": 115,
+   "note": "Estadio ABANCA-RIAZOR",
+   "result": "拉科鲁尼亚 1:5 巴塞罗那"
+  },
+  {
+   "id": "f1-2026-22-r",
+   "src": "f1",
+   "sport": "f1",
+   "sub": "卡塔尔大奖赛（第22站）",
+   "title": "正赛",
+   "teams": [],
+   "bj": "2026-11-30 00:00",
+   "dur": 120,
+   "note": "卢塞尔国际赛道"
+  },
+  {
+   "id": "epl-2026-111",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第12轮",
+   "title": "阿森纳 vs 曼城",
+   "teams": [
+    "阿森纳",
+    "曼城"
+   ],
+   "bj": "2026-11-30 00:30",
+   "dur": 115,
+   "note": "Emirates Stadium",
+   "result": "阿森纳 2:2 曼城"
+  },
+  {
+   "id": "bl-2026-99",
+   "src": "bl",
+   "sport": "football",
+   "sub": "德甲第11轮",
+   "title": "多特蒙德 vs 勒沃库森",
+   "teams": [
+    "多特蒙德",
+    "勒沃库森"
+   ],
+   "bj": "2026-11-30 02:30",
+   "dur": 115,
+   "note": "SIGNAL IDUNA PARK",
+   "result": "多特蒙德 1:2 勒沃库森"
+  },
+  {
+   "id": "liga-2026-229",
+   "src": "liga",
+   "sport": "football",
+   "sub": "西甲第23轮",
+   "title": "皇家社会 vs 皇家马德里",
+   "teams": [
+    "皇家社会",
+    "皇家马德里"
+   ],
+   "bj": "2026-12-03 02:00",
+   "dur": 115,
+   "note": "Anoeta",
+   "result": "皇家社会 0:4 皇家马德里"
+  },
+  {
+   "id": "epl-2026-124",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第13轮",
+   "title": "切尔西 vs 水晶宫",
+   "teams": [
+    "切尔西",
+    "水晶宫"
+   ],
+   "bj": "2026-12-03 03:30",
+   "dur": 115,
+   "note": "Stamford Bridge",
+   "result": "切尔西 2:1 水晶宫"
+  },
+  {
+   "id": "epl-2026-127",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第13轮",
+   "title": "利物浦 vs 桑德兰",
+   "teams": [
+    "利物浦",
+    "桑德兰"
+   ],
+   "bj": "2026-12-03 03:30",
+   "dur": 115,
+   "note": "Anfield",
+   "result": "利物浦 2:1 桑德兰"
+  },
+  {
+   "id": "epl-2026-128",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第13轮",
+   "title": "曼城 vs 利兹联",
+   "teams": [
+    "曼城",
+    "利兹联"
+   ],
+   "bj": "2026-12-03 03:30",
+   "dur": 115,
+   "note": "Etihad Stadium",
+   "result": "曼城 2:0 利兹联"
+  },
+  {
+   "id": "epl-2026-123",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第13轮",
+   "title": "布伦特福德 vs 阿森纳",
+   "teams": [
+    "布伦特福德",
+    "阿森纳"
+   ],
+   "bj": "2026-12-03 04:15",
+   "dur": 115,
+   "note": "Gtech Community Stadium",
+   "result": "布伦特福德 1:1 阿森纳"
+  },
+  {
+   "id": "epl-2026-129",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第13轮",
+   "title": "纽卡斯尔 vs 曼联",
+   "teams": [
+    "纽卡斯尔",
+    "曼联"
+   ],
+   "bj": "2026-12-03 04:15",
+   "dur": 115,
+   "note": "St. James' Park",
+   "result": "纽卡斯尔 2:1 曼联"
+  },
+  {
+   "id": "liga-2026-227",
+   "src": "liga",
+   "sport": "football",
+   "sub": "西甲第23轮",
+   "title": "巴塞罗那 vs 马德里竞技",
+   "teams": [
+    "巴塞罗那",
+    "马德里竞技"
+   ],
+   "bj": "2026-12-03 04:30",
+   "dur": 115,
+   "note": "Spotify Camp Nou",
+   "result": "巴塞罗那 2:1 马德里竞技"
+  },
+  {
+   "id": "epl-2026-130",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第13轮",
+   "title": "热刺 vs 富勒姆",
+   "teams": [
+    "热刺",
+    "富勒姆"
+   ],
+   "bj": "2026-12-04 04:00",
+   "dur": 115,
+   "note": "Tottenham Hotspur Stadium",
+   "result": "热刺 1:1 富勒姆"
+  },
+  {
+   "id": "bl-2026-108",
+   "src": "bl",
+   "sport": "football",
+   "sub": "德甲第12轮",
+   "title": "拜仁 vs 帕德博恩",
+   "teams": [
+    "拜仁",
+    "帕德博恩"
+   ],
+   "bj": "2026-12-05 03:30",
+   "dur": 115,
+   "note": "Allianz Arena",
+   "result": "拜仁 1:0 帕德博恩"
+  },
+  {
+   "id": "epl-2026-134",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第14轮",
+   "title": "切尔西 vs 利物浦",
+   "teams": [
+    "切尔西",
+    "利物浦"
+   ],
+   "bj": "2026-12-05 20:30",
+   "dur": 115,
+   "note": "Stamford Bridge",
+   "result": "切尔西 3:0 利物浦"
+  },
+  {
+   "id": "f1-2026-23-q",
+   "src": "f1",
+   "sport": "f1",
+   "sub": "阿布扎比大奖赛（第23站）",
+   "title": "排位赛",
+   "teams": [],
+   "bj": "2026-12-05 22:00",
+   "dur": 60,
+   "note": "亚斯码头赛道"
+  },
+  {
+   "id": "bl-2026-106",
+   "src": "bl",
+   "sport": "football",
+   "sub": "德甲第12轮",
+   "title": "勒沃库森 vs 门兴",
+   "teams": [
+    "勒沃库森",
+    "门兴"
+   ],
+   "bj": "2026-12-05 22:30",
+   "dur": 115,
+   "note": "BayArena",
+   "result": "勒沃库森 3:1 门兴"
+  },
+  {
+   "id": "epl-2026-137",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第14轮",
+   "title": "曼联 vs 考文垂",
+   "teams": [
+    "曼联",
+    "考文垂"
+   ],
+   "bj": "2026-12-06 00:35",
+   "dur": 115,
+   "note": "Old Trafford",
+   "result": "曼联 3:1 考文垂"
+  },
+  {
+   "id": "epl-2026-133",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第14轮",
+   "title": "布伦特福德 vs 曼城",
+   "teams": [
+    "布伦特福德",
+    "曼城"
+   ],
+   "bj": "2026-12-06 04:00",
+   "dur": 115,
+   "note": "Gtech Community Stadium",
+   "result": "布伦特福德 1:1 曼城"
+  },
+  {
+   "id": "liga-2026-144",
+   "src": "liga",
+   "sport": "football",
+   "sub": "西甲第15轮",
+   "title": "巴塞罗那 vs 塞尔塔",
+   "teams": [
+    "巴塞罗那",
+    "塞尔塔"
+   ],
+   "bj": "2026-12-06 04:00",
+   "dur": 115,
+   "note": "Spotify Camp Nou",
+   "result": "巴塞罗那 4:1 塞尔塔"
+  },
+  {
+   "id": "f1-2026-23-r",
+   "src": "f1",
+   "sport": "f1",
+   "sub": "阿布扎比大奖赛（第23站）",
+   "title": "正赛",
+   "teams": [],
+   "bj": "2026-12-06 21:00",
+   "dur": 120,
+   "note": "亚斯码头赛道"
+  },
+  {
+   "id": "bl-2026-101",
+   "src": "bl",
+   "sport": "football",
+   "sub": "德甲第12轮",
+   "title": "沙尔克04 vs 多特蒙德",
+   "teams": [
+    "沙尔克04",
+    "多特蒙德"
+   ],
+   "bj": "2026-12-06 22:30",
+   "dur": 115,
+   "note": "VELTINS-Arena",
+   "result": "沙尔克04 0:1 多特蒙德"
+  },
+  {
+   "id": "liga-2026-142",
+   "src": "liga",
+   "sport": "football",
+   "sub": "西甲第15轮",
+   "title": "毕尔巴鄂竞技 vs 皇家马德里",
+   "teams": [
+    "毕尔巴鄂竞技",
+    "皇家马德里"
+   ],
+   "bj": "2026-12-06 23:15",
+   "dur": 115,
+   "note": "Estadio San Mamés",
+   "result": "毕尔巴鄂竞技 1:1 皇家马德里"
+  },
+  {
+   "id": "epl-2026-140",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第14轮",
+   "title": "热刺 vs 阿森纳",
+   "teams": [
+    "热刺",
+    "阿森纳"
+   ],
+   "bj": "2026-12-07 00:30",
+   "dur": 115,
+   "note": "Tottenham Hotspur Stadium",
+   "result": "热刺 1:1 阿森纳"
+  },
+  {
+   "id": "liga-2026-143",
+   "src": "liga",
+   "sport": "football",
+   "sub": "西甲第15轮",
+   "title": "马德里竞技 vs 皇家贝蒂斯",
+   "teams": [
+    "马德里竞技",
+    "皇家贝蒂斯"
+   ],
+   "bj": "2026-12-07 04:00",
+   "dur": 115,
+   "note": "Riyadh Air Metropolitano",
+   "result": "马德里竞技 5:6 皇家贝蒂斯"
+  },
+  {
+   "id": "ucl-2049643",
+   "src": "ucl",
+   "sport": "football",
+   "sub": "欧冠 · League 组",
+   "title": "拜仁慕尼黑 vs 布拉格斯拉维亚",
+   "teams": [
+    "拜仁慕尼黑",
+    "布拉格斯拉维亚"
+   ],
+   "bj": "2026-12-09 04:00",
+   "dur": 115,
+   "channels": [
+    "咪咕视频"
+   ],
+   "result": "拜仁慕尼黑 3:5 布拉格斯拉维亚"
+  },
+  {
+   "id": "ucl-2049644",
+   "src": "ucl",
+   "sport": "football",
+   "sub": "欧冠 · League 组",
+   "title": "巴塞罗那 vs 曼城",
+   "teams": [
+    "巴塞罗那",
+    "曼城"
+   ],
+   "bj": "2026-12-09 04:00",
+   "dur": 115,
+   "channels": [
+    "咪咕视频"
+   ],
+   "result": "巴塞罗那 2:1 曼城"
+  },
+  {
+   "id": "ucl-2049646",
+   "src": "ucl",
+   "sport": "football",
+   "sub": "欧冠 · League 组",
+   "title": "阿斯顿维拉 vs 巴黎圣日耳曼",
+   "teams": [
+    "阿斯顿维拉",
+    "巴黎圣日耳曼"
+   ],
+   "bj": "2026-12-09 04:00",
+   "dur": 115,
+   "channels": [
+    "咪咕视频"
+   ],
+   "result": "阿斯顿维拉 1:1 巴黎圣日耳曼"
+  },
+  {
+   "id": "ucl-2049647",
+   "src": "ucl",
+   "sport": "football",
+   "sub": "欧冠 · League 组",
+   "title": "曼联 vs 莱比锡",
+   "teams": [
+    "曼联",
+    "莱比锡"
+   ],
+   "bj": "2026-12-09 04:00",
+   "dur": 115,
+   "channels": [
+    "咪咕视频"
+   ],
+   "result": "曼联 1:1 莱比锡"
+  },
+  {
+   "id": "ucl-2049648",
+   "src": "ucl",
+   "sport": "football",
+   "sub": "欧冠 · League 组",
+   "title": "那不勒斯 vs 布鲁日",
+   "teams": [
+    "那不勒斯",
+    "布鲁日"
+   ],
+   "bj": "2026-12-09 04:00",
+   "dur": 115,
+   "channels": [
+    "咪咕视频"
+   ],
+   "result": "那不勒斯 2:1 布鲁日"
+  },
+  {
+   "id": "ucl-2049652",
+   "src": "ucl",
+   "sport": "football",
+   "sub": "欧冠 · League 组",
+   "title": "利物浦 vs 波尔图",
+   "teams": [
+    "利物浦",
+    "波尔图"
+   ],
+   "bj": "2026-12-10 04:00",
+   "dur": 115,
+   "channels": [
+    "咪咕视频"
+   ],
+   "result": "利物浦 1:2 波尔图"
+  },
+  {
+   "id": "ucl-2049653",
+   "src": "ucl",
+   "sport": "football",
+   "sub": "欧冠 · League 组",
+   "title": "阿森纳 vs 皇家马德里",
+   "teams": [
+    "阿森纳",
+    "皇家马德里"
+   ],
+   "bj": "2026-12-10 04:00",
+   "dur": 115,
+   "channels": [
+    "咪咕视频"
+   ],
+   "result": "阿森纳 2:4 皇家马德里"
+  },
+  {
+   "id": "ucl-2049654",
+   "src": "ucl",
+   "sport": "football",
+   "sub": "欧冠 · League 组",
+   "title": "多特蒙德 vs 国际米兰",
+   "teams": [
+    "多特蒙德",
+    "国际米兰"
+   ],
+   "bj": "2026-12-10 04:00",
+   "dur": 115,
+   "channels": [
+    "咪咕视频"
+   ],
+   "result": "多特蒙德 2:1 国际米兰"
+  },
+  {
+   "id": "ucl-2049656",
+   "src": "ucl",
+   "sport": "football",
+   "sub": "欧冠 · League 组",
+   "title": "埃因霍温 vs 马竞",
+   "teams": [
+    "埃因霍温",
+    "马竞"
+   ],
+   "bj": "2026-12-10 04:00",
+   "dur": 115,
+   "channels": [
+    "咪咕视频"
+   ],
+   "result": "埃因霍温 1:1 马竞"
+  },
+  {
+   "id": "bl-2026-117",
+   "src": "bl",
+   "sport": "football",
+   "sub": "德甲第13轮",
+   "title": "多特蒙德 vs 奥格斯堡",
+   "teams": [
+    "多特蒙德",
+    "奥格斯堡"
+   ],
+   "bj": "2026-12-12 22:30",
+   "dur": 115,
+   "note": "SIGNAL IDUNA PARK",
+   "result": "多特蒙德 4:2 奥格斯堡"
+  },
+  {
+   "id": "epl-2026-148",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第15轮",
+   "title": "利物浦 vs 利兹联",
+   "teams": [
+    "利物浦",
+    "利兹联"
+   ],
+   "bj": "2026-12-12 23:00",
+   "dur": 115,
+   "note": "Anfield",
+   "result": "利物浦 0:0 利兹联"
+  },
+  {
+   "id": "epl-2026-149",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第15轮",
+   "title": "曼城 vs 切尔西",
+   "teams": [
+    "曼城",
+    "切尔西"
+   ],
+   "bj": "2026-12-13 01:30",
+   "dur": 115,
+   "note": "Etihad Stadium",
+   "result": "曼城 3:3 切尔西"
+  },
+  {
+   "id": "liga-2026-157",
+   "src": "liga",
+   "sport": "football",
+   "sub": "西甲第16轮",
+   "title": "马拉加 vs 巴塞罗那",
+   "teams": [
+    "马拉加",
+    "巴塞罗那"
+   ],
+   "bj": "2026-12-13 01:30",
+   "dur": 115,
+   "note": "La Rosaleda",
+   "result": "马拉加 0:6 巴塞罗那"
+  },
+  {
+   "id": "liga-2026-151",
+   "src": "liga",
+   "sport": "football",
+   "sub": "西甲第16轮",
+   "title": "马德里竞技 vs 瓦伦西亚",
+   "teams": [
+    "马德里竞技",
+    "瓦伦西亚"
+   ],
+   "bj": "2026-12-13 21:00",
+   "dur": 115,
+   "note": "Riyadh Air Metropolitano",
+   "result": "马德里竞技 2:2 瓦伦西亚"
+  },
+  {
+   "id": "epl-2026-141",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第15轮",
+   "title": "阿森纳 vs 伯恩茅斯",
+   "teams": [
+    "阿森纳",
+    "伯恩茅斯"
+   ],
+   "bj": "2026-12-13 22:00",
+   "dur": 115,
+   "note": "Emirates Stadium",
+   "result": "阿森纳 4:1 伯恩茅斯"
+  },
+  {
+   "id": "bl-2026-115",
+   "src": "bl",
+   "sport": "football",
+   "sub": "德甲第13轮",
+   "title": "霍芬海姆 vs 拜仁",
+   "teams": [
+    "霍芬海姆",
+    "拜仁"
+   ],
+   "bj": "2026-12-14 00:30",
+   "dur": 115,
+   "note": "SNP Arena",
+   "result": "霍芬海姆 3:1 拜仁"
+  },
+  {
+   "id": "bl-2026-110",
+   "src": "bl",
+   "sport": "football",
+   "sub": "德甲第13轮",
+   "title": "云达不莱梅 vs 勒沃库森",
+   "teams": [
+    "云达不莱梅",
+    "勒沃库森"
+   ],
+   "bj": "2026-12-14 02:30",
+   "dur": 115,
+   "note": "Weserstadion",
+   "result": "云达不莱梅 0:3 勒沃库森"
+  },
+  {
+   "id": "epl-2026-144",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第15轮",
+   "title": "水晶宫 vs 曼联",
+   "teams": [
+    "水晶宫",
+    "曼联"
+   ],
+   "bj": "2026-12-14 03:00",
+   "dur": 115,
+   "note": "Selhurst Park",
+   "result": "水晶宫 2:1 曼联"
+  },
+  {
+   "id": "liga-2026-158",
+   "src": "liga",
+   "sport": "football",
+   "sub": "西甲第16轮",
+   "title": "皇家马德里 vs 奥萨苏纳",
+   "teams": [
+    "皇家马德里",
+    "奥萨苏纳"
+   ],
+   "bj": "2026-12-14 04:00",
+   "dur": 115,
+   "note": "Bernabéu",
+   "result": "皇家马德里 5:0 奥萨苏纳"
+  },
+  {
+   "id": "epl-2026-146",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第15轮",
+   "title": "赫尔城 vs 热刺",
+   "teams": [
+    "赫尔城",
+    "热刺"
+   ],
+   "bj": "2026-12-15 04:00",
+   "dur": 115,
+   "note": "MKM Stadium",
+   "result": "赫尔城 2:0 热刺"
+  },
+  {
+   "id": "bl-2026-126",
+   "src": "bl",
+   "sport": "football",
+   "sub": "德甲第14轮",
+   "title": "拜仁 vs 云达不莱梅",
+   "teams": [
+    "拜仁",
+    "云达不莱梅"
+   ],
+   "bj": "2026-12-19 03:30",
+   "dur": 115,
+   "note": "Allianz Arena",
+   "result": "拜仁 2:0 云达不莱梅"
+  },
+  {
+   "id": "bl-2026-124",
+   "src": "bl",
+   "sport": "football",
+   "sub": "德甲第14轮",
+   "title": "勒沃库森 vs 法兰克福",
+   "teams": [
+    "勒沃库森",
+    "法兰克福"
+   ],
+   "bj": "2026-12-19 22:30",
+   "dur": 115,
+   "note": "BayArena",
+   "result": "勒沃库森 4:1 法兰克福"
+  },
+  {
+   "id": "epl-2026-158",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第16轮",
+   "title": "曼城 vs 赫尔城",
+   "teams": [
+    "曼城",
+    "赫尔城"
+   ],
+   "bj": "2026-12-19 23:00",
+   "dur": 115,
+   "note": "Etihad Stadium",
+   "result": "曼城 2:1 赫尔城"
+  },
+  {
+   "id": "epl-2026-157",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第16轮",
+   "title": "利物浦 vs 热刺",
+   "teams": [
+    "利物浦",
+    "热刺"
+   ],
+   "bj": "2026-12-20 01:30",
+   "dur": 115,
+   "note": "Anfield",
+   "result": "利物浦 2:1 热刺"
+  },
+  {
+   "id": "bl-2026-125",
+   "src": "bl",
+   "sport": "football",
+   "sub": "德甲第14轮",
+   "title": "莱比锡 vs 多特蒙德",
+   "teams": [
+    "莱比锡",
+    "多特蒙德"
+   ],
+   "bj": "2026-12-20 01:30",
+   "dur": 115,
+   "note": "Red Bull Arena",
+   "result": "莱比锡 2:0 多特蒙德"
+  },
+  {
+   "id": "liga-2026-165",
+   "src": "liga",
+   "sport": "football",
+   "sub": "西甲第17轮",
+   "title": "巴塞罗那 vs 皇家社会",
+   "teams": [
+    "巴塞罗那",
+    "皇家社会"
+   ],
+   "bj": "2026-12-20 04:00",
+   "dur": 115,
+   "note": "Spotify Camp Nou",
+   "result": "巴塞罗那 3:0 皇家社会"
+  },
+  {
+   "id": "liga-2026-163",
+   "src": "liga",
+   "sport": "football",
+   "sub": "西甲第17轮",
+   "title": "塞尔塔 vs 马德里竞技",
+   "teams": [
+    "塞尔塔",
+    "马德里竞技"
+   ],
+   "bj": "2026-12-20 23:15",
+   "dur": 115,
+   "note": "Estadio ABANCA Balaídos"
+  },
+  {
+   "id": "epl-2026-152",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第16轮",
+   "title": "阿森纳 vs 曼联",
+   "teams": [
+    "阿森纳",
+    "曼联"
+   ],
+   "bj": "2026-12-21 00:30",
+   "dur": 115,
+   "note": "Emirates Stadium",
+   "result": "阿森纳 3:2 曼联"
+  },
+  {
+   "id": "liga-2026-164",
+   "src": "liga",
+   "sport": "football",
+   "sub": "西甲第17轮",
+   "title": "拉科鲁尼亚 vs 皇家马德里",
+   "teams": [
+    "拉科鲁尼亚",
+    "皇家马德里"
+   ],
+   "bj": "2026-12-21 04:00",
+   "dur": 115,
+   "note": "Estadio ABANCA-RIAZOR",
+   "result": "拉科鲁尼亚 0:3 皇家马德里"
+  },
+  {
+   "id": "epl-2026-155",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第16轮",
+   "title": "切尔西 vs 阿斯顿维拉",
+   "teams": [
+    "切尔西",
+    "阿斯顿维拉"
+   ],
+   "bj": "2026-12-22 04:00",
+   "dur": 115,
+   "note": "Stamford Bridge",
+   "result": "切尔西 0:2 阿斯顿维拉"
+  },
+  {
+   "id": "epl-2026-170",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第17轮",
+   "title": "热刺 vs 伯恩茅斯",
+   "teams": [
+    "热刺",
+    "伯恩茅斯"
+   ],
+   "bj": "2026-12-26 23:00",
+   "dur": 115,
+   "note": "Tottenham Hotspur Stadium"
+  },
+  {
+   "id": "epl-2026-166",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第17轮",
+   "title": "赫尔城 vs 利物浦",
+   "teams": [
+    "赫尔城",
+    "利物浦"
+   ],
+   "bj": "2026-12-27 01:30",
+   "dur": 115,
+   "note": "MKM Stadium"
+  },
+  {
+   "id": "epl-2026-169",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第17轮",
+   "title": "纽卡斯尔 vs 曼城",
+   "teams": [
+    "纽卡斯尔",
+    "曼城"
+   ],
+   "bj": "2026-12-27 04:00",
+   "dur": 115,
+   "note": "St. James' Park"
+  },
+  {
+   "id": "epl-2026-162",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第17轮",
+   "title": "考文垂 vs 切尔西",
+   "teams": [
+    "考文垂",
+    "切尔西"
+   ],
+   "bj": "2026-12-27 22:00",
+   "dur": 115,
+   "note": "Coventry Building Society Arena"
+  },
+  {
+   "id": "epl-2026-168",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第17轮",
+   "title": "曼联 vs 诺丁汉森林",
+   "teams": [
+    "曼联",
+    "诺丁汉森林"
+   ],
+   "bj": "2026-12-28 00:30",
+   "dur": 115,
+   "note": "Old Trafford"
+  },
+  {
+   "id": "epl-2026-163",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第17轮",
+   "title": "水晶宫 vs 阿森纳",
+   "teams": [
+    "水晶宫",
+    "阿森纳"
+   ],
+   "bj": "2026-12-28 03:00",
+   "dur": 115,
+   "note": "Selhurst Park"
+  },
+  {
+   "id": "epl-2026-180",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第18轮",
+   "title": "热刺 vs 布莱顿",
+   "teams": [
+    "热刺",
+    "布莱顿"
+   ],
+   "bj": "2026-12-30 03:30",
+   "dur": 115,
+   "note": "Tottenham Hotspur Stadium"
+  },
+  {
+   "id": "epl-2026-174",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第18轮",
+   "title": "埃弗顿 vs 曼城",
+   "teams": [
+    "埃弗顿",
+    "曼城"
+   ],
+   "bj": "2026-12-30 04:15",
+   "dur": 115,
+   "note": "Hill Dickinson Stadium"
+  },
+  {
+   "id": "epl-2026-175",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第18轮",
+   "title": "富勒姆 vs 阿森纳",
+   "teams": [
+    "富勒姆",
+    "阿森纳"
+   ],
+   "bj": "2026-12-31 03:30",
+   "dur": 115,
+   "note": "Craven Cottage"
+  },
+  {
+   "id": "epl-2026-178",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第18轮",
+   "title": "曼联 vs 桑德兰",
+   "teams": [
+    "曼联",
+    "桑德兰"
+   ],
+   "bj": "2026-12-31 03:30",
+   "dur": 115,
+   "note": "Old Trafford"
+  },
+  {
+   "id": "epl-2026-171",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第18轮",
+   "title": "阿斯顿维拉 vs 利物浦",
+   "teams": [
+    "阿斯顿维拉",
+    "利物浦"
+   ],
+   "bj": "2026-12-31 04:15",
+   "dur": 115,
+   "note": "Villa Park"
+  },
+  {
+   "id": "epl-2026-177",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第18轮",
+   "title": "伊普斯维奇 vs 切尔西",
+   "teams": [
+    "伊普斯维奇",
+    "切尔西"
+   ],
+   "bj": "2026-12-31 04:15",
+   "dur": 115,
+   "note": "Portman Road"
+  },
+  {
+   "id": "epl-2026-184",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第19轮",
+   "title": "布莱顿 vs 曼联",
+   "teams": [
+    "布莱顿",
+    "曼联"
+   ],
+   "bj": "2027-01-02 20:30",
+   "dur": 115,
+   "note": "American Express Stadium"
+  },
+  {
+   "id": "liga-2026-177",
+   "src": "liga",
+   "sport": "football",
+   "sub": "西甲第18轮",
+   "title": "巴列卡诺 vs 马德里竞技",
+   "teams": [
+    "巴列卡诺",
+    "马德里竞技"
+   ],
+   "bj": "2027-01-02 21:00",
+   "dur": 115,
+   "note": "Estadio de Vallecas"
+  },
+  {
+   "id": "epl-2026-182",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第19轮",
+   "title": "阿森纳 vs 伊普斯维奇",
+   "teams": [
+    "阿森纳",
+    "伊普斯维奇"
+   ],
+   "bj": "2027-01-02 23:00",
+   "dur": 115,
+   "note": "Emirates Stadium"
+  },
+  {
+   "id": "epl-2026-187",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第19轮",
+   "title": "利物浦 vs 考文垂",
+   "teams": [
+    "利物浦",
+    "考文垂"
+   ],
+   "bj": "2027-01-02 23:00",
+   "dur": 115,
+   "note": "Anfield"
+  },
+  {
+   "id": "liga-2026-173",
+   "src": "liga",
+   "sport": "football",
+   "sub": "西甲第18轮",
+   "title": "西班牙人 vs 巴塞罗那",
+   "teams": [
+    "西班牙人",
+    "巴塞罗那"
+   ],
+   "bj": "2027-01-03 04:00",
+   "dur": 115,
+   "note": "RCDE Stadium"
+  },
+  {
+   "id": "epl-2026-185",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第19轮",
+   "title": "切尔西 vs 纽卡斯尔",
+   "teams": [
+    "切尔西",
+    "纽卡斯尔"
+   ],
+   "bj": "2027-01-03 22:00",
+   "dur": 115,
+   "note": "Stamford Bridge"
+  },
+  {
+   "id": "liga-2026-178",
+   "src": "liga",
+   "sport": "football",
+   "sub": "西甲第18轮",
+   "title": "皇家马德里 vs 赫塔费",
+   "teams": [
+    "皇家马德里",
+    "赫塔费"
+   ],
+   "bj": "2027-01-03 23:15",
+   "dur": 115,
+   "note": "Bernabéu"
+  },
+  {
+   "id": "epl-2026-188",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第19轮",
+   "title": "曼城 vs 热刺",
+   "teams": [
+    "曼城",
+    "热刺"
+   ],
+   "bj": "2027-01-04 00:30",
+   "dur": 115,
+   "note": "Etihad Stadium"
+  },
+  {
+   "id": "epl-2026-191",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第20轮",
+   "title": "阿森纳 vs 布伦特福德",
+   "teams": [
+    "阿森纳",
+    "布伦特福德"
+   ],
+   "bj": "2027-01-06 03:30",
+   "dur": 115,
+   "note": "Emirates Stadium"
+  },
+  {
+   "id": "epl-2026-200",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第20轮",
+   "title": "桑德兰 vs 利物浦",
+   "teams": [
+    "桑德兰",
+    "利物浦"
+   ],
+   "bj": "2027-01-06 04:15",
+   "dur": 115,
+   "note": "Stadium of Light"
+  },
+  {
+   "id": "epl-2026-193",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第20轮",
+   "title": "水晶宫 vs 切尔西",
+   "teams": [
+    "水晶宫",
+    "切尔西"
+   ],
+   "bj": "2027-01-07 03:30",
+   "dur": 115,
+   "note": "Selhurst Park"
+  },
+  {
+   "id": "epl-2026-195",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第20轮",
+   "title": "富勒姆 vs 热刺",
+   "teams": [
+    "富勒姆",
+    "热刺"
+   ],
+   "bj": "2027-01-07 03:30",
+   "dur": 115,
+   "note": "Craven Cottage"
+  },
+  {
+   "id": "epl-2026-197",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第20轮",
+   "title": "利兹联 vs 曼城",
+   "teams": [
+    "利兹联",
+    "曼城"
+   ],
+   "bj": "2027-01-07 04:15",
+   "dur": 115,
+   "note": "Elland Road"
+  },
+  {
+   "id": "epl-2026-198",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第20轮",
+   "title": "曼联 vs 纽卡斯尔",
+   "teams": [
+    "曼联",
+    "纽卡斯尔"
+   ],
+   "bj": "2027-01-08 04:00",
+   "dur": 115,
+   "note": "Old Trafford"
+  },
+  {
+   "id": "bl-2026-135",
+   "src": "bl",
+   "sport": "football",
+   "sub": "德甲第15轮",
+   "title": "多特蒙德 vs 美因茨",
+   "teams": [
+    "多特蒙德",
+    "美因茨"
+   ],
+   "bj": "2027-01-09 03:30",
+   "dur": 115,
+   "note": "SIGNAL IDUNA PARK"
+  },
+  {
+   "id": "liga-2026-183",
+   "src": "liga",
+   "sport": "football",
+   "sub": "西甲第19轮",
+   "title": "马德里竞技 vs 桑坦德竞技",
+   "teams": [
+    "马德里竞技",
+    "桑坦德竞技"
+   ],
+   "bj": "2027-01-09 21:00",
+   "dur": 115,
+   "note": "Riyadh Air Metropolitano"
+  },
+  {
+   "id": "bl-2026-131",
+   "src": "bl",
+   "sport": "football",
+   "sub": "德甲第15轮",
+   "title": "门兴 vs 拜仁",
+   "teams": [
+    "门兴",
+    "拜仁"
+   ],
+   "bj": "2027-01-10 01:30",
+   "dur": 115,
+   "note": "ista-Borussia-Park"
+  },
+  {
+   "id": "liga-2026-188",
+   "src": "liga",
+   "sport": "football",
+   "sub": "西甲第19轮",
+   "title": "皇家马德里 vs 莱万特",
+   "teams": [
+    "皇家马德里",
+    "莱万特"
+   ],
+   "bj": "2027-01-10 04:00",
+   "dur": 115,
+   "note": "Bernabéu"
+  },
+  {
+   "id": "bl-2026-130",
+   "src": "bl",
+   "sport": "football",
+   "sub": "德甲第15轮",
+   "title": "汉堡 vs 勒沃库森",
+   "teams": [
+    "汉堡",
+    "勒沃库森"
+   ],
+   "bj": "2027-01-11 00:30",
+   "dur": 115,
+   "note": "Volksparkstadion"
+  },
+  {
+   "id": "liga-2026-187",
+   "src": "liga",
+   "sport": "football",
+   "sub": "西甲第19轮",
+   "title": "奥萨苏纳 vs 巴塞罗那",
+   "teams": [
+    "奥萨苏纳",
+    "巴塞罗那"
+   ],
+   "bj": "2027-01-11 04:00",
+   "dur": 115,
+   "note": "Estadio El Sadar"
+  },
+  {
+   "id": "bl-2026-138",
+   "src": "bl",
+   "sport": "football",
+   "sub": "德甲第16轮",
+   "title": "科隆 vs 多特蒙德",
+   "teams": [
+    "科隆",
+    "多特蒙德"
+   ],
+   "bj": "2027-01-13 03:30",
+   "dur": 115,
+   "note": "RheinEnergieSTADION"
+  },
+  {
+   "id": "bl-2026-144",
+   "src": "bl",
+   "sport": "football",
+   "sub": "德甲第16轮",
+   "title": "拜仁 vs 勒沃库森",
+   "teams": [
+    "拜仁",
+    "勒沃库森"
+   ],
+   "bj": "2027-01-14 03:30",
+   "dur": 115,
+   "note": "Allianz Arena"
+  },
+  {
+   "id": "bl-2026-153",
+   "src": "bl",
+   "sport": "football",
+   "sub": "德甲第17轮",
+   "title": "多特蒙德 vs 弗赖堡",
+   "teams": [
+    "多特蒙德",
+    "弗赖堡"
+   ],
+   "bj": "2027-01-16 22:30",
+   "dur": 115,
+   "note": "SIGNAL IDUNA PARK"
+  },
+  {
+   "id": "epl-2026-204",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第21轮",
+   "title": "切尔西 vs 桑德兰",
+   "teams": [
+    "切尔西",
+    "桑德兰"
+   ],
+   "bj": "2027-01-16 23:00",
+   "dur": 115,
+   "note": "Stamford Bridge"
+  },
+  {
+   "id": "epl-2026-206",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第21轮",
+   "title": "赫尔城 vs 阿森纳",
+   "teams": [
+    "赫尔城",
+    "阿森纳"
+   ],
+   "bj": "2027-01-16 23:00",
+   "dur": 115,
+   "note": "MKM Stadium"
+  },
+  {
+   "id": "epl-2026-207",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第21轮",
+   "title": "利物浦 vs 水晶宫",
+   "teams": [
+    "利物浦",
+    "水晶宫"
+   ],
+   "bj": "2027-01-16 23:00",
+   "dur": 115,
+   "note": "Anfield"
+  },
+  {
+   "id": "epl-2026-208",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第21轮",
+   "title": "曼城 vs 诺丁汉森林",
+   "teams": [
+    "曼城",
+    "诺丁汉森林"
+   ],
+   "bj": "2027-01-16 23:00",
+   "dur": 115,
+   "note": "Etihad Stadium"
+  },
+  {
+   "id": "liga-2026-191",
+   "src": "liga",
+   "sport": "football",
+   "sub": "西甲第20轮",
+   "title": "马德里竞技 vs 皇家社会",
+   "teams": [
+    "马德里竞技",
+    "皇家社会"
+   ],
+   "date": "2027-01-17",
+   "dur": 115,
+   "note": "Riyadh Air Metropolitano · 开球时间待联赛公布"
+  },
+  {
+   "id": "liga-2026-194",
+   "src": "liga",
+   "sport": "football",
+   "sub": "西甲第20轮",
+   "title": "巴塞罗那 vs 埃尔切",
+   "teams": [
+    "巴塞罗那",
+    "埃尔切"
+   ],
+   "date": "2027-01-17",
+   "dur": 115,
+   "note": "Spotify Camp Nou · 开球时间待联赛公布"
+  },
+  {
+   "id": "liga-2026-197",
+   "src": "liga",
+   "sport": "football",
+   "sub": "西甲第20轮",
+   "title": "马拉加 vs 皇家马德里",
+   "teams": [
+    "马拉加",
+    "皇家马德里"
+   ],
+   "date": "2027-01-17",
+   "dur": 115,
+   "note": "La Rosaleda · 开球时间待联赛公布"
+  },
+  {
+   "id": "epl-2026-202",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第21轮",
+   "title": "阿斯顿维拉 vs 曼联",
+   "teams": [
+    "阿斯顿维拉",
+    "曼联"
+   ],
+   "bj": "2027-01-17 01:30",
+   "dur": 115,
+   "note": "Villa Park"
+  },
+  {
+   "id": "bl-2026-149",
+   "src": "bl",
+   "sport": "football",
+   "sub": "德甲第17轮",
+   "title": "法兰克福 vs 拜仁",
+   "teams": [
+    "法兰克福",
+    "拜仁"
+   ],
+   "bj": "2027-01-17 01:30",
+   "dur": 115,
+   "note": "Deutsche Bank Park"
+  },
+  {
+   "id": "epl-2026-210",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第21轮",
+   "title": "热刺 vs 利兹联",
+   "teams": [
+    "热刺",
+    "利兹联"
+   ],
+   "bj": "2027-01-18 00:30",
+   "dur": 115,
+   "note": "Tottenham Hotspur Stadium"
+  },
+  {
+   "id": "bl-2026-150",
+   "src": "bl",
+   "sport": "football",
+   "sub": "德甲第17轮",
+   "title": "勒沃库森 vs 沙尔克04",
+   "teams": [
+    "勒沃库森",
+    "沙尔克04"
+   ],
+   "bj": "2027-01-18 00:30",
+   "dur": 115,
+   "note": "BayArena"
+  },
+  {
+   "id": "ucl-2049666",
+   "src": "ucl",
+   "sport": "football",
+   "sub": "欧冠 · League 组",
+   "title": "博德闪耀 vs 马竞",
+   "teams": [
+    "博德闪耀",
+    "马竞"
+   ],
+   "bj": "2027-01-20 01:45",
+   "dur": 115,
+   "channels": [
+    "咪咕视频"
+   ]
+  },
+  {
+   "id": "ucl-2049661",
+   "src": "ucl",
+   "sport": "football",
+   "sub": "欧冠 · League 组",
+   "title": "皇家马德里 vs 林茨",
+   "teams": [
+    "皇家马德里",
+    "林茨"
+   ],
+   "bj": "2027-01-20 04:00",
+   "dur": 115,
+   "channels": [
+    "咪咕视频"
+   ]
+  },
+  {
+   "id": "ucl-2049662",
+   "src": "ucl",
+   "sport": "football",
+   "sub": "欧冠 · League 组",
+   "title": "国际米兰 vs 利物浦",
+   "teams": [
+    "国际米兰",
+    "利物浦"
+   ],
+   "bj": "2027-01-20 04:00",
+   "dur": 115,
+   "channels": [
+    "咪咕视频"
+   ]
+  },
+  {
+   "id": "ucl-2049663",
+   "src": "ucl",
+   "sport": "football",
+   "sub": "欧冠 · League 组",
+   "title": "阿斯顿维拉 vs 多特蒙德",
+   "teams": [
+    "阿斯顿维拉",
+    "多特蒙德"
+   ],
+   "bj": "2027-01-20 04:00",
+   "dur": 115,
+   "channels": [
+    "咪咕视频"
+   ]
+  },
+  {
+   "id": "ucl-2049678",
+   "src": "ucl",
+   "sport": "football",
+   "sub": "欧冠 · League 组",
+   "title": "萨巴赫 vs 那不勒斯",
+   "teams": [
+    "萨巴赫",
+    "那不勒斯"
+   ],
+   "bj": "2027-01-21 01:45",
+   "dur": 115,
+   "channels": [
+    "咪咕视频"
+   ]
+  },
+  {
+   "id": "ucl-2049670",
+   "src": "ucl",
+   "sport": "football",
+   "sub": "欧冠 · League 组",
+   "title": "葡萄牙体育 vs 巴塞罗那",
+   "teams": [
+    "葡萄牙体育",
+    "巴塞罗那"
+   ],
+   "bj": "2027-01-21 04:00",
+   "dur": 115,
+   "channels": [
+    "咪咕视频"
+   ]
+  },
+  {
+   "id": "ucl-2049671",
+   "src": "ucl",
+   "sport": "football",
+   "sub": "欧冠 · League 组",
+   "title": "曼联 vs 拜仁慕尼黑",
+   "teams": [
+    "曼联",
+    "拜仁慕尼黑"
+   ],
+   "bj": "2027-01-21 04:00",
+   "dur": 115,
+   "channels": [
+    "咪咕视频"
+   ]
+  },
+  {
+   "id": "ucl-2049672",
+   "src": "ucl",
+   "sport": "football",
+   "sub": "欧冠 · League 组",
+   "title": "皇家贝蒂斯 vs 阿森纳",
+   "teams": [
+    "皇家贝蒂斯",
+    "阿森纳"
+   ],
+   "bj": "2027-01-21 04:00",
+   "dur": 115,
+   "channels": [
+    "咪咕视频"
+   ]
+  },
+  {
+   "id": "ucl-2049675",
+   "src": "ucl",
+   "sport": "football",
+   "sub": "欧冠 · League 组",
+   "title": "科莫 vs 巴黎圣日耳曼",
+   "teams": [
+    "科莫",
+    "巴黎圣日耳曼"
+   ],
+   "bj": "2027-01-21 04:00",
+   "dur": 115,
+   "channels": [
+    "咪咕视频"
+   ]
+  },
+  {
+   "id": "ucl-2049676",
+   "src": "ucl",
+   "sport": "football",
+   "sub": "欧冠 · League 组",
+   "title": "朗斯 vs 曼城",
+   "teams": [
+    "朗斯",
+    "曼城"
+   ],
+   "bj": "2027-01-21 04:00",
+   "dur": 115,
+   "channels": [
+    "咪咕视频"
+   ]
+  },
+  {
+   "id": "bl-2026-162",
+   "src": "bl",
+   "sport": "football",
+   "sub": "德甲第18轮",
+   "title": "斯图加特 vs 拜仁",
+   "teams": [
+    "斯图加特",
+    "拜仁"
+   ],
+   "bj": "2027-01-23 22:30",
+   "dur": 115,
+   "note": "MHPArena"
+  },
+  {
+   "id": "liga-2026-201",
+   "src": "liga",
+   "sport": "football",
+   "sub": "西甲第21轮",
+   "title": "阿拉维斯 vs 巴塞罗那",
+   "teams": [
+    "阿拉维斯",
+    "巴塞罗那"
+   ],
+   "date": "2027-01-24",
+   "dur": 115,
+   "note": "Mendizorroza · 开球时间待联赛公布"
+  },
+  {
+   "id": "liga-2026-203",
+   "src": "liga",
+   "sport": "football",
+   "sub": "西甲第21轮",
+   "title": "拉科鲁尼亚 vs 马德里竞技",
+   "teams": [
+    "拉科鲁尼亚",
+    "马德里竞技"
+   ],
+   "date": "2027-01-24",
+   "dur": 115,
+   "note": "Estadio ABANCA-RIAZOR · 开球时间待联赛公布"
+  },
+  {
+   "id": "liga-2026-208",
+   "src": "liga",
+   "sport": "football",
+   "sub": "西甲第21轮",
+   "title": "皇家马德里 vs 皇家贝蒂斯",
+   "teams": [
+    "皇家马德里",
+    "皇家贝蒂斯"
+   ],
+   "date": "2027-01-24",
+   "dur": 115,
+   "note": "Bernabéu · 开球时间待联赛公布"
+  },
+  {
+   "id": "epl-2026-211",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第22轮",
+   "title": "阿森纳 vs 纽卡斯尔",
+   "teams": [
+    "阿森纳",
+    "纽卡斯尔"
+   ],
+   "bj": "2027-01-24 01:30",
+   "dur": 115,
+   "note": "Emirates Stadium"
+  },
+  {
+   "id": "bl-2026-157",
+   "src": "bl",
+   "sport": "football",
+   "sub": "德甲第18轮",
+   "title": "汉堡 vs 多特蒙德",
+   "teams": [
+    "汉堡",
+    "多特蒙德"
+   ],
+   "bj": "2027-01-24 01:30",
+   "dur": 115,
+   "note": "Volksparkstadion"
+  },
+  {
+   "id": "epl-2026-212",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第22轮",
+   "title": "布莱顿 vs 曼城",
+   "teams": [
+    "布莱顿",
+    "曼城"
+   ],
+   "bj": "2027-01-24 04:00",
+   "dur": 115,
+   "note": "American Express Stadium"
+  },
+  {
+   "id": "epl-2026-213",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第22轮",
+   "title": "水晶宫 vs 热刺",
+   "teams": [
+    "水晶宫",
+    "热刺"
+   ],
+   "bj": "2027-01-24 22:00",
+   "dur": 115,
+   "note": "Selhurst Park"
+  },
+  {
+   "id": "epl-2026-218",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第22轮",
+   "title": "曼联 vs 利物浦",
+   "teams": [
+    "曼联",
+    "利物浦"
+   ],
+   "bj": "2027-01-25 00:30",
+   "dur": 115,
+   "note": "Old Trafford"
+  },
+  {
+   "id": "bl-2026-160",
+   "src": "bl",
+   "sport": "football",
+   "sub": "德甲第18轮",
+   "title": "勒沃库森 vs 埃尔弗斯贝格",
+   "teams": [
+    "勒沃库森",
+    "埃尔弗斯贝格"
+   ],
+   "bj": "2027-01-25 00:30",
+   "dur": 115,
+   "note": "BayArena"
+  },
+  {
+   "id": "epl-2026-217",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第22轮",
+   "title": "利兹联 vs 切尔西",
+   "teams": [
+    "利兹联",
+    "切尔西"
+   ],
+   "bj": "2027-01-26 04:00",
+   "dur": 115,
+   "note": "Elland Road"
+  }
+ ],
+ "sources": [
+  "F1 官方赛历：0 场",
+  "欧国联 A 级：0 场",
+  "欧冠：10 场",
+  "英超：34 场",
+  "西甲：12 场",
+  "德甲：11 场",
+  "LoL 电竞：0 场",
+  "WTA 网球：0 场",
+  "官方页面整理：0 条改动"
+ ],
+ "review": {
+  "by": "claude",
+  "at": "2026-10-11T17:18:00+08:00",
+  "note": "补赛果 0 场、改时间 0 场（女双决赛16:30经中网官网确认）、新增 0 场；确认女双决赛对手并去掉待复核 1 场；仍待复核 2 场（汤千慧/徐一璠、蒋欣玗/王曦雨，无A/B级赛果来源）"
+ }
+}
