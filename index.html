@@ -79,13 +79,13 @@ button{font:inherit;cursor:pointer}
 .day h2 .cnt{color:var(--muted);font-weight:400;font-size:12px}
 .day.today h2{color:var(--amber)}
 .list{background:var(--card);color:var(--ink);border-radius:var(--radius);overflow:hidden}
-.match{display:flex;gap:14px;padding:14px 16px;align-items:flex-start}
+.match{display:flex;gap:12px;padding:11px 14px;align-items:flex-start}
 .match + .match{border-top:1px solid #eceadf}
 .match .time{flex:0 0 52px;text-align:center;padding-top:1px}
 .match .time b{display:block;font-size:19px;font-variant-numeric:tabular-nums;line-height:1.15}
 .match .time span{font-size:11px;color:#8a9186}
 .match .body{flex:1;min-width:0}
-.match .title{font-weight:700;font-size:16px}
+.match .title{font-weight:700;font-size:15px}
 .match .sub{color:#6d7668;font-size:13px;margin-top:2px}
 .match .note{color:#9aa294;font-size:12px;margin-top:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .match .side{flex:0 0 auto;text-align:right}
@@ -98,6 +98,9 @@ button{font:inherit;cursor:pointer}
   border-radius:999px;padding:4px 12px;font-size:12px;font-weight:600;
 }
 .cal:active{background:#dde8d8}
+.tagbadge{display:inline-block;background:#f7e3b8;color:#7a5410;border-radius:999px;padding:1px 8px;font-size:11px;font-weight:700;margin-left:6px;vertical-align:1px}
+.weekbox{background:rgba(244,241,230,.07);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px;margin-top:16px;font-size:14px;color:#cfe0d4}
+.weekbox b{color:var(--amber)}
 .sport{font-size:11px;font-weight:700;letter-spacing:1px;color:#a39a7d}
 .empty{color:var(--muted);text-align:center;padding:48px 0;font-size:15px}
 .more{
@@ -124,19 +127,43 @@ footer a{color:#cfe0d4}
 
   <nav class="filters" id="filters" aria-label="按项目筛选"></nav>
   <main id="main"><p class="empty">正在加载赛程…</p></main>
-  <button class="more" id="more" type="button" hidden>看更早的赛果</button>
+  <button class="more" id="more" type="button" hidden>看关注的赛果</button>
 
   <footer>
-    数据来自 <a href="https://zxy8125ss.github.io/Game-On/">Game On 原版</a> 的赛程管线，本站每天自动同步，不重复抓取。
+    关注范围：凯恩（拜仁联赛）、欧冠皇马/巴萨/拜仁/曼城、国内男足、郑钦文与中国选手、F1 排位与正赛、BLG/WBG。数据来自 <a href="https://zxy8125ss.github.io/Game-On/">Game On 原版</a> 的赛程管线，本站每天自动同步；原版暂无网球/电竞/男足场次时，这里也不会有。
     时间均为北京时间；「加到日历」下载 .ics 文件，点开即可加入系统日历。
   </footer>
 </div>
 
 <script>
 "use strict";
-const SPORTS = { football:"足球", tennis:"网球", f1:"F1", esports:"电竞" };
+const SPORTS = { football:"足球", tennis:"网球", f1:"F1", lol:"电竞", esports:"电竞" };
+const UCL_BIG = ["皇家马德里","皇马","巴塞罗那","巴萨","拜仁","拜仁慕尼黑","曼城"];
+const CN_TENNIS = ["郑钦文","王欣瑜","袁悦","张帅","王雅繁","朱琳","白卓璇","王曦雨","布云朝克特","商竣程","张之臻","吴易昺","王蔷","韩馨蕴","郭涵煜","蒋欣玗","汤千慧","徐一璠","杨钊煊"];
+// 关注范围（2026-12-27 Spencer 逐项定）：联赛追凯恩、欧冠四豪门、国内男足、郑钦文+中国选手、F1排位+正赛、BLG/WBG
+function tagOf(m){
+  const teams = m.teams||[], hay = (m.title||"")+" "+(m.sub||"")+" "+teams.join(" ");
+  if(m.sport==="football"){
+    if((m.squad && !/女/.test(m.squad)) || teams.some(t=>["中国","国足","中国男足"].includes(t))) return "男足";
+    if(m.src==="ucl" || /欧冠/.test(m.sub||"")) return teams.some(t=>UCL_BIG.includes(t)) ? "欧冠豪门" : null;
+    if(teams.includes("拜仁") || teams.includes("拜仁慕尼黑") || /凯恩/.test(hay)) return "凯恩";
+    return null;
+  }
+  if(m.sport==="tennis"){
+    if(/郑钦文|Zheng Qinwen/i.test(hay)) return "郑钦文";
+    if(CN_TENNIS.some(n=>hay.includes(n))) return "中国选手";
+    return null;
+  }
+  if(m.sport==="f1") return /排位|正赛/.test(m.title||"") ? "F1" : null;
+  if(m.sport==="lol"||m.sport==="esports"){
+    if(/\bBLG\b/i.test(hay)) return "BLG";
+    if(/\bWBG\b/i.test(hay)) return "WBG";
+    return null;
+  }
+  return null;
+}
 const $ = s => document.querySelector(s);
-let DATA = null, filter = "all", showPast = false, timer = null;
+let DATA = null, filter = "focus", showPast = false, timer = null;
 
 const pad = n => String(n).padStart(2,"0");
 function parseBJ(m){
@@ -161,8 +188,8 @@ function statusOf(m, now){
 
 function renderHero(now){
   const next = DATA.matches
-    .map(m=>({m,start:parseBJ(m)}))
-    .filter(x=>x.start && x.start > now && !x.m.result)
+    .map(m=>({m,start:parseBJ(m),tag:tagOf(m)}))
+    .filter(x=>x.tag && x.start && x.start > now && !x.m.result)
     .sort((a,b)=>a.start-b.start)[0];
   const hero = $("#hero");
   if(!next){ hero.hidden = true; return; }
@@ -171,7 +198,7 @@ function renderHero(now){
   const dd = Math.floor(diff/864e5), hh = Math.floor(diff%864e5/36e5), mm = Math.floor(diff%36e5/6e4);
   hero.hidden = false;
   hero.innerHTML = `
-    <div class="kicker">下一场 · ${esc(SPORTS[next.m.sport]||next.m.sport)}</div>
+    <div class="kicker">下一场关注 · ${esc(next.tag)}</div>
     <div class="teams">${esc(next.m.title)}</div>
     <div class="sub">${esc(next.m.sub||"")}${next.m.note? " · "+esc(next.m.note):""}</div>
     <div class="count">
@@ -183,12 +210,13 @@ function renderHero(now){
 }
 
 function renderFilters(now){
-  const counts = { all:0 };
+  const counts = { all:0, focus:0 };
   for(const m of DATA.matches){
     if(statusOf(m,now)==="done" && !showPast) continue;
-    counts.all++; counts[m.sport]=(counts[m.sport]||0)+1;
+    counts.all++;
+    if(tagOf(m)){ counts.focus++; const k=m.sport==="esports"?"lol":m.sport; counts[k]=(counts[k]||0)+1; }
   }
-  const tabs = [["all","全部"],...Object.entries(SPORTS).filter(([k])=>counts[k])];
+  const tabs = [["focus","关注"],["all","全部"],["football","足球"],["tennis","网球"],["f1","F1"],["lol","电竞"]].filter(([k])=>k==="focus"||k==="all"||counts[k]);
   $("#filters").innerHTML = tabs.map(([k,label])=>
     `<button type="button" class="chip" data-sport="${k}" aria-pressed="${filter===k}">${label}<span class="n">${counts[k]||0}</span></button>`
   ).join("");
@@ -205,7 +233,7 @@ function matchHTML(m, now){
   return `<article class="match">
     <div class="time"><b>${time}</b><span>${esc(SPORTS[m.sport]||m.sport)}</span></div>
     <div class="body">
-      <div class="title">${esc(m.title)}</div>
+      <div class="title">${esc(m.title)}${tagOf(m)?`<span class="tagbadge">${esc(tagOf(m))}</span>`:""}</div>
       <div class="sub">${esc(m.sub||"")}${esc(channels)}</div>
       ${m.note?`<div class="note">${esc(m.note)}</div>`:""}
     </div>
@@ -219,14 +247,19 @@ function render(){
   const rows = DATA.matches
     .map(m=>({m,start:parseBJ(m)}))
     .filter(x=>x.start)
-    .filter(x=>filter==="all"||x.m.sport===filter)
+    .filter(x=>filter==="all" ? true : filter==="focus" ? !!tagOf(x.m) : (!!tagOf(x.m) && (x.m.sport===filter || (filter==="lol"&&x.m.sport==="esports"))))
     .filter(x=>showPast || statusOf(x.m,now)!=="done")
     .sort((a,b)=> showPast ? b.start-a.start : a.start-b.start);
-  if(!rows.length){ $("#main").innerHTML = `<p class="empty">这个项目近期没有赛程。</p>`; return; }
+  if(!rows.length){ $("#main").innerHTML = `<p class="empty">关注范围内近期没有场次，点「全部」看完整赛程。</p>`; return; }
   const today = dayKey(now), tomorrow = dayKey(new Date(now.getTime()+864e5));
   const groups = new Map();
   for(const r of rows){ const k=dayKey(r.start); (groups.get(k)||groups.set(k,[]).get(k)).push(r); }
-  $("#main").innerHTML = [...groups.entries()].map(([k,list])=>{
+  let weekBox = "";
+  if(filter==="focus" && !showPast){
+    const wk = rows.filter(x=>x.start >= now && x.start < new Date(now.getTime()+7*864e5));
+    weekBox = `<div class="weekbox">未来 7 天关注 <b>${wk.length} 场</b>${wk.length? "：" + wk.map(x=>esc(x.m.title)).join("、") : "，冬歇期先歇着；下面是接下来最近的关注场次。"}</div>`;
+  }
+  $("#main").innerHTML = weekBox + [...groups.entries()].map(([k,list])=>{
     const p = bjParts(list[0].start);
     const label = k===today ? "今天" : k===tomorrow ? "明天" : `${p.month}月${p.day}日`;
     return `<section class="day ${k===today?"today":""}">
@@ -236,7 +269,7 @@ function render(){
   }).join("");
   document.querySelectorAll("[data-ics]").forEach(b=>b.onclick=()=>downloadICS(b.dataset.ics));
   $("#more").hidden = showPast;
-  $("#more").textContent = "看更早的赛果";
+  $("#more").textContent = "看关注的赛果";
 }
 
 function downloadICS(id){
