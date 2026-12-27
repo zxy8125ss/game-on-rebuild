@@ -5,15 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Game On · 北京时间赛程</title>
 <meta name="description" content="网球、F1、电竞、足球的本周推荐与赛程，北京时间一屏看完。">
-<meta name="theme-color" content="#0e2a1f">
+<meta name="theme-color" content="#EEF3EA">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="https://zxy8125ss.github.io/Game-On/icons/icon-180.png">
 <style>
 :root{
-  --pitch:#0e2a1f; --pitch2:#14382a; --grass:#1e5c3d;
-  --amber:#f2b33d; --paper:#f4f1e6; --ink:#17211b;
-  --muted:#8fa79a; --line:rgba(244,241,230,.14);
+  --pitch:#EEF3EA; --pitch2:#E2EDDD; --grass:#3C8A5A;
+  --amber:#2F7A4C; --paper:#17211b; --ink:#17211b;
+  --muted:#6d7a6e; --line:rgba(23,33,27,.14);
   --red:#e4574d; --card:#ffffff;
   --radius:18px;
 }
@@ -41,28 +41,26 @@ button{font:inherit;cursor:pointer}
   margin-left:auto;background:transparent;color:var(--paper);
   border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:13px;
 }
-.refresh:active{background:var(--pitch2)}
+.refresh{background:#fff}.refresh:active{background:var(--pitch2)}
 /* 焦点战 */
 .hero{
   margin:14px 0 6px;border-radius:var(--radius);padding:20px;
-  background:
-    radial-gradient(120% 160% at 85% -20%, rgba(242,179,61,.28), transparent 55%),
-    linear-gradient(150deg,var(--grass),var(--pitch2) 70%);
-  border:1px solid var(--line);position:relative;overflow:hidden;
+  background:linear-gradient(150deg,#DDEBD6,#CFE3C6);
+  border:1px solid rgba(60,138,90,.25);position:relative;overflow:hidden;color:var(--ink);
 }
 .hero::after{ /* 中圈 */
   content:"";position:absolute;right:-70px;top:50%;width:220px;height:220px;
-  border:2px solid rgba(244,241,230,.16);border-radius:50%;transform:translateY(-50%);
+  border:2px solid rgba(60,138,90,.18);border-radius:50%;transform:translateY(-50%);
 }
 .hero .kicker{color:var(--amber);font-size:13px;font-weight:700;letter-spacing:2px}
 .hero .teams{font-size:27px;font-weight:800;line-height:1.25;margin:8px 0 4px;position:relative;z-index:1}
-.hero .sub{color:#cfe0d4;font-size:14px;position:relative;z-index:1}
+.hero .sub{color:#43584a;font-size:14px;position:relative;z-index:1}
 .hero .count{margin-top:14px;display:flex;gap:8px;position:relative;z-index:1}
-.hero .cell{background:rgba(14,42,31,.55);border:1px solid var(--line);border-radius:12px;padding:6px 0;width:64px;text-align:center}
+.hero .cell{background:rgba(255,255,255,.65);border:1px solid var(--line);border-radius:12px;padding:6px 0;width:64px;text-align:center}
 .hero .cell b{display:block;font-size:24px;font-variant-numeric:tabular-nums;line-height:1.1}
 .hero .cell span{font-size:11px;color:var(--muted)}
-.hero .when{margin-top:12px;font-size:14px;color:#cfe0d4;position:relative;z-index:1}
-.hero .when b{color:var(--amber);font-variant-numeric:tabular-nums}
+.hero .when{margin-top:12px;font-size:14px;color:#43584a;position:relative;z-index:1}
+.hero .when b{color:#1F5C39;font-variant-numeric:tabular-nums}
 /* 筛选 */
 .filters{position:sticky;top:0;z-index:5;background:var(--pitch);padding:12px 0 10px;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none}
 .filters::-webkit-scrollbar{display:none}
@@ -70,7 +68,7 @@ button{font:inherit;cursor:pointer}
   flex:0 0 auto;border:1px solid var(--line);background:transparent;color:var(--muted);
   border-radius:999px;padding:7px 16px;font-size:14px;
 }
-.chip[aria-pressed="true"]{background:var(--amber);border-color:var(--amber);color:#241a05;font-weight:700}
+.chip{background:#fff}.chip[aria-pressed="true"]{background:var(--grass);border-color:var(--grass);color:#fff;font-weight:700}
 .chip .n{font-variant-numeric:tabular-nums;opacity:.75;font-size:12px;margin-left:4px}
 /* 赛程列表 */
 .day{margin-top:22px}
@@ -114,16 +112,16 @@ button{font:inherit;cursor:pointer}
 .cal::before{content:"📅 "}
 .watch a::before{content:"▶ "}
 .tagbadge{display:inline-block;background:#f7e3b8;color:#7a5410;border-radius:999px;padding:1px 8px;font-size:11px;font-weight:700;margin-left:6px;vertical-align:1px}
-.weekbox{background:rgba(244,241,230,.07);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px;margin-top:16px;font-size:14px;color:#cfe0d4}
+.weekbox{background:#fff;color:#43584a;border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px;margin-top:16px;font-size:14px;color:#43584a}
 .weekbox b{color:var(--amber)}
 .sport{font-size:11px;font-weight:700;letter-spacing:1px;color:#a39a7d}
 .empty{color:var(--muted);text-align:center;padding:48px 0;font-size:15px}
 .more{
-  display:block;margin:26px auto 0;background:transparent;color:var(--paper);
+  display:block;margin:26px auto 0;background:#fff;color:var(--ink);
   border:1px solid var(--line);border-radius:999px;padding:10px 26px;font-size:14px;
 }
 footer{margin-top:34px;color:var(--muted);font-size:12px;line-height:1.7}
-footer a{color:#cfe0d4}
+footer a{color:var(--grass)}
 :focus-visible{outline:2px solid var(--amber);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){.live::before{animation:none}html{scroll-behavior:auto}}
 </style>
