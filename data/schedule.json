@@ -1,22 +1,7 @@
 {
- "updatedAt": "2026-12-28T02:56:06+08:00",
+ "updatedAt": "2026-12-28T10:55:35+08:00",
  "note": "自动更新 9/9 项成功",
  "matches": [
-  {
-   "id": "epl-2026-119",
-   "src": "epl",
-   "sport": "football",
-   "sub": "英超第12轮",
-   "title": "诺丁汉森林 vs 切尔西",
-   "teams": [
-    "诺丁汉森林",
-    "切尔西"
-   ],
-   "bj": "2026-11-28 04:00",
-   "dur": 115,
-   "note": "The City Ground",
-   "result": "诺丁汉森林 3:2 切尔西"
-  },
   {
    "id": "bl-2026-94",
    "src": "bl",
@@ -990,7 +975,8 @@
    ],
    "bj": "2026-12-27 22:00",
    "dur": 115,
-   "note": "Coventry Building Society Arena"
+   "note": "Coventry Building Society Arena",
+   "result": "考文垂 1:3 切尔西"
   },
   {
    "id": "epl-2026-168",
@@ -1004,7 +990,8 @@
    ],
    "bj": "2026-12-28 00:30",
    "dur": 115,
-   "note": "Old Trafford"
+   "note": "Old Trafford",
+   "result": "曼联 2:0 诺丁汉森林"
   },
   {
    "id": "epl-2026-163",
@@ -1018,7 +1005,8 @@
    ],
    "bj": "2026-12-28 03:00",
    "dur": 115,
-   "note": "Selhurst Park"
+   "note": "Selhurst Park",
+   "result": "水晶宫 1:1 阿森纳"
   },
   {
    "id": "epl-2026-180",
