@@ -1,78 +1,7 @@
 {
- "updatedAt": "2026-12-28T21:01:19+08:00",
+ "updatedAt": "2026-12-29T07:51:13+08:00",
  "note": "自动更新 9/9 项成功",
  "matches": [
-  {
-   "id": "bl-2026-94",
-   "src": "bl",
-   "sport": "football",
-   "sub": "德甲第11轮",
-   "title": "汉堡 vs 拜仁",
-   "teams": [
-    "汉堡",
-    "拜仁"
-   ],
-   "bj": "2026-11-28 22:30",
-   "dur": 115,
-   "note": "Volksparkstadion",
-   "result": "汉堡 0:0 拜仁"
-  },
-  {
-   "id": "epl-2026-118",
-   "src": "epl",
-   "sport": "football",
-   "sub": "英超第12轮",
-   "title": "曼联 vs 布伦特福德",
-   "teams": [
-    "曼联",
-    "布伦特福德"
-   ],
-   "bj": "2026-11-28 23:00",
-   "dur": 115,
-   "note": "Old Trafford",
-   "result": "曼联 0:4 布伦特福德"
-  },
-  {
-   "id": "liga-2026-134",
-   "src": "liga",
-   "sport": "football",
-   "sub": "西甲第14轮",
-   "title": "埃尔切 vs 马德里竞技",
-   "teams": [
-    "埃尔切",
-    "马德里竞技"
-   ],
-   "bj": "2026-11-29 01:30",
-   "dur": 115,
-   "note": "Estadio Martínez Valero",
-   "result": "埃尔切 2:3 马德里竞技"
-  },
-  {
-   "id": "f1-2026-22-q",
-   "src": "f1",
-   "sport": "f1",
-   "sub": "卡塔尔大奖赛（第22站）",
-   "title": "排位赛",
-   "teams": [],
-   "bj": "2026-11-29 02:00",
-   "dur": 60,
-   "note": "卢塞尔国际赛道"
-  },
-  {
-   "id": "liga-2026-138",
-   "src": "liga",
-   "sport": "football",
-   "sub": "西甲第14轮",
-   "title": "皇家马德里 vs 阿拉维斯",
-   "teams": [
-    "皇家马德里",
-    "阿拉维斯"
-   ],
-   "bj": "2026-11-29 04:00",
-   "dur": 115,
-   "note": "Bernabéu",
-   "result": "皇家马德里 1:2 阿拉维斯"
-  },
   {
    "id": "epl-2026-114",
    "src": "epl",
@@ -1881,13 +1810,205 @@
    "bj": "2027-01-26 04:00",
    "dur": 115,
    "note": "Elland Road"
+  },
+  {
+   "id": "ucl-2049679",
+   "src": "ucl",
+   "sport": "football",
+   "sub": "欧冠 · League 组",
+   "title": "巴黎圣日耳曼 vs 加拉塔萨雷",
+   "teams": [
+    "巴黎圣日耳曼",
+    "加拉塔萨雷"
+   ],
+   "bj": "2027-01-28 04:00",
+   "dur": 115,
+   "channels": [
+    "咪咕视频"
+   ]
+  },
+  {
+   "id": "ucl-2049680",
+   "src": "ucl",
+   "sport": "football",
+   "sub": "欧冠 · League 组",
+   "title": "拜仁慕尼黑 vs 皇家贝蒂斯",
+   "teams": [
+    "拜仁慕尼黑",
+    "皇家贝蒂斯"
+   ],
+   "bj": "2027-01-28 04:00",
+   "dur": 115,
+   "channels": [
+    "咪咕视频"
+   ]
+  },
+  {
+   "id": "ucl-2049681",
+   "src": "ucl",
+   "sport": "football",
+   "sub": "欧冠 · League 组",
+   "title": "利物浦 vs 朗斯",
+   "teams": [
+    "利物浦",
+    "朗斯"
+   ],
+   "bj": "2027-01-28 04:00",
+   "dur": 115,
+   "channels": [
+    "咪咕视频"
+   ]
+  },
+  {
+   "id": "ucl-2049682",
+   "src": "ucl",
+   "sport": "football",
+   "sub": "欧冠 · League 组",
+   "title": "曼城 vs 葡萄牙体育",
+   "teams": [
+    "曼城",
+    "葡萄牙体育"
+   ],
+   "bj": "2027-01-28 04:00",
+   "dur": 115,
+   "channels": [
+    "咪咕视频"
+   ]
+  },
+  {
+   "id": "ucl-2049683",
+   "src": "ucl",
+   "sport": "football",
+   "sub": "欧冠 · League 组",
+   "title": "阿森纳 vs 萨巴赫",
+   "teams": [
+    "阿森纳",
+    "萨巴赫"
+   ],
+   "bj": "2027-01-28 04:00",
+   "dur": 115,
+   "channels": [
+    "咪咕视频"
+   ]
+  },
+  {
+   "id": "ucl-2049684",
+   "src": "ucl",
+   "sport": "football",
+   "sub": "欧冠 · League 组",
+   "title": "巴塞罗那 vs 科莫",
+   "teams": [
+    "巴塞罗那",
+    "科莫"
+   ],
+   "bj": "2027-01-28 04:00",
+   "dur": 115,
+   "channels": [
+    "咪咕视频"
+   ]
+  },
+  {
+   "id": "ucl-2049685",
+   "src": "ucl",
+   "sport": "football",
+   "sub": "欧冠 · League 组",
+   "title": "马竞 vs 费内巴切",
+   "teams": [
+    "马竞",
+    "费内巴切"
+   ],
+   "bj": "2027-01-28 04:00",
+   "dur": 115,
+   "channels": [
+    "咪咕视频"
+   ]
+  },
+  {
+   "id": "ucl-2049686",
+   "src": "ucl",
+   "sport": "football",
+   "sub": "欧冠 · League 组",
+   "title": "多特蒙德 vs 雅典AEK",
+   "teams": [
+    "多特蒙德",
+    "雅典AEK"
+   ],
+   "bj": "2027-01-28 04:00",
+   "dur": 115,
+   "channels": [
+    "咪咕视频"
+   ]
+  },
+  {
+   "id": "ucl-2049691",
+   "src": "ucl",
+   "sport": "football",
+   "sub": "欧冠 · League 组",
+   "title": "那不勒斯 vs 维京",
+   "teams": [
+    "那不勒斯",
+    "维京"
+   ],
+   "bj": "2027-01-28 04:00",
+   "dur": 115,
+   "channels": [
+    "咪咕视频"
+   ]
+  },
+  {
+   "id": "ucl-2049692",
+   "src": "ucl",
+   "sport": "football",
+   "sub": "欧冠 · League 组",
+   "title": "比利亚雷亚尔 vs 曼联",
+   "teams": [
+    "比利亚雷亚尔",
+    "曼联"
+   ],
+   "bj": "2027-01-28 04:00",
+   "dur": 115,
+   "channels": [
+    "咪咕视频"
+   ]
+  },
+  {
+   "id": "ucl-2049693",
+   "src": "ucl",
+   "sport": "football",
+   "sub": "欧冠 · League 组",
+   "title": "顿涅茨克矿工 vs 皇家马德里",
+   "teams": [
+    "顿涅茨克矿工",
+    "皇家马德里"
+   ],
+   "bj": "2027-01-28 04:00",
+   "dur": 115,
+   "channels": [
+    "咪咕视频"
+   ]
+  },
+  {
+   "id": "ucl-2049695",
+   "src": "ucl",
+   "sport": "football",
+   "sub": "欧冠 · League 组",
+   "title": "布拉迪斯拉发 vs 国际米兰",
+   "teams": [
+    "布拉迪斯拉发",
+    "国际米兰"
+   ],
+   "bj": "2027-01-28 04:00",
+   "dur": 115,
+   "channels": [
+    "咪咕视频"
+   ]
   }
  ],
  "sources": [
   "F1 官方赛历：0 场",
   "欧国联 A 级：0 场",
-  "欧冠：10 场",
-  "英超：34 场",
+  "欧冠：22 场",
+  "英超：31 场",
   "西甲：12 场",
   "德甲：11 场",
   "LoL 电竞：0 场",
