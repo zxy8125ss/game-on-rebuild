@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T04:48:10+08:00",
+ "updatedAt": "2026-12-31T11:44:06+08:00",
  "note": "自动更新 9/9 项成功",
  "matches": [
   {
@@ -893,7 +893,8 @@
    ],
    "bj": "2026-12-31 03:30",
    "dur": 115,
-   "note": "Craven Cottage"
+   "note": "Craven Cottage",
+   "result": "富勒姆 1:2 阿森纳"
   },
   {
    "id": "epl-2026-178",
@@ -907,7 +908,8 @@
    ],
    "bj": "2026-12-31 03:30",
    "dur": 115,
-   "note": "Old Trafford"
+   "note": "Old Trafford",
+   "result": "曼联 2:0 桑德兰"
   },
   {
    "id": "epl-2026-171",
@@ -921,7 +923,8 @@
    ],
    "bj": "2026-12-31 04:15",
    "dur": 115,
-   "note": "Villa Park"
+   "note": "Villa Park",
+   "result": "阿斯顿维拉 2:5 利物浦"
   },
   {
    "id": "epl-2026-177",
@@ -935,7 +938,8 @@
    ],
    "bj": "2026-12-31 04:15",
    "dur": 115,
-   "note": "Portman Road"
+   "note": "Portman Road",
+   "result": "伊普斯维奇 0:4 切尔西"
   },
   {
    "id": "epl-2026-184",
