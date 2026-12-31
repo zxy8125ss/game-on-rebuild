@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T20:16:26+08:00",
+ "updatedAt": "2027-01-01T04:56:54+08:00",
  "note": "自动更新 9/9 项成功",
  "matches": [
   {
@@ -1922,6 +1922,118 @@
    "channels": [
     "咪咕视频"
    ]
+  },
+  {
+   "id": "epl-2026-227",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第23轮",
+   "title": "利物浦 vs 埃弗顿",
+   "teams": [
+    "利物浦",
+    "埃弗顿"
+   ],
+   "bj": "2027-01-30 20:30",
+   "dur": 115,
+   "note": "Anfield"
+  },
+  {
+   "id": "bl-2026-165",
+   "src": "bl",
+   "sport": "football",
+   "sub": "德甲第19轮",
+   "title": "柏林联合 vs 勒沃库森",
+   "teams": [
+    "柏林联合",
+    "勒沃库森"
+   ],
+   "bj": "2027-01-30 22:30",
+   "dur": 115,
+   "note": "An der Alten Försterei"
+  },
+  {
+   "id": "bl-2026-170",
+   "src": "bl",
+   "sport": "football",
+   "sub": "德甲第19轮",
+   "title": "多特蒙德 vs 霍芬海姆",
+   "teams": [
+    "多特蒙德",
+    "霍芬海姆"
+   ],
+   "bj": "2027-01-30 22:30",
+   "dur": 115,
+   "note": "SIGNAL IDUNA PARK"
+  },
+  {
+   "id": "bl-2026-171",
+   "src": "bl",
+   "sport": "football",
+   "sub": "德甲第19轮",
+   "title": "拜仁 vs 沙尔克04",
+   "teams": [
+    "拜仁",
+    "沙尔克04"
+   ],
+   "bj": "2027-01-30 22:30",
+   "dur": 115,
+   "note": "Allianz Arena"
+  },
+  {
+   "id": "liga-2026-211",
+   "src": "liga",
+   "sport": "football",
+   "sub": "西甲第22轮",
+   "title": "马德里竞技 vs 西班牙人",
+   "teams": [
+    "马德里竞技",
+    "西班牙人"
+   ],
+   "date": "2027-01-31",
+   "dur": 115,
+   "note": "Riyadh Air Metropolitano · 开球时间待联赛公布"
+  },
+  {
+   "id": "liga-2026-214",
+   "src": "liga",
+   "sport": "football",
+   "sub": "西甲第22轮",
+   "title": "巴塞罗那 vs 瓦伦西亚",
+   "teams": [
+    "巴塞罗那",
+    "瓦伦西亚"
+   ],
+   "date": "2027-01-31",
+   "dur": 115,
+   "note": "Spotify Camp Nou · 开球时间待联赛公布"
+  },
+  {
+   "id": "liga-2026-218",
+   "src": "liga",
+   "sport": "football",
+   "sub": "西甲第22轮",
+   "title": "巴列卡诺 vs 皇家马德里",
+   "teams": [
+    "巴列卡诺",
+    "皇家马德里"
+   ],
+   "date": "2027-01-31",
+   "dur": 115,
+   "note": "Estadio de Vallecas · 开球时间待联赛公布"
+  },
+  {
+   "id": "epl-2026-224",
+   "src": "epl",
+   "sport": "football",
+   "sub": "英超第23轮",
+   "title": "切尔西 vs 诺丁汉森林",
+   "teams": [
+    "切尔西",
+    "诺丁汉森林"
+   ],
+   "bj": "2027-01-31 01:30",
+   "dur": 115,
+   "note": "Stamford Bridge"
   }
  ],
  "sources": [
@@ -1929,8 +2041,8 @@
   "欧国联 A 级：0 场",
   "欧冠：22 场",
   "英超：28 场",
-  "西甲：12 场",
-  "德甲：11 场",
+  "西甲：15 场",
+  "德甲：14 场",
   "LoL 电竞：0 场",
   "WTA 网球：0 场",
   "官方页面整理：0 条改动"
