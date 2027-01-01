@@ -181,6 +181,10 @@ function tagOf(m){
   }
   return null;
 }
+// 手动补充场次（原版管线暂无网球时用，2027-01-01 Spencer 要求更新郑钦文布里斯班）
+const MANUAL_MATCHES = [
+  {id:"manual-zheng-brisbane-2027-r2", src:"manual", sport:"tennis", sub:"布里斯班国际赛 WTA500 · 女单第二轮", title:"郑钦文 vs 待定（首轮胜者）", teams:["郑钦文"], date:"2027-01-05", dur:120, note:"11号种子，首轮轮空；首秀在1月5日至6日的第二轮，具体时间与对手等签表/赛程公布"}
+];
 const $ = s => document.querySelector(s);
 let DATA = null, filter = "focus", showPast = false, timer = null;
 
@@ -354,6 +358,7 @@ async function load(){
       if(!r.ok) throw new Error(r.status);
     }
     DATA = await r.json();
+    for(const mm of MANUAL_MATCHES){ if(!DATA.matches.some(x=>x.id===mm.id || x.title===mm.title)) DATA.matches.push(mm); }
     const up = new Date(DATA.updatedAt), ageH = (Date.now()-up)/36e5;
     const p = bjParts(up);
     $("#updated").innerHTML =
