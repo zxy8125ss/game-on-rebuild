@@ -1,112 +1,7 @@
 {
- "updatedAt": "2027-01-02T00:56:34+08:00",
+ "updatedAt": "2027-01-02T05:22:09+08:00",
  "note": "自动更新 9/9 项成功",
  "matches": [
-  {
-   "id": "liga-2026-229",
-   "src": "liga",
-   "sport": "football",
-   "sub": "西甲第23轮",
-   "title": "皇家社会 vs 皇家马德里",
-   "teams": [
-    "皇家社会",
-    "皇家马德里"
-   ],
-   "bj": "2026-12-03 02:00",
-   "dur": 115,
-   "note": "Anoeta",
-   "result": "皇家社会 0:4 皇家马德里"
-  },
-  {
-   "id": "epl-2026-124",
-   "src": "epl",
-   "sport": "football",
-   "sub": "英超第13轮",
-   "title": "切尔西 vs 水晶宫",
-   "teams": [
-    "切尔西",
-    "水晶宫"
-   ],
-   "bj": "2026-12-03 03:30",
-   "dur": 115,
-   "note": "Stamford Bridge",
-   "result": "切尔西 2:1 水晶宫"
-  },
-  {
-   "id": "epl-2026-127",
-   "src": "epl",
-   "sport": "football",
-   "sub": "英超第13轮",
-   "title": "利物浦 vs 桑德兰",
-   "teams": [
-    "利物浦",
-    "桑德兰"
-   ],
-   "bj": "2026-12-03 03:30",
-   "dur": 115,
-   "note": "Anfield",
-   "result": "利物浦 2:1 桑德兰"
-  },
-  {
-   "id": "epl-2026-128",
-   "src": "epl",
-   "sport": "football",
-   "sub": "英超第13轮",
-   "title": "曼城 vs 利兹联",
-   "teams": [
-    "曼城",
-    "利兹联"
-   ],
-   "bj": "2026-12-03 03:30",
-   "dur": 115,
-   "note": "Etihad Stadium",
-   "result": "曼城 2:0 利兹联"
-  },
-  {
-   "id": "epl-2026-123",
-   "src": "epl",
-   "sport": "football",
-   "sub": "英超第13轮",
-   "title": "布伦特福德 vs 阿森纳",
-   "teams": [
-    "布伦特福德",
-    "阿森纳"
-   ],
-   "bj": "2026-12-03 04:15",
-   "dur": 115,
-   "note": "Gtech Community Stadium",
-   "result": "布伦特福德 1:1 阿森纳"
-  },
-  {
-   "id": "epl-2026-129",
-   "src": "epl",
-   "sport": "football",
-   "sub": "英超第13轮",
-   "title": "纽卡斯尔 vs 曼联",
-   "teams": [
-    "纽卡斯尔",
-    "曼联"
-   ],
-   "bj": "2026-12-03 04:15",
-   "dur": 115,
-   "note": "St. James' Park",
-   "result": "纽卡斯尔 2:1 曼联"
-  },
-  {
-   "id": "liga-2026-227",
-   "src": "liga",
-   "sport": "football",
-   "sub": "西甲第23轮",
-   "title": "巴塞罗那 vs 马德里竞技",
-   "teams": [
-    "巴塞罗那",
-    "马德里竞技"
-   ],
-   "bj": "2026-12-03 04:30",
-   "dur": 115,
-   "note": "Spotify Camp Nou",
-   "result": "巴塞罗那 2:1 马德里竞技"
-  },
   {
    "id": "epl-2026-130",
    "src": "epl",
@@ -2068,7 +1963,7 @@
   "F1 官方赛历：0 场",
   "欧国联 A 级：0 场",
   "欧冠：22 场",
-  "英超：30 场",
+  "英超：26 场",
   "西甲：15 场",
   "德甲：14 场",
   "LoL 电竞：0 场",
